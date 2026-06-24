@@ -1,0 +1,432 @@
+{
+  "quizId": "jamb_chemistry_2010",
+  "year": 2010,
+  "title": "2010 JAMB Chemistry Questions - Paper Type A",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Chemistry",
+      "question": "Which chemistry paper type is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Chemistry",
+      "question": "Which of the following is an example of a mixture?",
+      "options": ["Common salt", "Blood", "Sand", "Washing soda"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Chemistry",
+      "question": "Calculate the percentage by mass of nitrogen in calcium trioxonitrate (V) [Ca = 40, N = 14, O = 16]",
+      "options": ["8.5%", "13.1%", "17.1%", "27.6%"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Chemistry",
+      "question": "The droplets of water observed around a bottle of milk taken out of the refrigerator is due to the fact that the",
+      "options": [
+        "water vapour in the air around the bottle gains some energy from the bottle",
+        "temperature of the milk drops as it loses heat into the surroundings",
+        "saturated vapour pressure of the milk is equal to the atmospheric pressure",
+        "water vapour in the air around the bottle loses some of its energy to the bottle"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Chemistry",
+      "question": "The volume of a given gas is Vcm³ at P mm Hg. What is the new volume of the gas if the pressure is reduced to half at constant temperature?",
+      "options": ["4V cm³", "2V cm³", "V/2 cm³", "V cm³"],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Chemistry",
+      "question": "Moving from left to right across a period, the general rise in the first ionization energy can be attributed to the",
+      "options": [
+        "decrease in nuclear charge",
+        "increase in nuclear charge",
+        "decrease in screening effect",
+        "increase in screening effect"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Chemistry",
+      "question": "How many unpaired electron(s) are there in the nitrogen sub-levels?",
+      "options": ["3", "2", "1", "none"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Chemistry",
+      "question": "The stability of the noble gases is due to the fact that they",
+      "options": [
+        "have no electron in their outermost shells",
+        "have duplet or octet electron configurations",
+        "belong to group zero of the periodic table",
+        "are volatile in nature"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Chemistry",
+      "question": "The maximum number of electrons in the L shell of an atom is",
+      "options": ["2", "8", "18", "32"],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "Chemistry",
+      "question": "Elements in the same period in the periodic table have the same",
+      "options": ["number of shells", "atomic number", "chemical properties", "physical properties"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Chemistry",
+      "question": "²₁D + ³₁T → ⁴₂He + ¹₀n + energy. The reaction above illustrates",
+      "options": ["alpha decay", "artificial transmutation", "nuclear fusion", "nuclear fission"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Chemistry",
+      "question": "A noble gas with a high power of fog penetration used in aerodrome beacons is",
+      "options": ["krypton", "argon", "helium", "neon"],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Chemistry",
+      "question": "Permanent hardness of water can be removed by",
+      "options": ["filtration", "adding slaked lime", "adding caustic soda", "boiling"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Chemistry",
+      "question": "Substance employed as drying agents are usually",
+      "options": ["amphoteric", "hygroscopic", "efflorescent", "acidic"],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Chemistry",
+      "question": "Calculate the solubility in mol dm⁻³ of 40g of CuSO₄ dissolved in 100g of water at 120°C. [Cu = 64, S = 32, O = 16]",
+      "options": ["4.00", "2.50", "0.40", "0.25"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Chemistry",
+      "question": "Coffee stains can best be removed by",
+      "options": [
+        "kerosene",
+        "turpentine",
+        "a solution of borax in water",
+        "ammonia solution"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Chemistry",
+      "question": "Carbon (II) oxide is considered dangerous if inhaled mainly because it",
+      "options": [
+        "can cause injury to the nervous system",
+        "competes with oxygen in the blood",
+        "competes with carbon (IV) oxide in the blood",
+        "can cause lung cancer"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Chemistry",
+      "question": "The acid that is used to remove rust is",
+      "options": ["boric", "hydrochloric", "trioxonitrate (V)", "tetraoxosulphate (VI)"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Chemistry",
+      "question": "Calculate the volume of 0.5 mol dm⁻³ H₂SO₄ that is neutralized by 25 cm³ of 0.1 mol dm⁻³ NaOH",
+      "options": ["5.0 cm³", "2.5 cm³", "0.4 cm³", "0.1 cm³"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Chemistry",
+      "question": "The colour of methyl orange in alkaline medium is",
+      "options": ["yellow", "pink", "orange", "red"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Chemistry",
+      "question": "Which of the following salts is slightly soluble in water?",
+      "options": ["AgCl", "CaSO₄", "Na₂CO₃", "PbCl₂"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Chemistry",
+      "question": "6AgNO₃(aq) + PH₃(g) + 3H₂O(l) → 6Ag(s) + H₃PO₃(g) + 6HNO₃(aq). In the above reaction, the reducing agent is",
+      "options": ["HNO₃(aq)", "H₂O(l)", "PH₃(g)", "AgNO₃(aq)"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Chemistry",
+      "question": "The IUPAC nomenclature of the compound LiAlH₄ is",
+      "options": [
+        "lithiumtetrahydridoaluminate (III)",
+        "aluminium tetrahydrido lithium",
+        "tetrahydrido lithium aluminate (III)",
+        "lithium aluminium hydride"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Chemistry",
+      "question": "Iron can be protected from corrosion by coating the surface with",
+      "options": ["gold", "silver", "copper", "zinc"],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Chemistry",
+      "question": "What quantity of aluminium is deposited when a current of 10A is passed through a solution of an aluminium salt for 1930s? [Al = 27, F = 96500 C mol⁻¹]",
+      "options": ["0.2 g", "1.8 g", "5.4 g", "14.2 g"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Chemistry",
+      "question": "In which of the following is the entropy change positive?",
+      "options": [
+        "Thermal dissociation of ammonium chloride",
+        "Reaction between an acid and a base",
+        "Addition of concentrated acid to water",
+        "Dissolution of sodium metal in water"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Chemistry",
+      "question": "If a reaction is exothermic and there is a great disorder, it means that",
+      "options": [
+        "the reaction is static",
+        "the reaction is in a state of equilibrium",
+        "there will be a large increase in free energy",
+        "there will be a large decrease in free energy"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Chemistry",
+      "question": "In the preparation of oxygen by heating KClO₃ in the presence of MnO₂, only moderate heat is needed because the catalyst acts by",
+      "options": [
+        "lowering the pressure of the reaction",
+        "increasing the surface area of the reactant",
+        "increasing the rate of the reaction",
+        "lowering the energy barrier of the reaction"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Chemistry",
+      "question": "The graph above demonstrates the effect of",
+      "options": [
+        "surface area on the rate of reaction",
+        "catalyst on the rate of reaction",
+        "pressure on the rate of reaction",
+        "concentration on the rate of reaction"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Chemistry",
+      "question": "2H₂(g) + O₂(g) ⇌ 2H₂O(g) ΔH = -ve. What happens to the equilibrium constant of the reaction above if the temperature is increased?",
+      "options": ["it is unaffected", "it becomes zero", "it decreases", "it increases"],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Chemistry",
+      "question": "To a solution of an unknown compound, a little dilute tetraoxosulphate (VI) acid was added with some freshly prepared iron (II) tetraoxosulphate (VI) solution. The brown ring observed after the addition of a stream of concentrated tetraoxosulphate (VI) acid confirmed the presence of",
+      "options": ["CO₃²⁻", "Cl⁻", "SO₄²⁻", "NO₃⁻"],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Chemistry",
+      "question": "In the diagram above, the gas produced is",
+      "options": ["NO", "NO₂", "N₂O", "N₂O₄"],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Chemistry",
+      "question": "Which of the following is used in rocket fuels?",
+      "options": ["HNO₃", "CH₃COOH", "H₂SO₄", "HCl"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Chemistry",
+      "question": "In the diagram below, the purpose of the asbestos is to",
+      "options": ["absorb impurities", "catalyse the reaction", "solidify the gas", "dry the gas"],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Chemistry",
+      "question": "A constituent common to bronze and solder is",
+      "options": ["lead", "silver", "copper", "tin"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Chemistry",
+      "question": "When iron is exposed to moist air, it gradually rusts. This is due to the formation of",
+      "options": [
+        "hydrated iron (III) oxide",
+        "anhydrous iron (III) oxide",
+        "anhydrous iron (II) oxide",
+        "hydrated iron (II) oxide"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Chemistry",
+      "question": "A compound gives an orange-red colour to non-luminous flame. This compound is likely to contain",
+      "options": ["Na⁺", "Ca²⁺", "Fe³⁺", "Fe²⁺"],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Chemistry",
+      "question": "Stainless steel is used for making",
+      "options": ["magnets", "tools", "coins and medals", "moving parts of clocks"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Chemistry",
+      "question": "The residual solids from the fractional distillation of petroleum are used as",
+      "options": [
+        "coatings of pipes",
+        "raw materials for the cracking process",
+        "fuel for driving tractors",
+        "fuel for jet engines"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Chemistry",
+      "question": "The IUPAC nomenclature of the compound above is",
+      "options": ["4-ethyloctane", "5-ethyloctane", "5-propylheptane", "3-propylheptane"],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Chemistry",
+      "question": "Which of the following is used as fuel in miners' lamp?",
+      "options": ["Ethanal", "Ethyne", "Ethene", "Ethane"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Chemistry",
+      "question": "Which of the following organic compounds is very soluble in water?",
+      "options": ["CH₃COOH", "C₂H₂", "C₂H₄", "CH₃COOC₂H₅"],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Chemistry",
+      "question": "Benzene reacts with hydrogen in the presence of nickel catalyst at 180°C to give",
+      "options": ["xylene", "toluene", "cyclopentane", "cyclohexane"],
+      "answer": "D"
+    },
+    {
+      "id": 44,
+      "category": "Chemistry",
+      "question": "Which of the following is used to hasten the ripening of fruit?",
+      "options": ["Ethene", "Ethanol", "Ethyne", "Ethane"],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Chemistry",
+      "question": "The final products of the reaction between methane and chlorine in the presence of ultraviolet light are hydrogen chloride and",
+      "options": ["trichloromethane", "dichloromethane", "tetrachloromethane", "chloromethane"],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Chemistry",
+      "question": "The correct order of increasing boiling points of the following compounds C₃H₇OH, C₇H₁₆ and C₄H₁₀ is",
+      "options": [
+        "C₃H₇OH → C₄H₁₀ → C₇H₁₆",
+        "C₄H₁₀ → C₇H₁₆ → C₃H₇OH",
+        "C₇H₁₆ → C₃H₇OH → C₄H₁₀",
+        "C₄H₁₀ → C₃H₇OH → C₇H₁₆"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 47,
+      "category": "Chemistry",
+      "question": "One of the major uses of alkane is",
+      "options": [
+        "as domestic and industrial fuel",
+        "in the hydrogenation of oils",
+        "in the textile industries",
+        "in the production of plastics"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Chemistry",
+      "question": "The haloalkanes used in dry-cleaning industries are",
+      "options": [
+        "trichloromethane and tetrachloromethane",
+        "chloroethene and dichloroethene",
+        "trichloroethene and tetrachloroethene",
+        "chloroethane and dichloroethane"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Chemistry",
+      "question": "Two hydrocarbons X and Y were treated with bromine water. X decolorized the solution and Y did not. Which class of compound does Y belong?",
+      "options": ["Benzene", "Alkynes", "Alkenes", "Alkanes"],
+      "answer": "D"
+    },
+    {
+      "id": 50,
+      "category": "Chemistry",
+      "question": "The compound that is used as an anaesthetic is",
+      "options": ["CCl₄", "CHCl₃", "CH₂Cl₂", "CH₃Cl"],
+      "answer": "B"
+    }
+  ]
+}

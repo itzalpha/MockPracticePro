@@ -1,0 +1,367 @@
+{
+  "quizId": "jamb_chemistry_2016",
+  "year": 2016,
+  "title": "2016 JAMB Chemistry Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Chemistry",
+      "question": "An element X has two isotopes ²⁰₁₀X and ²²₁₀X present in the ratio 1:3. The relative atomic mass of X would be",
+      "options": ["20.5", "21.0", "21.5", "22.0"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Chemistry",
+      "question": "200 cm³ of oxygen diffuse through a porous plug in 50 seconds. How long will 80 cm³ of methane (CH₄) take to diffuse through the same porous plug under the same conditions?",
+      "options": ["40 sec", "20 sec", "14 sec", "7 sec"],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Chemistry",
+      "question": "Which of the following terms indicates the number of bonds that can be formed by an atom?",
+      "options": ["oxidation number", "valence", "atomic number", "electronegativity"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Chemistry",
+      "question": "The diagram above represents an atom of",
+      "options": ["magnesium", "helium", "chlorine", "neon"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Chemistry",
+      "question": "Which of the following gases is the most dangerous pollutant?",
+      "options": ["Hydrogen sulphide", "Carbon monoxide", "Sulphur (IV) oxide", "Carbon dioxide"],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Chemistry",
+      "question": "A side effect of soft water is that",
+      "options": [
+        "it gives offensive taste",
+        "excess calcium is precipitated",
+        "it attacks lead contained in pipes",
+        "it encourages the growth of bacteria"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Chemistry",
+      "question": "Farmlands affected by crude oil spillage can be decontaminated by",
+      "options": [
+        "adding acidic solutions",
+        "using aerobic bacteria",
+        "pouring water on the affected area",
+        "burning off the oil from the area"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Chemistry",
+      "question": "Which of the following functional groups will give gas bubbles when treated with a saturated solution of sodium hydrogen trioxocarbonate (IV)?",
+      "options": ["—NH₂", "—COOH", "—OH", ">C=O"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Chemistry",
+      "question": "The oxidation state of Cr in K₂Cr₂O₇ is",
+      "options": ["+7", "+6", "+5", "+4"],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "Chemistry",
+      "question": "2Na₂O₂(s) + 2H₂O(l) → 4NaOH(aq) + O₂(g). The substance that is oxidized in the reaction above is",
+      "options": ["Na₂O₂(s)", "NaOH(aq)", "H₂O(l)", "O₂(g)"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Chemistry",
+      "question": "Z in diagram above represents",
+      "options": ["heat of reaction", "activation energy", "free energy", "entropy of reaction"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Chemistry",
+      "question": "The nucleus of an atom contains",
+      "options": ["protons only", "neutrons only", "protons and electrons", "protons and neutrons"],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Chemistry",
+      "question": "Which of the following does NOT happen when a zinc rod is introduced into a solution of copper (II) sulphate?",
+      "options": [
+        "Electrons flow towards the zinc rod",
+        "The zinc rod dissolves",
+        "The temperature of the solution changes",
+        "The blue colour of the solution gradually disappears"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Chemistry",
+      "question": "Which of the following statements is correct during the electrolysis of a caustic soda solution using platinum electrodes?",
+      "options": [
+        "Oxygen gas is given off at the cathode",
+        "Hydrogen gas is given off at the anode",
+        "Sodium metal is deposited at the cathode",
+        "Alkalinity at the cathode increases"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Chemistry",
+      "question": "Which of the following statements is INCORRECT?",
+      "options": [
+        "Fractional distillation of crude petroleum will give the following hydrocarbon fuels in order of increasing boiling point: Butane < Petrol < Kerosene",
+        "H₂C=CH₂ will serve as a monomer in the preparation of polythene",
+        "Both but-1-ene and but-1-yne will decolourize bromine readily",
+        "Calcium carbide will react with water to form any alkyne"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Chemistry",
+      "question": "The iron (III) oxide impurity in bauxite can be removed by",
+      "options": [
+        "fractional crystallization in acid solution",
+        "dissolution in sodium hydroxide and filtration",
+        "extraction with concentrated ammonia and reprecipitation",
+        "electrolysis of molten mixture"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Chemistry",
+      "question": "Aluminium is extracted commercially from its ore by",
+      "options": [
+        "heating aluminium oxide with coke in a furnace",
+        "the electrolysis of fused aluminium oxide in cryolite",
+        "treating cryolite with sodium hydroxide solution under pressure",
+        "heating sodium aluminium silicate to a high temperature"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Chemistry",
+      "question": "Which of the following compounds gives a yellow residue when heated and also reacts with aqueous sodium hydroxide to give a white gelatinous precipitate soluble in excess sodium hydroxide solution?",
+      "options": ["(NH₄)₂CO₃", "ZnCO₃", "Al₂(SO₄)₃", "PbCO₃"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Chemistry",
+      "question": "The least easily oxidized of the metals below is",
+      "options": ["Cu", "Na", "Zn", "Al"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Chemistry",
+      "question": "Which of the following chlorides would exhibit the least ionic character?",
+      "options": ["MgCl₂", "CaCl₂", "LiCl", "AlCl₃"],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Chemistry",
+      "question": "Which of the following CANNOT be obtained by fractional distillation of petroleum?",
+      "options": ["Ether", "Methane", "Butane", "Hydrogen"],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Chemistry",
+      "question": "Which of the following is used as an antiknock in automobile engines?",
+      "options": ["tetramethylsilane", "lead tetraethyl", "glycerol", "n-heptane"],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Chemistry",
+      "question": "The Avogadro number of 24g of magnesium is the same as that of",
+      "options": [
+        "1g of hydrogen molecules",
+        "16g of oxygen molecules",
+        "32g of oxygen molecules",
+        "35.5g of chlorine molecules"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Chemistry",
+      "question": "In an electrolytic set-up to protect iron from corrosion, the iron is",
+      "options": [
+        "made the cathode",
+        "made the anode",
+        "used with a metal of lower electropositive potential",
+        "initially coated with tin"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Chemistry",
+      "question": "The removal of rust from iron by treatment with tetraoxosulphate (VI) acid is based on the",
+      "options": [
+        "hydrolysis of the iron",
+        "reaction of acid with base",
+        "oxidation of the rust",
+        "dehydration of the iron"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Chemistry",
+      "question": "The substance often used for vulcanization of rubber is",
+      "options": ["chlorine", "hydrogen peroxide", "sulphur", "tetraoxosulphate (VI) acid"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Chemistry",
+      "question": "Metals of the first transition series have special properties which are different from those of groups I and II elements because they have partially filled",
+      "options": ["s-orbitals", "p-orbitals", "d-orbitals", "f-orbitals"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Chemistry",
+      "question": "A particle that contains 11 protons, 12 neutrons and 10 electrons is probably a",
+      "options": ["neutral non-metal", "metallic ion", "non-metallic ion", "neutral metal"],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Chemistry",
+      "question": "A catalyst increases the rate of a chemical reaction by providing a path that",
+      "options": [
+        "raises the activation energy",
+        "increases the temperature",
+        "lowers the activation energy",
+        "increases the concentration"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Chemistry",
+      "question": "A metal M displaces zinc from ZnCl₂ solution. This shows that",
+      "options": [
+        "electrons flow from zinc to M",
+        "M is more electropositive than zinc",
+        "M is more electronegative than zinc",
+        "zinc is more electropositive than M"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Chemistry",
+      "question": "Calculate the quantity of electricity in coulombs required to liberate 10g of copper from a copper compound. [Cu = 64, F = 96500 C]",
+      "options": ["32395.5", "30156.3", "60784.5", "15196.6"],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Chemistry",
+      "question": "The IUPAC names for the compounds CH₃COOH and CH₂=CH₂ are respectively",
+      "options": [
+        "acetic acid and ethane",
+        "ethanoic acid and ethene",
+        "methanoic acid and ethylene",
+        "ethanol and ethene"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Chemistry",
+      "question": "The boiling point of water is higher than that of methanol because",
+      "options": [
+        "water is an oxide while methanol is an alcohol",
+        "inter-molecular forces in water are stronger than those in methanol",
+        "water is an inorganic compound while methanol is organic",
+        "water is a compound while methanol is a covalent compound"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Chemistry",
+      "question": "If an element X of atomic number Z and mass number Y is irradiated by an intense concentration of neutrons, the relevant nuclear equation is",
+      "options": [
+        "ʸ₂X + ¹₀n → ʸ⁻¹₂₊₁X",
+        "ʸ₂X + ¹₀n → ʸ⁺¹₂X",
+        "ʸ₂X + ¹₀n → ʸ₂₊₁X",
+        "ʸ₂X + ¹₀n → ʸ⁺¹₂₋₁X"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Chemistry",
+      "question": "Which combination of the following statements is correct? 1. Lowering the activation energy 2. Conducting the reaction in a gaseous state 3. Increasing the temperature 4. Removing the products as soon as they are formed 5. Powdering the reactant if solid",
+      "options": ["1, 2 and 3", "1, 3 and 5", "2, 3 and 5", "3 and 4"],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Chemistry",
+      "question": "An element with atomic number twelve is likely to be",
+      "options": [
+        "electrovalent with a valency of 1",
+        "electrovalent with a valency of 2",
+        "covalent with a valency of 2",
+        "covalent with a valency of 4"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Chemistry",
+      "question": "Which of the following physical properties decreases across the periodic table?",
+      "options": ["ionization potential", "electron affinity", "electronegativity", "atomic radius"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Chemistry",
+      "question": "If a gas occupies a container of volume 146 cm³ at 18°C and 0.971 atm, its volume in cm³ at s.t.p. is",
+      "options": ["133", "146", "266", "292"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Chemistry",
+      "question": "50 cm³ of carbon (II) oxide was exploded with 150 cm³ of air containing 20% oxygen by volume. Which of the reactants was in excess?",
+      "options": ["Carbon (II) oxide", "Carbon (IV) oxide", "Oxygen", "Nitrogen"],
+      "answer": "C"
+    },
+    {
+      "id": 40,
+      "category": "Chemistry",
+      "question": "The formula CH₂O for ethanoic acid is regarded as its",
+      "options": ["molecular formula", "general formula", "empirical formula", "structural formula"],
+      "answer": "C"
+    }
+  ]
+}

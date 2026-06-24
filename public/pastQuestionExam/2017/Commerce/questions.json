@@ -1,0 +1,366 @@
+{
+  "quizId": "jamb_commerce_2017",
+  "title": "JAMB Commerce 2017",
+   "questions": [
+    {
+      "id": 1,
+      "category": "Commerce",
+      "question": "The rate where a country's exports exchange for its imports is called",
+      "options": ["terms of payments", "terms of trade", "balance of payments", "balance of trade"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Commerce",
+      "question": "The use of coin-operated machines to sell goods is a form of",
+      "options": ["mail-order selling", "personal selling", "retailing", "wholesaling"],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Commerce",
+      "question": "The insurance policy which provides full cover against all risks at sea is known as",
+      "options": [
+        "marine voyage policy insurance",
+        "marine freight insurance",
+        "policy free of particular average",
+        "policy with particular average"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "category": "Commerce",
+      "question": "The practices by which an insurance company accepts a very large risk and later shares it with other insurance companies is called",
+      "options": ["contribution", "indemnity", "subrogation", "re-insurance"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Commerce",
+      "question": "A machine which enables sales without the physical presence of a sales attendant is a",
+      "options": ["vending machine", "computer machine", "fax machine", "telex machine"],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Commerce",
+      "question": "What document is required when a country imposes ad valorem import duties on goods?",
+      "options": ["consular invoice", "a bill of lading", "a shipping note", "a mail transfer"],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Commerce",
+      "question": "A business whose owners enjoy loan facilities on the basis of personal goodwill is a",
+      "options": ["community bank", "co-operative society", "commercial bank", "thrift society"],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Commerce",
+      "question": "Which of the following is not a veritable source of funds to a public limited liability company?",
+      "options": [
+        "advances and loans from bank",
+        "government financial grants",
+        "funds from the sale of shares",
+        "internally generated funds"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Commerce",
+      "question": "The term Plc implies that the shares are available",
+      "options": [
+        "publicly on the stock exchange",
+        "publicly in commercial bank",
+        "privately on the stock exchange",
+        "to the public at the company"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Commerce",
+      "question": "Which of these is both merit and demerit in partnership?",
+      "options": [
+        "its unlimited nature",
+        "the number of partners",
+        "the withdrawal of a major partner",
+        "the bearing of risk"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Commerce",
+      "question": "A factor necessary for siting of a warehouse is nearness to",
+      "options": ["labour", "capital", "consumers", "raw materials"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Commerce",
+      "question": "Pooling of risk in insurance means that",
+      "options": [
+        "two people can pool their risks to be insured",
+        "compensations are paid out of a common fund",
+        "insurance companies should encourage taking risks",
+        "two insurance companies can buy two policies"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Commerce",
+      "question": "Which of the following countries are members of the Lake Chad Basin Commission?",
+      "options": [
+        "Benin and Nigeria",
+        "Nigeria and Mali",
+        "Niger and Cameroon",
+        "Chad and Benin"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Commerce",
+      "question": "A core investor in the current phase of privatization in Nigeria is one who",
+      "options": [
+        "has the technical know-how of the enterprises",
+        "can mobilize foreign currency equivalent to the value of enterprises",
+        "will be at the core of the enterprises",
+        "can afford to buy most of the shares of the enterprises"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Commerce",
+      "question": "The process of dividing tasks into jobs and departments and delegating authority is known as",
+      "options": ["organizing", "staffing", "leading", "directing"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Commerce",
+      "question": "Communication process involves the transmission of a message over a selected channel to the",
+      "options": ["encoder", "receiver", "audience", "sender"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Commerce",
+      "question": "A transporter who had to sell perishable goods without the prior authority of the owner becomes an agent by",
+      "options": ["estoppel", "conduct", "necessity", "ratification"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Commerce",
+      "question": "Poor sewage disposal, oil spill and indiscriminate refuse dumping all lead to",
+      "options": [
+        "land and water pollution",
+        "air and water pollution",
+        "land pollution",
+        "water pollution"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Commerce",
+      "question": "A major function of a Chamber of Commerce is",
+      "options": [
+        "promoting both home and foreign trade",
+        "increasing productivity",
+        "maximizing profit",
+        "promoting trade in a particular industry"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Commerce",
+      "question": "Which of the middlemen in the channel of distribution has title to the goods he distributes?",
+      "options": [
+        "the retailer",
+        "the limited wholesaler",
+        "the agents",
+        "the merchant wholesaler"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Commerce",
+      "question": "A seller attracts and retains patronage by",
+      "options": [
+        "rendering pre-sales services",
+        "enhancing sales promotion",
+        "rendering customer service",
+        "enhancing public relations"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Commerce",
+      "question": "A bond which attracts only interest but leaves the capital unpaid is referred to as",
+      "options": [
+        "a redeemable bond",
+        "an irredeemable bond",
+        "a long-term loan",
+        "a development bond"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Commerce",
+      "question": "An announcement of a person's willingness to enter into a contract is referred to as",
+      "options": ["consideration", "an acceptance", "a proxy", "an offer"],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Commerce",
+      "question": "The macro-environmental forces and trends which are a constraint on business operations are referred to as",
+      "options": ["external factors", "internal factors", "economic factors", "technological factors"],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Commerce",
+      "question": "A proposed company may not be registered if",
+      "options": [
+        "it has no paid up capital",
+        "it has no asset of its own",
+        "it does not put 'limited' after its proposed name",
+        "the name conflicts with that of another"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Commerce",
+      "question": "An example of a cartel is",
+      "options": ["EU", "AU", "OPEC", "ECOWAS"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Commerce",
+      "question": "In which of the following will the number of words used determine the cost of message sent?",
+      "options": ["E-mail", "Telex", "Telegram", "Telephone"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Commerce",
+      "question": "The transmission of telephone services from one country to another is facilitated by",
+      "options": [
+        "international facility",
+        "communication satellite",
+        "internet services",
+        "interconnectivity"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Commerce",
+      "question": "After-sales service is a function usually rendered by",
+      "options": ["an entrepreneur", "an agent", "a wholesaler", "a retailer"],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Commerce",
+      "question": "The activity which entails buying of goods in bulk and selling in small quantities to retailers is",
+      "options": ["wholesaling", "assembling", "retailing", "merchandising"],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Commerce",
+      "question": "An individual that links the producer with the retailer is",
+      "options": ["a principal", "an agent", "an entrepreneur", "a wholesaler"],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Commerce",
+      "question": "One of the functions of a retailer is the",
+      "options": [
+        "breaking of bulk",
+        "financing of production activities",
+        "provision of credit facilities to relations",
+        "provision of jobs for customers"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Commerce",
+      "question": "The type of letters that are delivered through the normal mail or by airmail express service is referred to as",
+      "options": ["airmail letters", "inland letters", "registered letters", "express letters"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Commerce",
+      "question": "A business organization that exploits the capabilities of a member to remedy the weaknesses of another is a",
+      "options": ["co-operative", "joint venture", "partnership", "nominal partnership"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Commerce",
+      "question": "Use the table below to answer questions 35 and 36. Name: Mr. N, Insured Amount: ₦25,000, Actual Value: ₦100,000, Actual Loss: ₦30,000. If Mr. N takes a fire insurance policy with average clause, his compensation will be",
+      "options": ["₦70,000", "₦75,000", "₦5,000", "₦7,500"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Commerce",
+      "question": "What insurance principle has Mr. R violated if he decides to overstate the actual value of his property?",
+      "options": ["uberrimae fidei", "subrogation", "indemnity", "insurable interest"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Commerce",
+      "question": "Insurance against burglary is an example of",
+      "options": [
+        "non-indemnity insurance",
+        "fidelity guarantee insurance",
+        "non-insurable risk",
+        "indemnity insurance"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Commerce",
+      "question": "The principle which requires the insurance company to disclose to the proposer all material facts of the risk to be covered is",
+      "options": ["contribution", "subrogation", "proximate cause", "uberrimae fidei"],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Commerce",
+      "question": "The document that explains the types of shares available for sale to the public is",
+      "options": ["an invoice", "an open indent", "a closed indent", "a prospectus"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Commerce",
+      "question": "Which of the following attracts only interest but leaves the capital unpaid?",
+      "options": ["a redeemable bond", "a long-term loan", "a development bond", "an irredeemable bond"],
+      "answer": "A"
+    }
+  ]
+}

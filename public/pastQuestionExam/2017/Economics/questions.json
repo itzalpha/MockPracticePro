@@ -1,0 +1,417 @@
+{
+  "quizId": "jamb_economics_2017",
+  "year": 2017,
+  "title": "2017 JAMB Economics Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Economics",
+      "question": "If the arithmetic mean of 2, 3, 5, 8, Z, 10 and 12 is 7, what is the value of Z?",
+      "options": ["8", "9", "10", "7"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Economics",
+      "question": "The most important function of agriculture to the Nigerian economy is",
+      "options": [
+        "the guarantee of food security",
+        "technical skill development",
+        "technological development",
+        "industrial development"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Economics",
+      "question": "Given that Qd = 15 - 2P and Qs = 5 + 3P, determine the equilibrium price.",
+      "options": ["N3.00", "N5.00", "N2.00", "N6.00"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Economics",
+      "question": "Scale of preference is referred to as the",
+      "options": [
+        "choices consumers make",
+        "array of consumer's needs",
+        "consumer preference for luxurious goods",
+        "consumer wants in order of priority"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Economics",
+      "question": "One of the basic assumptions of monopoly is",
+      "options": [
+        "perfect information of the market condition",
+        "the ability to either control price or output",
+        "perfect mobility of factors of production",
+        "large number of buyers and sellers"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Economics",
+      "question": "The major advantage of a public limited liability company over a private limited liability company is",
+      "options": [
+        "limited liability enjoyed by owner",
+        "separate legal entity",
+        "easy transferability of shares",
+        "perpetual existence"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Economics",
+      "question": "The main activity in the upstream oil sector in Nigeria is",
+      "options": [
+        "marketing of petroleum products",
+        "distribution of petroleum products",
+        "extraction of crude oil",
+        "refining of crude oil"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Economics",
+      "question": "The natural growth of population is calculated as",
+      "options": [
+        "birth rate + death rate",
+        "labour force + dependant",
+        "death rate - birth rate",
+        "birth rate - death rate"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Economics",
+      "question": "The study of age structure of a population is important because it",
+      "options": [
+        "determine the exchange rate",
+        "provide the government with statistics on the prevailing interest rate",
+        "reveals the cost of living",
+        "provides the government with statistics on present size of the labour force"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Economics",
+      "question": "If the demand for palm oil is for the purpose of soap production and cooking, the demand is said to be",
+      "options": ["competitive", "complementary", "composite", "derived"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Economics",
+      "question": "The institution established to enhance the activities of Nigeria's exports is",
+      "options": [
+        "Nigerian Export and Import Bank",
+        "Import-substitution strategy",
+        "Nigeria Export Promotion Council",
+        "Bank of Industry"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Economics",
+      "question": "From the pie chart above, the percentage contribution of entrepreneur is",
+      "options": ["2.77%", "33.33%", "27.70%", "3.33%"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Economics",
+      "question": "A sustained increase in per capita income accompanied by an increase in output is",
+      "options": [
+        "economies of scale",
+        "economic efficiency",
+        "economic development",
+        "economic growth"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Economics",
+      "question": "The reward for capital as a factor of production is",
+      "options": ["interest", "rent", "profit", "wage"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Economics",
+      "question": "The type of inflation that emanates from excess demand over supply is",
+      "options": [
+        "galloping inflation",
+        "cost-push inflation",
+        "demand-pull inflation",
+        "imported inflation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Economics",
+      "question": "Which of the following problems is associated with national income measurement?",
+      "options": [
+        "High interest rate",
+        "Inflation and deflation",
+        "Overpopulation",
+        "population growth"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Economics",
+      "question": "Freedom of consumption and production are characteristics of",
+      "options": ["socialism", "feudalism", "capitalism", "communism"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Economics",
+      "question": "Cost of raw materials in production is an example of",
+      "options": ["marginal cost", "variable cost", "total cost", "fixed cost"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Economics",
+      "question": "Foreign exchange control in Nigeria is administered by the",
+      "options": [
+        "Money deposit banks",
+        "Central Bank of Nigeria",
+        "Discount houses",
+        "Security and Exchange Commission"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Economics",
+      "question": "From the pie chart above, determine the contribution of capital if the total contribution of all factors is",
+      "options": ["₦12.50 million", "₦142.50 million", "₦50 million", "₦7.50 million"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Economics",
+      "question": "The volume of output in an economy is determined by",
+      "options": [
+        "the foreign exchange rate",
+        "the standard of living of citizens",
+        "population density of a country",
+        "efficiency in the use of factors of production"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Economics",
+      "question": "Given Qd = 30 - 3P, Qs = 9P - 18. Determine the equilibrium quantity",
+      "options": ["18", "20", "25", "27"],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Economics",
+      "question": "In Nigeria, industrial development can be enhanced by",
+      "options": [
+        "ensuring stable prices for manufactured goods",
+        "reducing government expenditure on imported goods",
+        "providing efficient infrastructure",
+        "increasing the rate of interest"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Economics",
+      "question": "",
+      "options": [],
+      "answer": ""
+    },
+    {
+      "id": 25,
+      "category": "Economics",
+      "question": "Capital gains tax is an example of",
+      "options": ["Value Added Tax", "purchase tax", "sales tax", "income tax"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Economics",
+      "question": "Which of the following is NOT a source of government revenue?",
+      "options": [
+        "Taxes, fees, licenses and fines",
+        "Interest, dividends, profits and earnings",
+        "Personal income, disposable income and transfer earnings",
+        "Grants, aids and borrowing"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Economics",
+      "question": "One of the important qualities that money must possess is",
+      "options": ["heterogeneity", "easy availability", "homogeneity", "flexibility in value Price"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Economics",
+      "question": "The graph above represents",
+      "options": [
+        "a decrease in quality supplied",
+        "an increase in supply",
+        "an increase in quantity supplied",
+        "a decrease in supply"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Economics",
+      "question": "From the diagram above, the arrow marked M indicates",
+      "options": [
+        "payments made for goods and services",
+        "payments made to factors of production",
+        "the flow of capital goods",
+        "the flow of economics rent"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Economics",
+      "question": "A change in the quantity supplied of a commodity is influenced by",
+      "options": [
+        "the price of substitutes",
+        "the price of the commodity",
+        "consumer's tastes",
+        "technological know-how"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Economics",
+      "question": "Table: Price(₦) 6(20), 5(16). From the table above, calculate the elasticity of demand",
+      "options": ["0.03", "0.30", "0.33", "0.04"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Economics",
+      "question": "One of the functions of money deposit banks in economic development is",
+      "options": [
+        "that it is banker to the government",
+        "the provision of credits facilities",
+        "the formulation of monetary policies",
+        "issuing of currency notes"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Economics",
+      "question": "One of the arguments against the practice of monopoly is",
+      "options": [
+        "merging of producers",
+        "competition",
+        "exploitation",
+        "non-government ownership"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Economics",
+      "question": "The main reason why countries engaged in international trade is the",
+      "options": [
+        "opportunity to earn high profit in trading",
+        "use of capital-intensive method of productions",
+        "difference in their endowment of economic resources",
+        "difference in the population structure"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Economics",
+      "question": "Table: Cup of milk taken 1(18,18), 2(24,6), 3(29,5), 4(X,3), 5(34,2), 6(35,1), 7(35,0). Total utility and Marginal utility. From the table above, what is the value X?",
+      "options": ["32", "35", "34", "30"],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Economics",
+      "question": "Table: Quantity consumed 0(0,--), 1(10,10), 2(15,5), 3(17,2), 4(18,1), 5(18,0). Total utility and Marginal utility. From the table above, it can be inferred that there is",
+      "options": [
+        "diminishing returns to scale",
+        "excess of demand",
+        "diminishing marginal utility",
+        "diminishing marginal productivity"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Economics",
+      "question": "A well conducted census is important for",
+      "options": [
+        "economic planning",
+        "providing economic opportunities in the rural areas",
+        "distribution of educational materials in the cities",
+        "revenue generation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Economics",
+      "question": "The cost-saving advantages which a large firm can achieve on its own is called",
+      "options": [
+        "internal economies of scale",
+        "diseconomies of large scale",
+        "external diseconomies of scale",
+        "external economies of scale"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Economics",
+      "question": "A country uses the foreign exchange control measure to eliminate balance of payments deficit by",
+      "options": [
+        "limiting her imports to its currency value of exports",
+        "limiting her exports to its currency value of imports",
+        "overvaluing the country's currency",
+        "reducing the nation's domestic price level"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Economics",
+      "question": "The role of IBRD as an international institution is to",
+      "options": [
+        "improve trading among member nations",
+        "finance private businesses in member nations",
+        "facilitate the development of infrastructure in member nations",
+        "solve the problem of balance of payments of member nations"
+      ],
+      "answer": "C"
+    }
+  ]
+}

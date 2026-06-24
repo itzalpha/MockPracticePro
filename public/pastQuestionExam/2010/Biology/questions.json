@@ -1,0 +1,407 @@
+{
+  "quizId": "jamb_biology_2010",
+  "title": "JAMB Biology 2010",
+  "questions": [
+   
+ 
+    {
+      "id": 1,
+      "category": "Biology",
+      "question": "Which Biology Question Paper Type is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Biology",
+      "question": "Which of the following characterizes a mature plant cell?",
+      "options": [
+        "the cytoplasm fills up the entire cell space",
+        "the nucleus is pushed to the centre of the cell",
+        "the cell wall is made up of cellulose",
+        "the nucleus is small and irregular in shape"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Biology",
+      "question": "Which of the following is NOT a function of the nucleus of a cell?",
+      "options": [
+        "it controls the life processes of the cell",
+        "it translates genetic information for the manufacture of proteins",
+        "it stores and carries hereditary information",
+        "it is reservoir of energy for the cell"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Biology",
+      "question": "The dominant phase in the life cycle of a fern is the?",
+      "options": ["gametophyte", "prothallus", "sporophyte", "antheridium"],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Biology",
+      "question": "Parental care is exhibited by",
+      "options": ["toads", "snails", "earthworms", "birds"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Biology",
+      "question": "With respect to their decreasing dependence on aquatic conditions for reproduction, which of the following is the correct arrangement of the animals represented?",
+      "image": "diagrams/q6.png",
+      "options": ["I, IV, II and III", "IV, III, II and I", "I, II, IV and III", "III, II, IV and I"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Biology",
+      "question": "Which of the animals represents the oldest creatures in terms of evolutionary history?",
+      "image": "diagrams/q6.png",
+      "options": ["III", "II", "I", "IV"],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Biology",
+      "question": "Which of the following groups of cells is devoid of true nuclei?",
+      "options": ["algae", "monera", "fungi", "viruses"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Biology",
+      "question": "The main function of the feathers covering the part labelled I is to",
+      "image": "diagrams/q9-10.png",
+      "options": [
+        "prevent ectoparasites from attacking the animal",
+        "generate heat to keep the animal warm",
+        "provide some power for flight",
+        "serve as insulator to maintain body heat"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Biology",
+      "question": "Based on the shape and structure of the beak and feet, the bird represented is likely to feed mainly on",
+      "image": "diagrams/q9-10.png",
+      "options": ["flesh", "fruits", "seeds", "nectar"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Biology",
+      "question": "Which of the following is true of the transverse section of a dicot system?",
+      "options": [
+        "the epidermis is completely encircled by the cortex",
+        "the xylem is more interiorly located than the phloem",
+        "the cambium lies between the cortex and the vascular bundles",
+        "the vascular bundles are randomly scattered within the cortex"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Biology",
+      "question": "The movement of material in the xylem and phloem tissues of the plant are represented by the arrows labelled",
+      "image": "diagrams/q12-13.png",
+      "options": ["III and IV respectively", "II and I respectively", "I and II respectively", "I and III respectively"],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Biology",
+      "question": "During photosynthesis, the arrow labelled II represents the",
+      "image": "diagrams/q12-13.png",
+      "options": [
+        "escape of mineral salts",
+        "absorption of energy from the sun",
+        "release of carbon (IV) oxide",
+        "release of oxygen as a by-product"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Biology",
+      "question": "Which of the following is lacking in the diet of a person with kwashiorkor?",
+      "options": ["vitamins", "proteins", "carbohydrates"],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Biology",
+      "question": "The mode of nutrition of sun dew and bladder wort can be described as",
+      "options": ["autotrophic", "saprophytic", "holozoic", "chemosynthetic"],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Biology",
+      "question": "When the mixture of a food substance and Benedict's solution was warmed, the solution changed from blue to black-red. This indicates the presence of",
+      "options": ["reducing sugar", "fatty acid", "sucrose", "amino acid"],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Biology",
+      "question": "The primary structure responsible for pumping blood for circulation through the mammalian circulatory systems is the",
+      "options": ["veins", "right auricle", "arteries", "left ventricle"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Biology",
+      "question": "Circulation of blood to all parts of the body except the lungs is through",
+      "options": ["the pulmonary artery", "systemic circulation", "the lymphatic system", "pulmonary circulation"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Biology",
+      "question": "Yeast respires anaerobically to convert simple sugar to carbon (IV) oxide and",
+      "options": ["alcohol", "acid", "oxygen", "water"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Biology",
+      "question": "The sheet of muscle that separates the thoracic and the abdominal cavities is the",
+      "options": ["diaphragm", "intercostal muscle", "pleural membrane", "pericardium"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Biology",
+      "question": "The oily substance that lubricates the mammalian hair to keep it flexible and water repellent is secreted by the",
+      "options": ["sweet glands", "sebaceous glands", "fatty cells", "granular layer"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Biology",
+      "question": "The outer layer of the kidney where the Bowman's capsules are found is the",
+      "options": ["cortex", "pelvis", "medulla", "pyramid"],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Biology",
+      "question": "Which of the following stimuli is likely to elicit a nastic response in an organism?",
+      "options": ["Touch", "Light intensity", "Chemical substances", "Gravity"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Biology",
+      "question": "In the male reproductive system of a mammal, sperm is stored in the",
+      "options": ["van deferens", "urethra", "epididymis", "seminiferous tubules"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Biology",
+      "question": "Chemosynthetic organisms are capable of manufacturing their food from simple inorganic substances through the process of",
+      "options": ["oxidation", "denitrification", "reduction", "phosphorylation"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Biology",
+      "question": "The part of the human gut that has an acidic content is the",
+      "options": ["stomach", "duodenum", "ileum", "colon"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Biology",
+      "question": "I. Stomata → Spirogyra II. Alveoli → Earthworm III. Malpighian tubule → Mammal IV. Contractile vacuole → Protozoa. Which of the above structures is correctly matched with the organisms in which it is found?",
+      "options": ["III", "II", "I", "IV"],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Biology",
+      "question": "A food chain always begins with a",
+      "options": ["consumer", "decomposer", "producer", "primary consumer"],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Biology",
+      "question": "Mycorrhizae promote plant growth by",
+      "options": [
+        "absorbing inorganic ions from the soil",
+        "protecting it from infection",
+        "helping it to utilize atmospheric nitrogen",
+        "serving as a growth regulator"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Biology",
+      "question": "The barrier between maternal and foetal blood is the",
+      "options": ["placenta", "liver", "umbilical chord", "uterine wall"],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Biology",
+      "question": "The blood component that has the greatest affinity for oxygen is the",
+      "options": ["lymphocytes", "leucocytes", "erythrocytes", "thrombocytes"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Biology",
+      "question": "Which of the following organisms is mainly found in the marine habitat?",
+      "options": ["Achatina", "Tilapia", "Dog fish", "Tortoise"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Biology",
+      "question": "The two halves of the pelvic girdle are joined together at the",
+      "options": ["public symphysis", "ilium", "pubis", "obturator foramen"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Biology",
+      "question": "I. Adoption of appropriate nocturnal habits II. Burrowing III. Adjusting their internal body temperature. IV. Possession of many sweat pores. Which of the above are ways in which desert animals adapt to extreme heat of the environment?",
+      "options": ["I and IV only", "II and III only", "I and II only", "I, II and III only"],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Biology",
+      "question": "Low annual rainfall, sparse vegetation, high diurnal temperatures and cold nights are characteristic features of the",
+      "options": ["tropical rainforest", "desert", "montane forest", "guinea savanna"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Biology",
+      "question": "The activity of an organism which affects the survival of another organism in the same habitat constitutes",
+      "options": ["an edaphic factor", "an abiotic factor", "a biotic factor", "a physiographic factor"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Biology",
+      "question": "The average number of individuals of a species per unit area of the habitat is the",
+      "options": ["population density", "population frequency", "population size", "population distribution"],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Biology",
+      "question": "The vector for yellow fever is",
+      "options": ["Aedes mosquito", "Anopheles mosquito", "tsetse fly", "blackfly"],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Biology",
+      "question": "The loss of soil through erosion can be reduced by",
+      "options": ["watering", "crop rotation", "manuring", "irrigation"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Biology",
+      "question": "The protozoan plasmodium falciparum is transmitted by",
+      "options": ["female Anopheles mosquitoes", "female Aedes mosquitoes", "female Culex mosquitoes", "Female blackfly"],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Biology",
+      "question": "A dilute solution of phenylthiocarbamide tastes bitter to some people and is tasteless to others. This is an example of",
+      "options": ["taste bud variation", "discontinuous variation", "morphological variation", "continuous variation"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Biology",
+      "question": "In which plantation are all the trees between the height of 2-4m?",
+      "image": "diagrams/q42-43.png",
+      "options": ["III", "II", "I", "IV"],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Biology",
+      "question": "Which of the following is a true feature of plantation II?",
+      "image": "diagrams/q42-43.png",
+      "options": [
+        "it has the highest number of trees of about 2m high.",
+        "it has highest number of trees",
+        "it has the highest number of tall trees",
+        "the height of all its trees range between 2m and 6m"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Biology",
+      "question": "Thyroxine and adrenalin are examples of hormones which control",
+      "options": ["blood grouping", "tongue rolling", "behavioural patterns", "colour variation"],
+      "answer": "C"
+    },
+    {
+      "id": 45,
+      "category": "Biology",
+      "question": "A pair of genes that control a trait is referred to as",
+      "options": ["an allele", "recessive", "dominant", "a hybrid"],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "category": "Biology",
+      "question": "The chromosome number of a cell before and after the process of meiosis is conventionally represented as",
+      "options": ["2n → 2n", "n → n", "n → 2n", "2n → n"],
+      "answer": "D"
+    },
+    {
+      "id": 47,
+      "category": "Biology",
+      "question": "If both parents are heterozygous for a trait, the probability that an offspring will be recessive for that trait is",
+      "options": ["3/4", "1/2", "1/4", "1"],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Biology",
+      "question": "At what stage in the life history of a mammal is the sex of an individual set?",
+      "options": ["at adolescence", "at puberty", "at birth", "at conception"],
+      "answer": "B"
+    },
+    {
+      "id": 49,
+      "category": "Biology",
+      "question": "The main distinguishing features between the soldier termite and other members of the caste are the",
+      "options": [
+        "presence of wings, possession of a small head and large thorax",
+        "presence of wings, possession of a large thorax and a small head",
+        "absence of wings, possession of strong mandibles and a large head",
+        "absence of wings, possession of big head and the absence of mandible"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 50,
+      "category": "Biology",
+      "question": "The flippers of a whale and the fins of a fish are examples of",
+      "options": ["divergent evolution", "coevolution", "continuous variation", "convergent evolution"],
+      "answer": "A"
+    }
+
+  ]
+}

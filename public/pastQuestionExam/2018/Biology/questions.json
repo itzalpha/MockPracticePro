@@ -1,0 +1,368 @@
+{
+  "quizId": "jamb_biology_2018",
+  "title": "JAMB Biology 2018",
+    "questions": [
+    {
+      "id": 1,
+      "category": "Biology",
+      "question": "A group of closely related organisms capable of interbreeding to produce fertile offspring are known as members of a",
+      "options": ["kingdom", "class", "family", "species"],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Biology",
+      "question": "A beaker of pond water containing few specimens of Euglena was placed in a dark room for two weeks. At the end of this period, the specimens of Euglena were still alive because they were",
+      "options": [
+        "able to carry out holozoic nutrition",
+        "able to carry out photosynthesis using carbon dioxide in the pond water",
+        "better adapted to life in darkness than to life in light",
+        "not overcrowded"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Biology",
+      "question": "The cytoplasm of the cell is considered a very important component because it",
+      "options": [
+        "regulates the amount of energy in the cell",
+        "suspends all cell organelles",
+        "is the outermost part of the cell",
+        "is solely responsible for cell division"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Biology",
+      "question": "After an hour, the level of water in the thistle funnel will",
+      "image": "diagrams/q4-6.png",
+      "options": ["rise", "fall", "remain the same", "double"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Biology",
+      "question": "The experiment is used to demonstrate the process of",
+      "image": "diagrams/q4-6.png",
+      "options": ["transpiration", "water culture", "diffusion", "osmosis"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Biology",
+      "question": "In a plant cells, the role of the membrane is played by the",
+      "image": "diagrams/q4-6.png",
+      "options": ["nucleolus", "cell wall", "cytoplasm", "mitochondrion"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Biology",
+      "question": "Red blood cells were found to have burst open after being placed in distilled water for an hour. This phenomenon is known as",
+      "options": ["plasmolysis", "diffusion", "haemolysis", "wilting"],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Biology",
+      "question": "The curvature movement of plants in response to the stimulus of water is called",
+      "options": ["hydrotropism", "geotropism", "phototropism", "thigmotropism"],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Biology",
+      "question": "The overall reaction in glycolysis can be summarised as",
+      "options": [
+        "C6H12O5 → C3H4O3 + 4H + ATP",
+        "C6H12O6 → 2C3H4O3 + 4H + 2ATP",
+        "C6H12O6 → 2C3H4O3 + 4H + ADP",
+        "C6H12O6 → 2C3H4O3 + 4H + 2ADP"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "Biology",
+      "question": "The longest bone in the body is the",
+      "options": ["humerus", "femur", "scapula", "tibia"],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Biology",
+      "question": "Which of the following structures is not a skeletal material?",
+      "options": ["Chitin", "Cartilage", "Bone", "Muscle"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Biology",
+      "question": "The reason why the flow of blood through the capillaries is very slow is",
+      "options": [
+        "because the walls of capillaries are very thin",
+        "to avoid high blood pressure",
+        "to ensure that the individual does not get dizzy",
+        "to allow adequate time for exchange of materials"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Biology",
+      "question": "Which of the following groups of organisms has kidney as their excretory organ?",
+      "options": [
+        "Fishes, amphibians, birds, man",
+        "Fishes, amphibians, annelids, insects",
+        "Fishes, reptiles, birds, tapeworms",
+        "Fishes, protozoans, amphibians, man"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Biology",
+      "question": "Which of the following features is not a characteristic of arteries? Arteries",
+      "options": [
+        "possess valves at intervals throughout their length",
+        "have thick muscular and elastic walls",
+        "carry blood away from the heart",
+        "transport oxygenated blood with the exception of the pulmonary artery"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Biology",
+      "question": "The graph below shows the results of a laboratory investigation which measured the body temperatures of a lizard and a bird under changing artificial conditions. Which of the statements below is valid?",
+      "image": "diagrams/q15-16.png",
+      "options": [
+        "The bird's blood was always warmer than that of the lizard",
+        "The body temperature of the bird varied less than that of the lizard during changes in environmental temperature",
+        "The body temperature of the bird remained constant despite changes in environmental temperature",
+        "The body temperature of the lizard was always close to that of the environmental temperature"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Biology",
+      "question": "What physiological term can be used to describe the regulation of the body temperature of the lizard?",
+      "image": "diagrams/q15-16.png",
+      "options": ["Homeostasis", "Homeothermy", "Poikilothermy", "Osmoregulation"],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Biology",
+      "question": "The reason why hospitals use saline solutions as drip instead of water is",
+      "options": [
+        "because salt is a preservative",
+        "to prevent contamination of the body",
+        "to maintain the composition of body fluids",
+        "to increase the number of blood cells"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Biology",
+      "question": "The part of the ear which contains nerve cells sensitive to sound vibrations is the",
+      "options": ["cochlea", "ampulla", "tympanum", "malleus"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Biology",
+      "question": "Spectacles with convex lenses correct long-sightedness by",
+      "options": [
+        "converging the light rays before they enter the eye",
+        "diverging the light rays before they enter the eye",
+        "reducing light intensity before it enters the eye",
+        "increasing light intensity before it enters the eye"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Biology",
+      "question": "A seed of a flowering plant can best be described as",
+      "options": [
+        "radicle and plumule",
+        "the developed ovule",
+        "the embryo and endosperm",
+        "developed ovary"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Biology",
+      "question": "Which of the following processes removes carbon from the atmosphere?",
+      "options": ["Putrefaction", "Photosynthesis", "Volcanic eruption", "Burning fuels"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Biology",
+      "question": "Which of the following cycles involves the process of precipitation and transpiration?",
+      "options": ["Water cycle", "Carbon cycle", "Nitrogen cycle", "Oxygen cycle"],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Biology",
+      "question": "What is the critical limiting factor for plants below the photic zone in an aquatic ecosystem?",
+      "options": [
+        "Availability of nutrients",
+        "Availability of water",
+        "Intensity of light",
+        "Carbon dioxide concentration"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Biology",
+      "question": "Which of the following instruments is used to estimate the number of plants in a habitat?",
+      "options": ["Pooter", "Pitfall trap", "Quadrat", "Sweep net"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Biology",
+      "question": "Which of the following statements is true about sandy soil? It",
+      "options": [
+        "has limited air space",
+        "is light and easy to dig",
+        "drains slowly",
+        "is heavy and poorly aerated"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Biology",
+      "question": "Which of the following organisms is a primary consumer?",
+      "options": ["Dog", "Sheep", "Grass", "Fungus"],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Biology",
+      "question": "Study the diagram of a food chain shown below and use it to answer question 27 and 28. P → Q → R → S → T. The organism designated P in the food chain above is normally sustained by energy from",
+      "options": ["sunlight", "carbohydrates", "green plants", "mineral salts"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Biology",
+      "question": "Which of the following statements best describes the organism designated R? It",
+      "options": [
+        "feeds on S",
+        "is a primary consumer",
+        "is a producer as well as a consumer",
+        "is a secondary consumer"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Biology",
+      "question": "Which of the following diseases is not hereditary?",
+      "options": ["Albinism", "Scabies", "Haemophilia", "Colour blindness"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Biology",
+      "question": "The immediate product of meiosis in flowering plants is the",
+      "options": ["sporophyte", "gametophyte", "zygote", "pollen grains"],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Biology",
+      "question": "DNA in eukaryotic cells is contained in the",
+      "options": ["central vacuole", "nucleus", "lysosome", "golgi body"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Biology",
+      "question": "A man who is heterozygous for the disease haemophilia marries a woman who is double recessive for haemophilia. What percentage of their offspring would have the disease?",
+      "options": ["0%", "25%", "50%", "75%"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Biology",
+      "question": "Cytokinesis of mitosis is a process that ensures that",
+      "options": [
+        "each daughter cell gets the necessary organelles",
+        "there is distribution of a complete set of genes into each daughter cell",
+        "daughter cells inherit new genetic combinations",
+        "worn out organelles are excluded from daughter cells"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Biology",
+      "question": "An animal which is active during the day is known as a",
+      "options": ["nocturnal animal", "diurnal animal", "terrestrial animal", "homoiothermic animal"],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Biology",
+      "question": "Evidence of evolution include the following except",
+      "options": [
+        "fossil records",
+        "comparative anatomy",
+        "mutation of genes",
+        "geographical distribution of organisms"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Biology",
+      "question": "The diagram shows that the organisms are",
+      "image": "diagrams/q36-37.png",
+      "options": ["hermaphrodite", "viviparous", "oviparous", "ovoviviparous"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Biology",
+      "question": "The breeding posture illustrated in the diagram is known as",
+      "image": "diagrams/q36-37.png",
+      "options": ["mating", "amplexus", "courtship display", "reproductive swimming"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Biology",
+      "question": "An accurate identification of a rapist can be carried out by conducting a",
+      "options": ["RNA analysis", "DNA analysis", "blood group test", "behavioural traits test"],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Biology",
+      "question": "A boy who is fond of swimming in a pond finds himself passing urine with traces of blood. He is likely to have contracted",
+      "options": ["schistosomiasis", "onchocerciasis", "poliomyelitis", "salmonellosis"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Biology",
+      "question": "The flippers of a whale and the fins of a fish are examples of",
+      "options": ["divergent evolution", "coevolution", "continuous variation", "convergent evolution"],
+      "answer": "D"
+    }
+  ]
+}

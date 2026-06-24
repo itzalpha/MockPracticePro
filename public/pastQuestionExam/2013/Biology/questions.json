@@ -1,0 +1,388 @@
+{
+  "quizId": "jamb_biology_2013",
+  "title": "JAMB Biology 2013",
+   "questions": [
+    {
+      "id": 1,
+      "category": "Biology",
+      "question": "Which Question Paper Type of Biology is given to you?",
+      "options": ["Type D", "Type I", "Type B", "Type U"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Biology",
+      "question": "The process in which complex substances are broken down into simpler ones is referred to as",
+      "options": ["anabolism", "catabolism", "metabolism", "tropism"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Biology",
+      "question": "The organ which is sensitive to light in Euglena is the",
+      "options": ["gullet", "flagellum", "chloroplast", "eyespot"],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Biology",
+      "question": "The organelles present in cells that are actively respiring and photosynthesizing are",
+      "options": [
+        "lysosomes and ribosomes",
+        "Golgi apparatus and endoplasmic reticulum",
+        "nucleus and centrioles",
+        "mitochondria and chloroplast"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Biology",
+      "question": "Taenia solium can be found in",
+      "options": ["cow", "goat", "dog", "pig"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Biology",
+      "question": "The structure labelled II is the",
+      "image": "diagrams/q6-7.png",
+      "options": ["spermathecal pore", "cocoon", "clitellum", "chaetae"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Biology",
+      "question": "The organism is found in soils rich in",
+      "image": "diagrams/q6-7.png",
+      "options": ["mud", "humus", "clay", "sand"],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Biology",
+      "question": "Which of the following describes a characteristic of arthropods?",
+      "options": [
+        "The organism finds it easy to grow freely",
+        "the organism has a pair of jointed appendages",
+        "the body is not divided into a number of segments",
+        "the body is covered by chitin"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Biology",
+      "question": "Which of the following distinguishes a butterfly from a moth?",
+      "options": [
+        "the wings of butterfly rest horizontally but those of moth rest vertically",
+        "Both are active during the day",
+        "they have similar antennae",
+        "the abdomen of moth is fatter than that of butterfly"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Biology",
+      "question": "Which of the following types of feathers is used for flight in birds?",
+      "options": ["Quill", "Filo plume", "Covert", "Down"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Biology",
+      "question": "The plants that grow in deserts or very dry areas are referred to as",
+      "options": ["mesophytes", "hydrophytes", "epiphytes", "xerophytes"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Biology",
+      "question": "Which of the following is the simplest living organism?",
+      "options": ["Paramecium", "Virus", "Amoeba", "Chlamydomonas"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Biology",
+      "question": "Proboscis is a structure that is mostly found in",
+      "options": ["insects", "tapeworms", "amphibians", "molluscs"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Biology",
+      "question": "The structural adaptation of desert plants for water conservation is",
+      "options": [
+        "broad leaves with numerous stomata",
+        "spongy mesophyll",
+        "spiny leaves",
+        "prominent stomata in leaves"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Biology",
+      "question": "The long and sharp clawed feet of birds is an adaptation for",
+      "options": ["crushing seeds", "scooping mud", "tearing flesh", "grasping prey"],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Biology",
+      "question": "During the manufacture of food by plants, which of the following organism use energy from the sun?",
+      "options": ["anabaena", "sulphur bacteria", "Nitrosomonas sp.", "Nitrobacter sp."],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Biology",
+      "question": "Movement of minerals and chemical compounds with a plant occurs during",
+      "options": ["osmosis", "translocation", "transpiration", "diffusion"],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Biology",
+      "question": "The enzyme that is present in the saliva is",
+      "options": ["rennin", "lipase", "pepsin", "ptyalin"],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Biology",
+      "question": "Plants that have special devices for trapping and digesting insects are",
+      "options": ["carnivorous", "symbiotic", "parasitic", "saprophytic"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Biology",
+      "question": "The process of transforming the chemical energy of cellular fuels into the high energy bonds of ATP in plants is",
+      "options": ["autotropism", "photosynthesis", "photolysis", "respiration"],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Biology",
+      "question": "Fungi are referred to as hetotrophs because they",
+      "options": ["are filamentous", "lack chlorophyll", "have mycelium", "lack roots"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Biology",
+      "question": "An example of a parasitic protozoan is",
+      "options": ["Paramecium", "Plasmodium", "Euglena", "Chlamydomonas"],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Biology",
+      "question": "Which blood cell are involved in the immune response of vertebrates?",
+      "options": ["Phagocytes", "lymphocytes", "erythrocytes", "monocytes"],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Biology",
+      "question": "The blood circulatory system of vertebrates consists of",
+      "options": [
+        "heart, arteries, capillaries and veins",
+        "heart, aorta, capillaries and veins",
+        "heart, aorta, arteries and veins",
+        "heart, vena cava, arteries, and veins"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Biology",
+      "question": "A plant tissue that carries water and mineral salts is the",
+      "options": ["cambium", "xylem", "cortex", "phloem"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Biology",
+      "question": "Which of the following helps in the clotting of blood?",
+      "options": ["Red blood cells", "White blood cells", "Plasma", "Platelets"],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Biology",
+      "question": "Which of the following forms about 55% of the volume of the blood in man?",
+      "options": ["leucocytes", "platelets", "plasma", "erythrocytes"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Biology",
+      "question": "The part of the mammalian skin involved in excretion is the",
+      "options": ["sweat glands", "Malpighian layer", "sebaceous gland", "horny layer"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Biology",
+      "question": "Which of the following is a waste product of an insect?",
+      "options": ["Alkaloids", "Uric acid", "Sweat", "Mucilage"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Biology",
+      "question": "The main structure in vertebrates that supports and protects the body is the",
+      "options": ["skeleton", "ligament", "muscle", "joint"],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Biology",
+      "question": "The chitin in the exoskeleton of many arthropods is strengthened by",
+      "options": ["lipids", "proteins", "calcium compounds", "organic salt"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Biology",
+      "question": "The transfer of pollen grains from the anther to a stigma is",
+      "options": ["propagation", "placentation", "pollination", "fertilization"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Biology",
+      "question": "The male reproductive organ of a flower is the",
+      "options": ["carpel", "stamen", "petal", "sepal"],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Biology",
+      "question": "The gland that is found just below the hypothalamus is the",
+      "options": ["parathyroid", "adrenal", "pituitary", "thyroid"],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Biology",
+      "question": "The most important plant hormone is",
+      "options": ["cytokinin", "abscisic acid", "auxin", "gibberellin"],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Biology",
+      "question": "The sensory cell that responds to dim light is referred to as the",
+      "options": ["cone", "lens", "rod", "iris"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Biology",
+      "question": "The absence of anti-diuretic hormone in humans results in",
+      "options": ["decreasing dehydration", "drastic dehydration", "eliminating dehydration", "increasing dehydration"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Biology",
+      "question": "Oestrogen is a hormone that is synthesized in the",
+      "options": ["ovaries", "testes", "anterior pituitary", "adrenal cortex"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Biology",
+      "question": "The eye defect cause by the development of cloudy areas in the lenses is",
+      "options": ["presbyopia", "glaucoma", "cataract", "astigmatism"],
+      "answer": "C"
+    },
+    {
+      "id": 40,
+      "category": "Biology",
+      "question": "A pollutant that is biodegradable is",
+      "options": ["crude oil", "heavy metals", "cellophane", "sewage"],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Biology",
+      "question": "A tropical disease caused by Trypanosoma is",
+      "options": ["sleeping sickness", "river blindness", "yellow fever", "malaria"],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "category": "Biology",
+      "question": "The solid part of the ecosystem is referred to as the",
+      "options": ["atmosphere", "hydrosphere", "biosphere", "lithosphere"],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Biology",
+      "question": "Which of the following is caused by Treponema palladium?",
+      "options": ["Gonorrhoea", "Leprosy", "Tuberculosis", "Syphilis"],
+      "answer": "D"
+    },
+    {
+      "id": 44,
+      "category": "Biology",
+      "question": "To which blood group do universal recipients belong?",
+      "options": ["B", "A", "O", "AB"],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Biology",
+      "question": "The clumping together of red blood cells is",
+      "options": ["agglutination", "fusion", "transfusion", "compatibility"],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "category": "Biology",
+      "question": "Physiological adaptation to very dry conditions in animals demonstrates",
+      "options": ["rejuvenation", "xeromorphism", "hibernation", "aestivation"],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Biology",
+      "question": "One of adaptation of Cactus opuntia to conserve water is the reduction of",
+      "options": ["internodes", "stem to leaves", "leaves to spine", "flower size"],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Biology",
+      "question": "Which of the following structure is adapted for feeding in a bird of prey?",
+      "options": [
+        "Hooked beak and sharp claws",
+        "Smooth beak and strong claws",
+        "Big beaks and strong feet",
+        "Pointed beak and strong claws"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Biology",
+      "question": "The special pigment for colour change in chameleon is",
+      "options": ["melanin", "carotenoid", "chromatin", "chromatophore"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Biology",
+      "question": "The behavioural adaptation in social insects could best be described as",
+      "options": ["symbiosis", "saprophytism", "parasitism", "commensalism"],
+      "answer": "A"
+    }
+  ]
+}

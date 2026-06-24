@@ -1,0 +1,542 @@
+{
+  "quizId": "jamb_economics_2010_type_c",
+  "year": 2010,
+  "title": "2010 JAMB Economics Questions - Paper Type C",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Economics",
+      "question": "Which Economics question paper type is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Economics",
+      "question": "Economics is the study of human behaviour as it relates to the",
+      "options": [
+        "efficient allocation of resources",
+        "production of goods",
+        "operation of companies",
+        "generation of income"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Economics",
+      "question": "The downturn in the prices of shares on stock markets is a highlight of",
+      "options": [
+        "efficient allocation of resources",
+        "the invisible hand",
+        "the regulatory nature of the market",
+        "consumer rationality"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Economics",
+      "question": "If x̄ = 6 and N = 6, determine the value of Σfx",
+      "options": ["36", "12", "1", "72"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Economics",
+      "question": "The standard deviation of a set of data is",
+      "options": [
+        "always measured from the mode",
+        "the most representative of averages",
+        "always measured from the median",
+        "a measure of dispersion"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Economics",
+      "question": "The mean is the best measure of central tendency because it",
+      "options": [
+        "is not affected by extreme values in a data",
+        "is a midpoint value in an array of data",
+        "is a balancing point in an observation",
+        "can be calculated from incomplete data"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Economics",
+      "question": "The most popular sizes of dresses and shoes are determined by the",
+      "options": ["range", "mean", "mode", "median"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Economics",
+      "question": "If the demand for a good is more elastic than its supply, the tax burden is borne",
+      "options": [
+        "equally by consumers and producers",
+        "more by producers",
+        "more by consumers",
+        "more by retailers and producers"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Economics",
+      "question": "If the price of a commodity with elastic demand increases, the revenue accruing to the producer will",
+      "options": ["double", "increase", "be constant", "decrease"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Economics",
+      "question": "An excess demand for beans will result from",
+      "options": [
+        "an increase in the price of beans",
+        "a decrease in the price of beans",
+        "an increase in the supply of beans",
+        "a decrease in the supply of beans"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Economics",
+      "question": "Consumer surplus tends to be higher when demand is",
+      "options": ["inelastic", "perfectly elastic", "elastic", "unitarily elastic"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Economics",
+      "question": "One of the assumptions of ordinal utility theory is that",
+      "options": [
+        "choice is not consistent",
+        "utility can be ranked",
+        "total utility is a function of price",
+        "satisfaction is measurable"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Economics",
+      "question": "The law of diminishing marginal utility explains why",
+      "options": [
+        "the slope of a normal demand curve is negative",
+        "an abnormal demand curve slopes upwards",
+        "the slope of a normal demand curve is positive",
+        "the consumption of inferior goods increases with income"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Economics",
+      "question": "If a consumer plans to spend 120k on four oranges but spent 80k, his consumer surplus is",
+      "options": ["₦1.50", "₦0.40", "₦1.00", "₦2.00"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Economics",
+      "question": "A set of factors that can shift the supply curve are changes in",
+      "options": [
+        "weather, price and technology",
+        "technology, weather and population",
+        "technology, price and taste",
+        "population, price and taste"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Economics",
+      "question": "If the coefficient of price elasticity of supply is greater than one, the supply is said to be",
+      "options": [
+        "perfectly elastic",
+        "fairly inelastic",
+        "infinitely inelastic",
+        "fairly elastic"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Economics",
+      "question": "If commodity X is a by-product of commodity Y, this implies that both commodities are",
+      "options": [
+        "in competitive supply",
+        "in composite supply",
+        "jointly supplied",
+        "in excess supply"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Economics",
+      "question": "In perfect competition, price is determined by the",
+      "options": ["government", "sellers", "buyers", "market"],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Economics",
+      "question": "In order to reduce hardship faced by consumers due to high prices government can introduce",
+      "options": [
+        "maximum prices",
+        "commodity boards",
+        "minimum prices",
+        "price control boards"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Economics",
+      "question": "Average product is less than marginal product when",
+      "options": [
+        "there is constant returns to scale",
+        "there is increasing returns to scale",
+        "there is decreasing returns to scale",
+        "diminishing returns set in"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Economics",
+      "question": "A firm enjoying economies of scale is said to be",
+      "options": [
+        "reducing average cost as production increases",
+        "benefiting from the activities of other firms",
+        "maximizing profits as production increases",
+        "having an upward-sloping average cost curve"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Economics",
+      "question": "The rising portion of the long-run average cost curve of a firm is an indication that it is experiencing",
+      "options": [
+        "increasing efficiency",
+        "economies of scale",
+        "diseconomies of scale",
+        "increasing marginal returns"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Economics",
+      "question": "An industry's supply curve is more likely to be elastic when firms are",
+      "options": [
+        "enjoying free entry and exit",
+        "operating at full capacity",
+        "operating below capacity",
+        "maximizing profits"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Economics",
+      "question": "One of the characteristics of monopolistic competition is that",
+      "options": [
+        "there is mobility of factors of production",
+        "no single seller dominates the market",
+        "the firms are price-takers",
+        "consumers have perfect knowledge of price"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Economics",
+      "question": "The demand curve for factors of production",
+      "options": [
+        "is perfect elastic",
+        "slopes upwards",
+        "slopes downwards",
+        "is perfectly inelastic"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Economics",
+      "question": "An agreement among firms on price and segmentation is termed",
+      "options": ["cartel", "collusion", "haggling", "specialization"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Economics",
+      "question": "In national income accounting, tax is determined by the",
+      "options": [
+        "level of income",
+        "level of consumption",
+        "level of investment",
+        "rate of savings"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Economics",
+      "question": "A decrease in aggregate spending in an economy will ultimately lead to",
+      "options": ["boom", "inflation", "deflation", "recession"],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Economics",
+      "question": "If MPC is 0.7 while government expenditure increased by ₦150m, the equilibrium national income is",
+      "options": ["₦214 million", "₦45 million", "₦105 million", "₦500 million"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Economics",
+      "question": "The function of money which makes division of labour possible is its",
+      "options": [
+        "unit of account",
+        "store of value",
+        "medium of exchange",
+        "standard of deferred payment"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Economics",
+      "question": "By buying treasury bills, the Central Bank of Nigeria intends to",
+      "options": [
+        "increase money supply in the economy",
+        "reduce the cash reserve ratio for banks",
+        "reduce money supply in the economy",
+        "increase the capital base of commercial banks"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Economics",
+      "question": "The velocity of money is represented as",
+      "options": [
+        "Money supply/Real GDP",
+        "Real GDP/Money supply",
+        "Nominal GDP/Money supply",
+        "Real GDP/Nominal GDP"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Economics",
+      "question": "One of the functions of commercial banks is",
+      "options": [
+        "maintaining stable price in the economy",
+        "regulating monetary policies",
+        "granting loans to customers",
+        "issuing bank notes and coins"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Economics",
+      "question": "A strategy for curbing unemployment is to",
+      "options": [
+        "implement government stabilization policy",
+        "increase taxes and decrease government expenditure",
+        "increase government expenditure and decrease taxes",
+        "ensure even distribution of job opportunities"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Economics",
+      "question": "In Nigeria, the distribution of job opportunities is influenced by",
+      "options": [
+        "balanced budgeting",
+        "deficit budgeting",
+        "surplus budgeting",
+        "zero budgeting"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Economics",
+      "question": "National development plans in Nigeria fail mainly because of",
+      "options": [
+        "overdependence on foreign aids",
+        "inadequate funding of projects",
+        "poor implementation strategies",
+        "shortage of skilled manpower"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Economics",
+      "question": "The ultimate aim of agricultural policies in Nigeria is to achieve",
+      "options": [
+        "food sufficiency",
+        "industrialization",
+        "full employment",
+        "industrial capacity utilization"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Economics",
+      "question": "Government can boost agricultural output in Nigeria primarily by",
+      "options": [
+        "embarking on buffer stock programmes",
+        "placing embargo on food importation",
+        "granting subsidies on farm inputs",
+        "placing farmers on monthly income"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Economics",
+      "question": "Localization of industries refers to the",
+      "options": [
+        "spread of firms producing different products",
+        "siting of industries near the market",
+        "concentration of firms of an industry",
+        "siting of firms producing different products"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Economics",
+      "question": "In developing countries, governments influence the location of industries in order to",
+      "options": [
+        "spread development",
+        "redistribute wealth",
+        "encourage entrepreneurs",
+        "encourage industries to earn high profits"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Economics",
+      "question": "A disadvantage of Nigeria's dependence on imported petroleum products is the",
+      "options": [
+        "instability in the demand for the products",
+        "dominance of multinational firms",
+        "instability in the supply of the product",
+        "poor maintenance of the refineries"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Economics",
+      "question": "The maximum number of shareholders for a limited liability company's is",
+      "options": ["twenty", "five", "seven", "infinite"],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Economics",
+      "question": "The primary motive for an individual engaging in production is to",
+      "options": [
+        "make profit",
+        "satisfy basic human wants",
+        "redistribute wealth",
+        "put inputs into use"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Economics",
+      "question": "Use the table below to answer question. Year: 2000(25), 2001(30), 2002(40), 2003(50). Population in thousands. What is the population growth rate in 2003?",
+      "options": ["33.3%", "20.0%", "11.0%", "50%"],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Economics",
+      "question": "The percentage of working population in 2002 is?",
+      "options": ["50%", "25%", "8%", "80%"],
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "category": "Economics",
+      "question": "One of the characteristics of free trade zone is",
+      "options": [
+        "common tariff against nonmember countries",
+        "different trade policies of nonmember countries",
+        "free factor mobility within the zone",
+        "harmonized trade among member countries"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 47,
+      "category": "Economics",
+      "question": "If Nigeria imports vehicles from Japan the transaction will appear as a",
+      "options": [
+        "debit on Japan's balance of payments",
+        "credit on Japan's balance of payments",
+        "credit on Nigeria's balance of trade",
+        "credit on Nigeria's balance of payment"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Economics",
+      "question": "One of the objectives of ADB is to",
+      "options": [
+        "provide subsidies on imported goods to member countries",
+        "mobilize short-term loans for member countries",
+        "promote economic and social development of member countries",
+        "provide technical assistance to only poor member countries"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 49,
+      "category": "Economics",
+      "question": "The choice of the method of production in an economy is determined by the",
+      "options": [
+        "level of technical know-how",
+        "rate of population growth",
+        "availability of natural resources",
+        "level of income"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 50,
+      "category": "Economics",
+      "question": "The amount of labour hired depends on the",
+      "options": [
+        "number of skilled labour available",
+        "skill of labour",
+        "marginal productivity of labour",
+        "price of the inputs"
+      ],
+      "answer": "C"
+    }
+  ]
+}

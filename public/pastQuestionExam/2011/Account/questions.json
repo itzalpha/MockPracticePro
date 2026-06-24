@@ -1,0 +1,442 @@
+{
+  "quizId": "jamb_accounts_2011",
+  "year": 2011,
+  "title": "2011 JAMB Accounts Questions - Paper Type D",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Accounts",
+      "question": "Which Questions Paper Type of Principles of Accounts is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Accounts",
+      "question": "The historical development of accounting reveals that it ___.",
+      "options": [
+        "deals with debit and credit terms",
+        "is a product of financial development",
+        "is a product of its own environment",
+        "is an ideal subject for financial development"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Accounts",
+      "question": "In a trial balance, income and liabilities are__",
+      "options": [
+        "debited and credited respectively",
+        "credited",
+        "credited and debited respectively",
+        "debited"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Accounts",
+      "question": "The principle of double entry ensures__.",
+      "options": [
+        "mathematical accuracy in trial balance",
+        "balance at the bank",
+        "increases in the assets and liabilities",
+        "balance of cash account"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Accounts",
+      "question": "I. Deduct the smaller side figure from the bigger side figure II. Add up both sides III. Take the difference to the smaller side and add to the smaller figure. The correct procedure for balancing account is __.",
+      "options": ["II, I and III", "I, III and II", "II, III and I", "I, II and III"],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Accounts",
+      "question": "Given: Light expenses ₦400, Purchases ₦3000, Sales ₦1200, Debtors ₦50. Calculate the total of the trial balance.",
+      "options": ["₦4,250", "₦3,500", "₦4,300", "₦3,450"],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Accounts",
+      "question": "The major feature of a journal is that it has__.",
+      "options": [
+        "six columns, date, particulars, folio, amount, debit and credit",
+        "five columns, date, particulars, folio, debit and credit",
+        "three columns, date, particulars, folio and amount",
+        "four columns, date, particulars, folio and amount"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Accounts",
+      "question": "The medium of correcting errors whose difference are shown in the trial balance is by the use of __.",
+      "options": ["debtors' account", "creditors' account", "suspense account", "ledger account"],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Accounts",
+      "question": "Adamu Stores bought accessories from Mu'azu Beverages for ₦400 on credit. A trade discount of 10% and a cash discount of 15% were provided. Find the total amount paid.",
+      "options": ["₦260", "₦300", "₦200", "₦380"],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "Accounts",
+      "question": "Calculate the cash discount.",
+      "options": ["₦60", "₦90", "₦40", "₦100"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Accounts",
+      "question": "In bank reconciliation process, discrepancies caused by timing arises as a result of __.",
+      "options": [
+        "cash book and bank statement",
+        "bank statement only",
+        "cash book, bank statement and other incidental records",
+        "cash book only"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Accounts",
+      "question": "The process of reconciling cheques between banks is termed cheque__.",
+      "options": ["clearing", "truncation", "holding", "confirmation"],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Accounts",
+      "question": "In a bank reconciliation statement, interest charged for overdrawn balances should be added to the ___.",
+      "options": [
+        "balance as per bank statement",
+        "bank balance as per adjusted cashbook",
+        "aggregate balance as per cashbook",
+        "bank balance as per cashbook"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Accounts",
+      "question": "I. Stock of goods II. Furniture III. Creditors IV. Cash at bank V. Loan from the bank. Determine the current liabilities",
+      "options": ["III and V", "II and III", "IV and V", "I and II"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Accounts",
+      "question": "Find the current assets.",
+      "options": ["III and V", "II and I", "IV and V", "I and IV"],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Accounts",
+      "question": "The type of expense charged against administration of a firm is the __.",
+      "options": ["repairs on building", "interest paid on loan", "discount allowed", "tax expense"],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Accounts",
+      "question": "In a period of declining price, which of the following methods would result in higher profit?",
+      "options": ["FIFO", "Simple average", "LIFO", "Weighted average"],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Accounts",
+      "question": "The item on the credit side of the trading account is the __.",
+      "options": ["returns outwards", "carriage on sales", "sales", "purchases"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Accounts",
+      "question": "June 30 Closing stock 100 units at ₦90. July 8 Purchased 200 units at ₦95, 10 Sold 160 units, 17 Returned 80 faulty units purchased at ₦95, 18 Purchased 200 units at ₦105, 20 Sold 180 units, 28 Purchased 200 units at ₦110, 29 Sold 120 units, 30 Sold 100 units. How many units were at hand as at July 30?",
+      "options": ["80", "100", "60", "160"],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Accounts",
+      "question": "What is the value of stock as at the end of July 10 using FIFO?",
+      "options": ["₦14,400", "₦13,300", "₦15,200", "₦12,600"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Accounts",
+      "question": "A typical example of a real account is ___.",
+      "options": ["prepayment", "expenses", "plant", "income"],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Accounts",
+      "question": "The control account can be used in ___.",
+      "options": [
+        "recording all business transactions of the enterprise",
+        "keeping records of all direct deposits in the bank account",
+        "monitoring the books of original entry",
+        "monitoring the efficiency of bookkeeping by accountants"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Accounts",
+      "question": "Incomplete Record (Extract): Sales ₦10,600, Rent ₦800, Depreciation of vehicle (cost ₦5000) 10%. Gross profit margin is 20%. What is the cost of goods sold?",
+      "options": ["₦4,800", "₦8,480", "₦2,320", "₦9,900"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Accounts",
+      "question": "Calculate the net profit.",
+      "options": ["₦1,620", "₦1,920", "₦1,420", "₦2,120"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Accounts",
+      "question": "Trading account for the year ended 31st December 2009: Opening stock ₦32,000, Purchases ₦40,000, Carriage Inwards ₦1,000, Less returns ₦1,000, Cost of goods available for sale ₦41,000, Less closing stock ₦2,000, Cost of goods sold ₦???, Sales ₦48,000, Returns ₦2,000. Find the average stock for the period.",
+      "options": ["₦27,000", "₦23,000", "₦28,000", "₦20,500"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Accounts",
+      "question": "Calculate the cost of goods sold.",
+      "options": ["₦61,000", "₦58,000", "₦62,000", "₦57,000"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Accounts",
+      "question": "The costs that are directly traceable to the goods being produced is",
+      "options": ["partly manufactured goods", "overhead cost", "total factory expenses", "prime cost"],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Accounts",
+      "question": "The production cost that does not form part of the product but is incidental to production and facilitates the production activities is the",
+      "options": ["prime cost", "indirect cost", "total cost", "direct cost"],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Accounts",
+      "question": "Work-in-progress is the ___.",
+      "options": [
+        "value of partly finished goods",
+        "value of finished goods on hand",
+        "sales less cost of goods sold",
+        "value of goods produced"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Accounts",
+      "question": "The major feature of not-for-profit-making organization is that they are formed __?",
+      "options": [
+        "to use accumulated fund to describe the net amount owed to members",
+        "mainly to improve the welfare of her members",
+        "to engage in trading activities to sponsor its activities",
+        "in order to compute the receipts and payments account"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Accounts",
+      "question": "The subscription paid in advance is treated in the balance sheet of a club as __?",
+      "options": ["a surplus", "a liability", "a deficit", "an asset"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Accounts",
+      "question": "The capital of not-for-profit-making organization is referred to as __.",
+      "options": ["entity fund", "capital owned", "accumulated fund", "capital employed"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Accounts",
+      "question": "The major objective of departmental accounts is to ascertain the __.",
+      "options": [
+        "contribution of each department to profit",
+        "materials sold in each department",
+        "insurance premium payable on employees",
+        "number of employees in each department"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Accounts",
+      "question": "The transactions relating to liquidation in partnership account is drawn by using __.",
+      "options": ["current account", "cash account", "capital account", "realization account"],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Accounts",
+      "question": "The cost method of charging goods to branch is used where__.",
+      "options": [
+        "branch stock adjustment account is in use",
+        "the retention of branch trading account is in addition to the cost of goods sold",
+        "goods are sent without invoice or any documents",
+        "goods are of a perishable nature on which a pre-determined price is inapplicable"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Accounts",
+      "question": "The correct entries to record goods transferred to branch from head office is to debit__.",
+      "options": [
+        "branch stock account and credit goods sent to branch account",
+        "branch supplies account and credit branch stock account",
+        "branch stock account and credit purchases account",
+        "goods sent to branch account and credit branch stock account"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Accounts",
+      "question": "The two accounts that are normally opened in the head office when goods are transferred to a branch are ______.",
+      "options": [
+        "branch supplies and branch receipts",
+        "branch stock account and goods sent to branch accounts",
+        "goods sent to branch account and branch receipt account",
+        "goods sent to branch account and branch supplies"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Accounts",
+      "question": "Goods invoiced to a branch can be sent using __.",
+      "options": [
+        "cost price, selling price and fixed percentage on selling price",
+        "cost price, selling price and fixed percentage on cost price",
+        "cost price and fixed percentage on cost price",
+        "cost price and fixed percentage on selling price"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Accounts",
+      "question": "The major point of agreement carried by the partnership deed is__.",
+      "options": [
+        "5% interest per annum on any loan",
+        "an oral agreement among the partners",
+        "method of inheritance by the partners' children",
+        "the profit and loss sharing ratio of the partners"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Accounts",
+      "question": "Keme and Kemi are in partnership sharing profit and losses in the ratio 3:2. Capital - Keme ₦20,000, Kemi ₦10,000. Drawings - Keme ₦2,000, Kemi ₦3,000. Profit ₦6,000. Interest on capital 5%. Interest on drawings 10%. The interest on Kemi's capital is",
+      "options": ["₦1,000", "₦2,000", "₦4,500", "₦3,000"],
+      "answer": "C"
+    },
+    {
+      "id": 41,
+      "category": "Accounts",
+      "question": "The interest on Keme's drawings is calculated as",
+      "options": ["₦200", "₦150", "₦300", "₦100"],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "category": "Accounts",
+      "question": "Which of the following can be used on admission of a new partnership?",
+      "options": ["Revaluation account", "Profit and loss account", "Capital account", "Trading account"],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Accounts",
+      "question": "Goodwill is determined using __.",
+      "options": [
+        "capital contribution of old partners",
+        "number of partners admitted",
+        "the business and customer relations",
+        "number of active partners"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Accounts",
+      "question": "The founders of a company are __.",
+      "options": ["promoters", "shareholders", "canvassers", "stakeholders"],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Accounts",
+      "question": "The fund in which all government receipts are paid is __.",
+      "options": ["consolidated revenue fund", "development fund", "trust fund", "contingency fund"],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "category": "Accounts",
+      "question": "Which of the following accounts for the highest revenue to Nigeria?",
+      "options": ["Import duties", "Personal income tax", "Petroleum resources", "Company tax"],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Accounts",
+      "question": "If Aboki Holdings Limited issued 120,000 ordinary share of ₦2.00 each at market value of ₦5.50 each, the share premium would",
+      "options": ["₦500,000", "₦450,000", "₦550,000", "₦420,000"],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Accounts",
+      "question": "Which of the following is a signatory to federal government account?",
+      "options": ["Auditor-General", "Governor of Central Bank", "Accountant-General", "President"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Accounts",
+      "question": "The chief accounting officer of a local government is the __.",
+      "options": ["Chairman", "Treasurer", "Director of personnel", "Auditor"],
+      "answer": "B"
+    },
+    {
+      "id": 50,
+      "category": "Accounts",
+      "question": "Which of the following signs general warrant for the release of money from the consolidated revenue fund?",
+      "options": [
+        "Minister of Finance",
+        "Chairman, Economic Advisory Committee",
+        "Permanent secretary",
+        "Minister of Economic Planning"
+      ],
+      "answer": "A"
+    }
+  ]
+}

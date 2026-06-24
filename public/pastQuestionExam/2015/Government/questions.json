@@ -1,0 +1,477 @@
+{
+  "quizId": "jamb_government_2015",
+  "year": 2015,
+  "title": "2015 JAMB Government Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Government",
+      "question": "The tenure of an elected chairman of local government is determined by the",
+      "options": [
+        "Federal Executive Council",
+        "National Union of Local Government Employees",
+        "National Assembly",
+        "State House of Assembly"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Government",
+      "question": "The 1976 Reforms made the local government the",
+      "options": [
+        "second-tier of government",
+        "first-tier of government",
+        "fourth-tier of government",
+        "third-tier of government"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Government",
+      "question": "Decision making in the traditional Igbo political system was conferred on the basis of",
+      "options": ["privilege", "age", "gender", "status"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Government",
+      "question": "The political party that originated from Jamiyyar Mutanem Arewa was",
+      "options": ["UMBC", "BYM", "NEPU", "NPC"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Government",
+      "question": "A major consequence of colonialism on Nigeria is",
+      "options": [
+        "economic dependence",
+        "the attainment of equal status with Europe",
+        "suppression of state structures",
+        "the up-liftment of its image"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Government",
+      "question": "The judiciary contributes to the development of constitutions through",
+      "options": ["judicial review", "historical records", "bye-laws", "acts of parliament"],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Government",
+      "question": "The upper house of the legislature is responsible for the",
+      "options": [
+        "assent to bill",
+        "signing of treaties",
+        "approval declaration",
+        "passage of appropriation bill"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Government",
+      "question": "Which of the following political parties contested the 1993 Presidential Election?",
+      "options": ["NRC and SDP", "AD and APP", "UNCP and NDP", "PRP and DPP"],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Government",
+      "question": "A mode of production in which the resources of a community are pooled together for the general well-being of the people is called",
+      "options": ["communism", "communalism", "socialism", "capitalism"],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Government",
+      "question": "Which of these international organizations was Nigeria a founding member?",
+      "options": ["UNO", "The Commonwealth", "NATO", "ECOWAS"],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Government",
+      "question": "Nigeria's role in ECOWAS was significant in dispute resolution in",
+      "options": ["Liberia", "Nigeria", "the Gambia", "Senegal"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Government",
+      "question": "An example of civil right of a citizen is the right to",
+      "options": ["be voted for", "property and justice", "peaceful assembly", "vote"],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Government",
+      "question": "In the judicial parlance, writ means",
+      "options": ["restraining order", "prohibitive order", "acquitting order", "sentencing order"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Government",
+      "question": "Public corporations are controlled by the legislature through",
+      "options": [
+        "daily monitoring of their activities",
+        "discipline of staff",
+        "approval of their annual budgets",
+        "recruitment of staff"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Government",
+      "question": "One of the reasons for the adoption of Africa as the centre piece of Nigeria's foreign policy is to",
+      "options": [
+        "encourage rivalry in Africa",
+        "monopolize African economies",
+        "protect her domestic environment",
+        "challenge the major powers"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Government",
+      "question": "Elective principle was first introduced in Nigeria by the",
+      "options": [
+        "Lyttleton Constitution",
+        "Richards Constitution",
+        "Clifford Constitution",
+        "Macpherson Constitution"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Government",
+      "question": "The type of pressure group that champions the interest and the right of the under privileged is known as the",
+      "options": [
+        "professional pressure groups",
+        "promotional interest groups",
+        "economic interest groups",
+        "educational pressure groups"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Government",
+      "question": "A major innovation of the 1979 Constitution was the",
+      "options": [
+        "increase in constitutional power of elected officials",
+        "creation of more states",
+        "prohibition of cross-carpeting",
+        "introduction of presidential system"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Government",
+      "question": "The organ of the AU that prepares for the meeting of the Assembly of Heads of State and Government is the",
+      "options": [
+        "Commission of Mediation, Conciliation and Arbitration",
+        "African Parliament",
+        "Council of Ministers",
+        "General Secretariat"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Government",
+      "question": "One of the features of a fascist government is that",
+      "options": [
+        "political power is decentralized",
+        "it gives room for opposition",
+        "the state defines the rights of individuals",
+        "sovereignty is identified with landed property"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Government",
+      "question": "Promotion and discipline of civil servants is the responsibility of the",
+      "options": [
+        "Federal Character Commission",
+        "Ministry of Labour",
+        "Civil Service Commission",
+        "Public Complaints Commission"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Government",
+      "question": "Under the unitary arrangement, the center is vested with",
+      "options": [
+        "limited power over the constituent units",
+        "equal power with the constituent units",
+        "insignificant power",
+        "absolute power"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Government",
+      "question": "Which of these international organizations is Nigeria a member majorly because of her economic interest?",
+      "options": ["UN", "Commonwealth", "AU", "OPEC"],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Government",
+      "question": "Abolition of civil liberty is an attribute of",
+      "options": ["presidential government", "parliamentary government", "military government", "republic government"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Government",
+      "question": "One of the agencies introduced by the military to promote national interest was the",
+      "options": [
+        "National Youth Service Corps",
+        "Directorate for Social Mobilization",
+        "Directorate of Food, Roads and Rural Infrastructure",
+        "National Directorate of Employment"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Government",
+      "question": "One of the main objectives of OPEC is to",
+      "options": [
+        "assist multinational companies to monopolize market",
+        "protect the interest of multinational companies",
+        "stabilize the income of developing nations",
+        "fix and allocate production to member nations"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Government",
+      "question": "Nigeria's foreign relation with Britain was strained during the Buhari Regime because",
+      "options": [
+        "Britain tested atomic bomb in the Sahara-desert",
+        "Britain refused to recognize the regime",
+        "Nigeria refused to export crude oil to Britain",
+        "Nigeria wanted to forcefully extradite Alhaji Umar Dikko from Britain"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Government",
+      "question": "The Babangida Regime differed from Buhari Regime because in the former",
+      "options": [
+        "governors were assisted by commissioners",
+        "ministers executed government policies",
+        "governors were members of the National Council of State",
+        "the post of Chairman, Joint Chiefs of Staff was created"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Government",
+      "question": "A feature of the presidential system is that",
+      "options": [
+        "the president has an indefinite term of office",
+        "there is a separate election for the executive and the legislature",
+        "the president is a member of the legislature",
+        "the cabinet is collectively accountable to the legislature"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Government",
+      "question": "The Chairman of the Federal Character Commission is appointed by the",
+      "options": [
+        "Secretary to the Government of the Federation",
+        "National Assembly",
+        "Minister of Labour and Productivity",
+        "President"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Government",
+      "question": "A form of government in which the sovereign power to rule is vested in a small number of people considered as the best qualified to rule is",
+      "options": ["autocracy", "theocracy", "gerontocracy", "aristocracy"],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Government",
+      "question": "One of the major shortcomings of ECOWAS is",
+      "options": ["expansion of market", "trade liberalization", "curbing smuggling", "fostering of unity"],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Government",
+      "question": "The party that formed a coalition with the NPC in the First Republic was",
+      "options": ["AG", "NDC", "NEPU", "NCNC"],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Government",
+      "question": "Personal authority is synonymous with",
+      "options": ["charismatic authority", "instrumental authority", "sacred authority", "legal authority"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Government",
+      "question": "The administrative system used by the British in her colonies was",
+      "options": ["indignant system", "direct rule", "indirect rule", "policy of assimilation"],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Government",
+      "question": "An electoral system in which a candidate with the highest number of votes in a constituency is declared winner is",
+      "options": [
+        "alternative vote system",
+        "second ballot system",
+        "absolute majority system",
+        "simple majority system"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Government",
+      "question": "Which of the following belongs to the administrative cadre in the civil service?",
+      "options": ["executive officers", "surveyors", "medical director", "deputy director"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Government",
+      "question": "Aristocracy is described as a form of government in which",
+      "options": [
+        "popular citizens rule",
+        "the clergy rules",
+        "few citizens rule",
+        "best citizens rule"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Government",
+      "question": "The head of the Old Oyo Empire was the",
+      "options": ["Alaafin", "Bashorun", "Ooni", "Are-Ona-kakanfo"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Government",
+      "question": "The Babangida Regime re-established diplomatic ties with",
+      "options": ["France", "Germany", "Israel", "Britain"],
+      "answer": "C"
+    },
+    {
+      "id": 41,
+      "category": "Government",
+      "question": "The remote cause of the Action Group Crisis of 1962 was the",
+      "options": [
+        "fear of domination",
+        "abolition of federalism",
+        "personality clash among its leaders",
+        "issue of self-government"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 42,
+      "category": "Government",
+      "question": "Fixed tenure of office is associated with the",
+      "options": ["parliamentary system", "monarchical system", "republican system", "presidential system"],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Government",
+      "question": "Which of the following was a Revenue Allocation Commission?",
+      "options": ["Udoji Commission", "Raisman Commission", "Aboyade Commission", "Williams Commission"],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Government",
+      "question": "Election can be used to measure the effectiveness of",
+      "options": ["pressure groups", "political propaganda", "political opinion", "public opinion"],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Government",
+      "question": "A feature of communalism is that",
+      "options": [
+        "ownership of land is vested in the community",
+        "a landowner can employ landless men",
+        "landless men have no privileges as citizens",
+        "sovereignty is identified with landed property"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "category": "Government",
+      "question": "In the Hausa pre-colonial system, the officer in charge of fishing activities was the",
+      "options": ["Sarkin Noma", "Sarkin Dogarai", "Sarkin Ruwa", "Sarkin Pawa"],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Government",
+      "question": "The Social and Cultural Affairs Commission is a specialized agency of the",
+      "options": ["OPEC", "Commonwealth", "UN", "ECOWAS"],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Government",
+      "question": "Which of the following assists the president in the formulation of foreign policy?",
+      "options": [
+        "Ministry of Foreign Affairs",
+        "Ministry of Interior",
+        "Ministry of Defence",
+        "Ministry of Justice"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Government",
+      "question": "Rule by divine right is a basis of",
+      "options": ["absolute monarchy", "representative democracy", "the republican system", "the feudal system"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Government",
+      "question": "An important ingredient of the civil service is",
+      "options": ["hierarchy", "imbalance", "nepotism", "partisanship"],
+      "answer": "A"
+    }
+  ]
+}

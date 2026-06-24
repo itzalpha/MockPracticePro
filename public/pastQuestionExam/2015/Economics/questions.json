@@ -1,0 +1,517 @@
+{
+  "quizId": "jamb_economics_2015",
+  "year": 2015,
+  "title": "2015 JAMB Economics Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Economics",
+      "question": "The major implication of high dependency ratio on an economy is",
+      "options": [
+        "high capital formation",
+        "vicious cycle of poverty",
+        "low cost of living",
+        "high standard of living"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Economics",
+      "question": "One of the major problems of agricultural sector in Nigeria is",
+      "options": [
+        "low literacy level of farmers",
+        "small size of farms",
+        "pest attack on crops",
+        "inadequate modern farm implements"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Economics",
+      "question": "Cooperative societies are characterized with",
+      "options": [
+        "divergent interest of members",
+        "limited liability",
+        "free entry and exit",
+        "unlimited size of membership"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Economics",
+      "question": "The marginal propensity to save measures the",
+      "options": [
+        "ratio of change in saving",
+        "change in supply as a result of a change in consumption",
+        "ratio of change in consumption to a change in the level of income",
+        "average propensity to consume"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Economics",
+      "question": "Structural unemployment is mainly caused by",
+      "options": [
+        "a change in the consumption pattern",
+        "a change in the business cycle",
+        "decrease in the output level",
+        "seasonal variation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Economics",
+      "question": "One of the major problems of census in Nigeria is",
+      "options": [
+        "inadequate skilled personnel",
+        "high dependency ratio",
+        "distortion of census figures",
+        "high cost of conducting census"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Economics",
+      "question": "A decrease in government expenditure in an economy will cause general price level to",
+      "options": ["remain constant", "fluctuate", "fall", "rise"],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Economics",
+      "question": "Table: Unit of labour 1(6), 2(14), 3(K), 4(40). Total product 6,14,K,40. Average product 6,7,9,10. Marginal product 6,8,13,F. From the table above, find the values of K and F respectively",
+      "options": ["13 and 27", "27 and 13", "10 and 27", "27 and 10"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Economics",
+      "question": "In the theory of consumer behaviour, the sum of all marginal utilities is",
+      "options": [
+        "average marginal utility",
+        "the initial marginal utility",
+        "total utility",
+        "diminishing marginal utility"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Economics",
+      "question": "In a pure capitalist economy, the means and forces of production are owned and controlled by the",
+      "options": [
+        "public and private sectors",
+        "feudal lords",
+        "public sector",
+        "private sector"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Economics",
+      "question": "A factor earning which is paid out as unemployment benefit is referred to as",
+      "options": ["interest rate", "direct rate", "economic rent", "transfer payment"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Economics",
+      "question": "From the graph above, FG indicates",
+      "options": [
+        "equilibrium quantity demanded",
+        "excess supply",
+        "equilibrium quantity supplied",
+        "excess demand"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Economics",
+      "question": "The demand for money is referred to as the",
+      "options": [
+        "amount of money in fixed deposit",
+        "desire to hold money intangible assets",
+        "need for money to invest",
+        "desire to hold money in liquid form rather than investing it"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Economics",
+      "question": "In the theory of production, a producer is at equilibrium at a point where",
+      "options": [
+        "isocost is above the isoquant curve",
+        "isoquant is below the isocost curve",
+        "isocost is tangent to the marginal revenue",
+        "isoquant is tangent to the isocost curve"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Economics",
+      "question": "Balance of trade shows the relationship between the",
+      "options": [
+        "internal and external trade",
+        "total value visible import and Export",
+        "deficit and surplus balance of payments",
+        "total value of invisible import and export"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Economics",
+      "question": "If the cash reserve ratio is 30%, a new deposit of ₦20 million will increase supply by",
+      "options": ["₦57.8m", "₦47.9m", "₦69.78m", "₦66.7m"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Economics",
+      "question": "A fall in the price of ostentatious goods will",
+      "options": [
+        "increase the quantity demanded",
+        "decrease the quantity demanded",
+        "decrease demand",
+        "increase demand"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Economics",
+      "question": "Payment of interests on loans and the repayment of capital sum at a future date is",
+      "options": ["balance debt", "debt servicing", "debt relief", "debt retaking"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Economics",
+      "question": "The most difficult measure of central tendency to determine in a grouped data is",
+      "options": ["range", "variance", "mean", "mode"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Economics",
+      "question": "Localization of industry is mainly determined by",
+      "options": [
+        "diseconomies of scale",
+        "population growth",
+        "division of labour",
+        "access to raw materials"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Economics",
+      "question": "Geographical distribution of a population is affected by",
+      "options": [
+        "low birth rate",
+        "the availability of skilled manpower",
+        "the availability of agricultural land",
+        "high birth rate"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Economics",
+      "question": "A tax burden on a commodity will be shared equally if the demand is",
+      "options": ["fairly elastic", "perfectly inelastic", "fairly inelastic", "unitary elastic"],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Economics",
+      "question": "Higher income taxes can be used to control",
+      "options": [
+        "demand-pull inflation",
+        "high interest rates",
+        "cost-push inflation",
+        "hyperinflation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Economics",
+      "question": "From the graph above, a shift of the Supply curve from S0S0 to S1S1 will lead to",
+      "options": [
+        "a decrease in price and quantity",
+        "no change in price and quantity",
+        "an increase in price and quantity",
+        "a decrease in price and an increase in quantity"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Economics",
+      "question": "An indifference map is made up of a set of",
+      "options": [
+        "consumers' total utility",
+        "consumer surplus",
+        "budget lines",
+        "indifference curves"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Economics",
+      "question": "Recapitalization policy will enable commercial banks to",
+      "options": [
+        "employ more qualified workers",
+        "open more branches",
+        "reduce interest rate",
+        "have a very strong capital base"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Economics",
+      "question": "The number of persons required to form a private company ranges from",
+      "options": ["ten to twenty", "two to fifty", "two to seven", "seven to ten"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Economics",
+      "question": "The major function of international monetary funds is the",
+      "options": [
+        "provision of short-run loans to medium scale industries",
+        "provision of long-term loans for infrastructure",
+        "development of agriculture in member countries",
+        "maintenance of stable exchange rates"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Economics",
+      "question": "One of the major activities in the upstream sector of the Nigeria petroleum industry includes",
+      "options": [
+        "transportation of finished products",
+        "refining of crude oil",
+        "marketing of refined petrol",
+        "exploration of crude oil"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Economics",
+      "question": "The law of supply states that the",
+      "options": [
+        "higher the price the higher the quantity supplied",
+        "quantity supplied is always equal to the quantity demanded",
+        "lower the price the higher the quantity supplied",
+        "higher the price the lower the quantity supplied"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Economics",
+      "question": "One of the features of a perfect competitive firm is",
+      "options": [
+        "restrictions to entry and exit",
+        "price discrimination",
+        "absence of transportation cost",
+        "product differentiation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Economics",
+      "question": "The basis for international trade is the",
+      "options": [
+        "differences in natural resources endowment",
+        "differences in the population size",
+        "prevailing interest rate on multilateral loans",
+        "economic system in practice"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Economics",
+      "question": "Training farmers on the improved farming techniques is the major activity of",
+      "options": ["intermediate workers", "middlemen", "extension workers", "creditors"],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Economics",
+      "question": "In a free market economy, prices are determined by",
+      "options": [
+        "consumers",
+        "producers",
+        "the central government",
+        "the forces of demand and supply"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Economics",
+      "question": "The basic economic problem of what to produce in an economy is determined by",
+      "options": [
+        "the availability of labour",
+        "the means of distribution",
+        "the availability of resources",
+        "technological know-how"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Economics",
+      "question": "In Nigeria, a fall in the supply of petrol would generally affect the",
+      "options": [
+        "import of goods and services",
+        "export of goods and services",
+        "general price level in the country",
+        "exchange rate of the Naira"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Economics",
+      "question": "The short-run equilibrium point of a perfectly competitive firm is attained at a point where",
+      "options": [
+        "is equal to total cost",
+        "the demand curve is tangential to the marginal cost",
+        "the marginal cost curve is equal to the marginal revenue curve",
+        "the marginal cost is equal to the price of the firm"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Economics",
+      "question": "Government can protect consumers from exploitative prices by introducing",
+      "options": ["minimum price", "price differentiation", "price floor", "maximum price"],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Economics",
+      "question": "If a fall in the price of commodity K brought about an increase in the demand for commodity Y, the two commodities are",
+      "options": ["composites", "derived in nature", "substitutes", "complements"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Economics",
+      "question": "In the theory of production, the price of a factor input is determined by",
+      "options": [
+        "the prevailing exchange rates",
+        "its elasticity of demand",
+        "the existence of large market",
+        "the prevailing interest rates"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 41,
+      "category": "Economics",
+      "question": "From the graph above, find the modal score",
+      "options": ["40", "20", "100", "60"],
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "category": "Economics",
+      "question": "When the selling price of a monopolist is below his short-run marginal cost, he is said to be making",
+      "options": ["an economic profit", "Losses", "profit", "supernormal profit"],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Economics",
+      "question": "The overall economic performance of a country can be assessed through",
+      "options": [
+        "overlooking of its agricultural sector",
+        "employment estimates",
+        "national income estimates",
+        "balance of payment"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Economics",
+      "question": "The supply of agricultural products is mainly determined by",
+      "options": ["consumers' taste", "consumers' income", "technology", "consumers"],
+      "answer": "C"
+    },
+    {
+      "id": 45,
+      "category": "Economics",
+      "question": "Determine the median of 6, 10, 5, 12, 20, 18, 20 and 4",
+      "options": ["11", "9.67", "12.56", "12"],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "category": "Economics",
+      "question": "Table: Class 10-20(4), 21-30(6), 31-40(10), 41-50(50), 51-60(3), 61-70(5). From the table above, find the range of the distribution",
+      "options": ["50", "11", "70", "59"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Economics",
+      "question": "The failure of the Nigeria industrial sector is mainly associated with",
+      "options": [
+        "lack of raw materials",
+        "inadequate market for industrial goods",
+        "underdeveloped infrastructural facilities",
+        "inadequate capital"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Economics",
+      "question": "If Qd = 40-4P and P = N4, what is the quantity demanded?",
+      "options": ["30", "32", "24", "26"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Economics",
+      "question": "The long-run total cost curve shows the cost of",
+      "options": [
+        "all fixed factors of production",
+        "the average fixed cost",
+        "all factor inputs that are employed",
+        "variable factors of production"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 50,
+      "category": "Economics",
+      "question": "The supply of farm produce is mainly determined by",
+      "options": ["consumers' income", "weather condition", "population", "consumers' taste"],
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "quizId": "jamb_accounts_2018",
+  "year": 2018,
+  "title": "2018 JAMB Accounts Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Accounts",
+      "question": "Kayode, Akpan and Kachalla are in partnership. Their respective capital accounts had the following balances: ₦40,000, ₦50,000 and ₦70,000. The partners agree to admit Wamo as a new partner with a one-fifth interest in the partnership capital in exchange for ₦50,000 cash. Wamo's equity in the resulting partnership is __.",
+      "options": ["₦40,000", "₦50,000", "₦40,000", "₦42,000"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Accounts",
+      "question": "Under which of the following conditions is a partnership dissolved?",
+      "options": [
+        "Admission of a new partner",
+        "Change of the partnership's head office",
+        "Purchase of a large quantity of fixed assets",
+        "Retirement of a manager who is not a partner"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Accounts",
+      "question": "Adama's bank account showed an overdraft of ₦600 on 31st March. Going through the account, it was discovered that the ₦1,080 paid into the account on 29th March has not been credited. What should be the balance in Adama's cash accounts?",
+      "options": ["₦1,680 Dr", "₦1,080 Cr", "₦480 Cr", "₦600 Dr"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Accounts",
+      "question": "Why are adjustments in the profit and loss account necessary?",
+      "options": [
+        "To cover some expenses of the following year",
+        "To show the provisions made during the year",
+        "To show the total expenses paid and income received during the year",
+        "To ascertain the actual expenses incurred and income earned during the year"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Accounts",
+      "question": "Udoh Trading Company Balance Sheet as at 31st December, 1992: Capital ₦39,000, Long-term Loan ₦15,000, Creditors ₦9,000, Accrued wages ₦5,000, Land ₦20,000, Building ₦30,000, Stock ₦4,000, Debtors ₦6,000, Cash ₦8,000. What is the working capital?",
+      "options": ["₦11,000", "₦8,000", "₦4,000", "₦12,000"],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Accounts",
+      "question": "The acid test ratio in the company is __.",
+      "options": ["1:1", "2:3", "1:2", "3:2"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Accounts",
+      "question": "Wazobia Enterprises Balance Sheet as at 1/1/95: Capital ₦40,000, Furnishings ₦10,000, Ceiling fan ₦1,500, Cash in Hand ₦28,500. If at 31/1/95 the following information was ascertained (i) Rent for shop ₦12,000 paid for that year (ii) Total purchases ₦15,000 (iii) Total sales ₦8,200 (iv) Stock of goods left ₦10,000 (v) Paid Sales boy ₦500. What is the new balance sheet total as at 31/1/95?",
+      "options": ["₦40,000", "₦41,500", "₦41,700", "₦48,500"],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Accounts",
+      "question": "What is the balance on its cash account as at 31/1/95?",
+      "options": ["₦22,800", "₦9,200", "₦800", "₦21,120"],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Accounts",
+      "question": "Calls in advance are treated in the balance sheet as __.",
+      "options": ["current asset", "fixed asset", "current liability", "fixed liability"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Accounts",
+      "question": "Shares issued to a vendor in payment of business purchased would require a debit to __.",
+      "options": [
+        "cash account and credit to share capital account",
+        "share capital account and credit to vendors",
+        "share capital account and credit to cash account",
+        "vendor's account and credit to share capital account"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Accounts",
+      "question": "Rakiya and Joy are in partnership and agreed that 5% interest per annum is to be charged on drawings. The drawing made by both partners in one year were: Rakiya, ₦200 on March 31st and ₦300 on September 30th. Joy, ₦100 on April 1st and ₦240 on July 1st. The interest Joy's drawing is__.",
+      "options": ["₦11.25 debit", "₦500.00 credit", "₦9.75 credit", "₦340.00 credit"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Accounts",
+      "question": "Assuming that Rakiya was not credited with any income during the period. What is her closing current account balance?",
+      "options": ["₦340.00 credit", "₦500.00 credit", "₦340.75 debit", "₦511.25 debit"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Accounts",
+      "question": "To account for expenses paid by head office on behalf of the branch, the branch should__.",
+      "options": [
+        "debit profit and loss account and credit head office account",
+        "debit head office account and credit cash",
+        "credit cash and debit profit and loss account",
+        "credit profit and loss account and debit head office account"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Accounts",
+      "question": "The officer responsible for ascertaining whether all public expenditure and appropriation are in line with approved guidelines is the __.",
+      "options": ["Accountant General", "Finance Minister", "Auditor General", "Permanent Secretary"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Accounts",
+      "question": "Adex Ltd. issues stock to its retail branches at cost price. The following particulars relate to Ede branch. Stock at branch 1st January at cost ₦400, Goods sent to branch at cost ₦8,000, Returns to head office ₦340, Cash sales ₦9,160, Stock at branch 31st December at cost ₦720. What is the gross profit carried to the profit and loss account?",
+      "options": ["₦1,870", "₦1,530", "₦1,640", "₦1,820"],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Accounts",
+      "question": "Calculate the cost of goods sold.",
+      "options": ["₦7,200", "₦7,460", "₦7,500", "₦7,660"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Accounts",
+      "question": "Advertising expenses incurred on a product in a business organization should be charged to __.",
+      "options": ["sales department", "production department", "purchases department", "administration department"],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Accounts",
+      "question": "Four broad classifications of overheads are __.",
+      "options": [
+        "production, selling, distribution and material",
+        "selling, distribution, production and wages",
+        "production, selling, distribution and administration",
+        "selling, distribution, administration and materials"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Accounts",
+      "question": "Transfers from the head office to branches are best carried out at __.",
+      "options": ["cost price", "cost plus mark-up", "selling price", "market price"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Accounts",
+      "question": "On dissolution, the final distribution of cash to partners is based on __.",
+      "options": ["partnership agreement", "capital balances", "goodwill", "Articles of Association"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Accounts",
+      "question": "In reconciling the branch and head office accounts, remittance in transit in the branch books is treated as a __.",
+      "options": ["debit entry", "contra entry", "credit entry", "reversal entry"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Accounts",
+      "question": "Profit or loss in a partnership is usually arrived at after deducting from gross profit all expenses including __.",
+      "options": ["partners' salaries", "interest on capital", "interest on loans", "partners' drawings"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Accounts",
+      "question": "Departmentalization of accounts is useful because it shows the __.",
+      "options": [
+        "overall performance of a division",
+        "cost per unit of a profit",
+        "price per unit of a product",
+        "overall performance of a firm"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Accounts",
+      "question": "When goodwill is not retained in the business, the entries in the new partners' books will be to debit __.",
+      "options": [
+        "goodwill account and credit partners' capital account",
+        "cash account and credit partners' capital account",
+        "goodwill account and credit cash account",
+        "partners' capital account and credit goodwill account"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Accounts",
+      "question": "Given: Balance as per cash book ₦13,560, Unpresented cheques ₦5,120, Uncredited lodgments ₦2,300, Dividend received not entered in the cash book ₦2,000, Bank charges ₦280, Standing order payments ₦600. Calculate the balance in the bank statement.",
+      "options": ["₦10,740", "₦11,860", "₦16,380", "₦17,500"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Accounts",
+      "question": "What is the adjusted cash book balance?",
+      "options": ["₦15,560", "₦14,680", "₦16,440", "₦17,000"],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Accounts",
+      "question": "Departmental Trading Account (Extract): Total A Stock 3000 2000 1000 Sales 10000 G 000 4000 Purchases 4000 2500 1500 Closing stock 2000 1500 500. Goods worth ₦300 was transferred from department Q to P. Similarly, P's total expenses for the period was ₦200. What was department Q's gross profit?",
+      "options": ["₦2,500", "₦2,200", "₦2,300", "₦1,700"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Accounts",
+      "question": "Department P's net profit was",
+      "options": ["₦2,500", "₦2,800", "₦3,000", "₦5,200"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Accounts",
+      "question": "Which of the following is a common cause of a discrepancy between head office and branch trial balance?",
+      "options": [
+        "Stock and prepayment",
+        "Creditors and cash in transit",
+        "Stock and cash in transit",
+        "Debtors and cash in transit"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Accounts",
+      "question": "Sule and Ahmed are in partnership sharing profits and losses equally. If Khadija is admitted as a new partner to take 1/5 as her share. What is the new profit or loss sharing ratio?",
+      "options": [
+        "Sule 1/3, Ahmed 1/3 and Khadija 1/3",
+        "Sule 2/5, Ahmed 2/5 and Khadija 1/5",
+        "Sule 1/5, Ahmed 1/5 and Khadija 3/5",
+        "Sule 2/5, Ahmed 1/5 and Khadija 2/5"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Accounts",
+      "question": "The prime cost is the total of the",
+      "options": [
+        "production cost + selling expenses",
+        "administrative expenses + selling + distribution expenses",
+        "direct materials + work overhead expenses",
+        "direct material + direct labour + direct expenses"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Accounts",
+      "question": "In the not-for-profit-making organization, the excess of income over expenditure is__.",
+      "options": [
+        "deducted from the capital",
+        "added to the capital",
+        "added to the accumulated fund",
+        "deducted from the accumulated fund"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Accounts",
+      "question": "Trading account for the year ended 31st December 2009: Opening stock ₦32,000, Sales ₦48,000, Less returns ₦2,000, Purchases ₦40,000, Carriage Inwards ₦1,000, Less returns ₦2,000, Cost of goods available for sale ₦71,000, Less closing stock ₦9,000. Find the average stock for the period.",
+      "options": ["₦20,500", "₦23,000", "₦28,000", "₦27,000"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Accounts",
+      "question": "Calculate the cost of goods sold.",
+      "options": ["₦61,000", "₦62,000", "₦58,000", "₦57,000"],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Accounts",
+      "question": "In the head office ledger, the value of goods sent to the branch are__.",
+      "options": [
+        "debited to the branch current account",
+        "debited to the head office current account",
+        "credited to the head office current account",
+        "credited to the branch current account"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Accounts",
+      "question": "Which of the following methods of invoicing goods to branches facilitate easy checks on the activities of branches?",
+      "options": ["selling price", "fixed percentage on cost", "cost price", "invoice price"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Accounts",
+      "question": "The amount paid by the new partner on admission as a compensation for the reputation built up by old partners is a __.",
+      "options": ["bonus", "goodwill", "premium", "commission"],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Accounts",
+      "question": "A partnership's internal regulations are set out by __.",
+      "options": ["a constitution", "a law", "a deed", "an article"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Accounts",
+      "question": "In the absence of a partnership deed, the act stipulates that __.",
+      "options": [
+        "an amount should be fixed as salary for partners",
+        "profits and losses should not be shared equally",
+        "interest on partners loan should be 25%",
+        "interest should not be allowed on partners drawing"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Accounts",
+      "question": "The profit of a branch is usually credited to the __.",
+      "options": [
+        "branch office goods account",
+        "head office sales",
+        "adjustment account",
+        "head office current account"
+      ],
+      "answer": "A"
+    }
+  ]
+}

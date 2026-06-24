@@ -1,0 +1,452 @@
+{
+  "quizId": "jamb_government_2016",
+  "year": 2016,
+  "title": "2016 JAMB Government Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Government",
+      "question": "Citizenship is acquired by an alien through",
+      "options": ["registration", "birth", "naturalization", "conferment"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Government",
+      "question": "The upper house in most federal systems is created to",
+      "options": [
+        "prevent excesses of the executive",
+        "enable experienced elders make inputs to governance",
+        "oversee and check the lower house",
+        "ensure equality of federating units"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Government",
+      "question": "Public Complaints Commission is responsible for",
+      "options": [
+        "investigating the use of false document",
+        "entertaining complaints against public servant",
+        "arresting public servant",
+        "sentencing erring public servants"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Government",
+      "question": "The earliest nationalist activities in Nigeria were spearheaded by",
+      "options": ["trade unions", "educated elites", "political parties", "traditional rulers"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Government",
+      "question": "The organ of UN that promotes voluntary co-operation among member states in diverse areas is the",
+      "options": [
+        "General Assembly",
+        "International Court of Justice",
+        "Security Council",
+        "Economic and Social Council"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Government",
+      "question": "The officer responsible for announcing the result of an election is referred to as the",
+      "options": ["electoral officer", "presiding officer", "returning officer", "ballot officer"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Government",
+      "question": "Under the emirate system, the commander of the army is the",
+      "options": ["Sarkin Fada", "Hakimi", "Alkali", "Madawaki"],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Government",
+      "question": "Which of the following is a feature of checks and balances?",
+      "options": ["Code of conduct", "Judicial review", "Judicial immunity", "Judicial precedent"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Government",
+      "question": "Cross-carpeting was first outlawed in which of the following constitutions?",
+      "options": ["1963 constitution", "1979 constitution", "1960 constitution", "1999 constitution"],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Government",
+      "question": "The performance of ritual rites in the Yoruba empire is the responsibility of the",
+      "options": ["Aare-ona Kakanfo", "Oyomesi", "Ogboni", "Oba"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Government",
+      "question": "The development of a classless society is the goal of",
+      "options": ["marxism", "feudalism", "liberalism", "conservatism"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Government",
+      "question": "The indirect rule system of administration was more successful in Northern Nigeria because",
+      "options": [
+        "the Europeans ensured that the farmlands of the natives were not confiscated",
+        "of the existence of an organised structure in the area",
+        "the natives showed little or no resistance",
+        "the people were mainly interested in being governed indirectly"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Government",
+      "question": "As an executive, the commissioner is charged with the responsibility of",
+      "options": ["writing laws", "implementing laws", "giving loans", "law making"],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Government",
+      "question": "A good example of a country that operates a cabinet system of government is",
+      "options": ["France", "Cameroun", "Nigeria", "Britain"],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Government",
+      "question": "In its bids to reduce regional structural imbalance in the federation, Gowon administration",
+      "options": [
+        "formed political parties",
+        "increased allocation",
+        "created states",
+        "appointed ministers"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Government",
+      "question": "The administrative head of a public corporation is the",
+      "options": ["General Manager", "Permanent Secretary", "Chairman", "Chief Executive"],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Government",
+      "question": "Which of these is an attribute of the state?",
+      "options": ["Dress mode", "Language", "Religion", "Population"],
+      "answer": "D"
+    },
+    {
+      "id": 18,
+      "category": "Government",
+      "question": "The utmost goal of nationalism in Africa was",
+      "options": ["representation", "independence", "development", "patriotism"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Government",
+      "question": "The centre piece of Nigeria's foreign policy covers only",
+      "options": ["Africa", "Europe", "Asia", "Latin America"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Government",
+      "question": "A representative of a commonwealth country in another member state is known as",
+      "options": ["Consul-General", "High Commissioner", "Attache", "Ambassador"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Government",
+      "question": "The review of Nigerian foreign policy under the Murtala-Obasanjo regime was done by",
+      "options": ["Udoji committee", "Aboyade committee", "Okigbo committee", "Adedeji committee"],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Government",
+      "question": "Nigeria placed Africa at the centre of her foreign policy because of her",
+      "options": [
+        "role in Congo crisis",
+        "size and wealth",
+        "desire to dominate the continent",
+        "potential role in Africa"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Government",
+      "question": "Rule adjudication is a primary function of the",
+      "options": ["judiciary", "legislature", "government", "executive"],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Government",
+      "question": "Franchise in an electoral process means the",
+      "options": [
+        "sovereignty of a nation",
+        "rights and duties of citizens",
+        "ownership of means of production",
+        "right to vote"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Government",
+      "question": "Which of these is not a dimension of public opinion?",
+      "options": ["Substance", "Intensity", "Orientation", "Polling"],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Government",
+      "question": "The process through which citizens acquire political values is",
+      "options": ["education", "acculturation", "socialization", "participation"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Government",
+      "question": "The main objective of pressure groups is to",
+      "options": [
+        "serve as opposition to the government",
+        "protect the interest of the country against foreigners",
+        "promote the interest of political parties",
+        "influence legislation for the benefit of their members"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Government",
+      "question": "The three-tier system of Nigerian Federalism was formalised by the",
+      "options": [
+        "2004 Pension reform",
+        "1963 Republic Constitution",
+        "1951 Hicks-Phillipson Commission's Report",
+        "1976 local government reform"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Government",
+      "question": "A flexible constitution is one which is",
+      "options": [
+        "known to all the citizens",
+        "popular with the legislators",
+        "easily amended",
+        "written by the parliament"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Government",
+      "question": "The main representative body of the United Nations is the",
+      "options": ["Security Council", "Secretariat", "Trusteeship Council", "General Assembly"],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Government",
+      "question": "One feature of public corporations that was weakened by privatization was",
+      "options": [
+        "social harmony",
+        "national integration",
+        "social control",
+        "government control"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Government",
+      "question": "One of the main duties of the Local Government Service Commission is to",
+      "options": [
+        "create enabling working environment for council workers",
+        "conduct election into Local Council",
+        "supervise and manage the personnel of local governments",
+        "handle request for the creation of more local governments"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Government",
+      "question": "According to Aristotle, a form of government in which the few rule for the benefit of all is",
+      "options": ["aristocracy", "polyarchy", "diarchy", "autocracy"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Government",
+      "question": "One of the major problems of Nigerian federalism is",
+      "options": [
+        "pre-colonial administrative structure among the units of federation",
+        "imbalance in the structure and sizes of units of federation",
+        "lack of revenue to cater for the demands of the federation",
+        "inadequate manpower to fill vacancies"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Government",
+      "question": "Which of the following countries pioneered the establishment of ECOWAS alongside Nigeria?",
+      "options": ["Ghana", "Cameroun", "Algeria", "Togo"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Government",
+      "question": "The NCNC and NPC facilitated the creation of the",
+      "options": ["Eastern Region", "Northern Region", "Western Region", "Mid-West Region"],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Government",
+      "question": "A problem of public corporation in Nigeria is",
+      "options": ["wastage of resources", "choice of leadership", "public control", "emphasis on subsidies"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Government",
+      "question": "Nigeria's non-alignment policy in the sixties lacked real substance because of her",
+      "options": [
+        "poor economic potential",
+        "close ties with Britain",
+        "Afro centric policy",
+        "partnership with Asian countries"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Government",
+      "question": "The type of authority that is based on personal qualities is",
+      "options": ["charismatic", "legal", "traditional", "coercive"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Government",
+      "question": "The judiciary controls the executive in federal systems through",
+      "options": ["judicial overview", "motions", "delegated legislation", "judicial review"],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Government",
+      "question": "Which of the following was adjudged as the most free and fair election in Nigeria?",
+      "options": ["1999 elections", "1993 elections", "2007 elections", "1982 elections"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Government",
+      "question": "Laws made by military governors are called",
+      "options": ["acts", "bye-laws", "edicts", "decrees"],
+      "answer": "C"
+    },
+    {
+      "id": 43,
+      "category": "Government",
+      "question": "A problem of public corporations in Nigeria is",
+      "options": ["wastage of resources", "public control", "emphasis on subsidies", "choice of leadership"],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Government",
+      "question": "The pro-west orientation of Nigeria's foreign policy was mainly because of her",
+      "options": [
+        "historical development",
+        "geographical locations",
+        "social structure",
+        "economic under-development"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Government",
+      "question": "A sovereign state is one",
+      "options": [
+        "whose government decisions are made independent of foreign interference",
+        "whose constitution can be changed by a military government",
+        "in which authority is vested in the military",
+        "where its citizens can speak without fear or favour"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "category": "Government",
+      "question": "In Nigeria's First Republic, the prime minister was both the",
+      "options": [
+        "Head of state and party leader",
+        "Head of government and a lawmaker",
+        "Commander-in-chief of the armed forces and party leader",
+        "Head of state and commander-in-chief of the armed forces"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "category": "Government",
+      "question": "The AU differs from the OAU in having",
+      "options": [
+        "no permanent headquarters",
+        "effective mechanisms for enforcing its decisions",
+        "a minimum of divergent viewpoints",
+        "no assembly of Heads of state"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 48,
+      "category": "Government",
+      "question": "Under Nigeria's Second Republic, the Senate was under the leadership of",
+      "options": ["Joseph Wayas", "John Wash Pam", "J.S. Tarka", "Godwin Ume-Ezeoke"],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Government",
+      "question": "The ultimate aim of political parties is to",
+      "options": [
+        "implement people-oriented programmes",
+        "acquire and exercise power",
+        "formulate and implement policies",
+        "increase the political awareness of the electorate"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 50,
+      "category": "Government",
+      "question": "Rule by the old people is known as",
+      "options": ["gerontocracy", "theocracy", "monarchy", "feudalism"],
+      "answer": "A"
+    }
+  ]
+}

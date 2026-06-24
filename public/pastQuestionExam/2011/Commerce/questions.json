@@ -1,0 +1,491 @@
+{
+  "quizId": "jamb_biology_2011",
+  "title": "JAMB Biology 2011",
+    "questions": [
+    {
+      "id": 1,
+      "category": "Commerce",
+      "question": "Which question paper Type of commerce is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Commerce",
+      "question": "The most important function of commerce is in?",
+      "options": [
+        "enhancing business relationships",
+        "helping people to improve their profits",
+        "facilitating exchange among individuals and firms",
+        "assisting trade through banking and insurance"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Commerce",
+      "question": "The three main classification of occupation are?",
+      "options": [
+        "construction, trade and services",
+        "manufacturing, industry and services",
+        "farming, banking and trading",
+        "industry, commerce and services"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Commerce",
+      "question": "An oil exploration company is engaged in?",
+      "options": [
+        "tertiary production",
+        "constructive occupation",
+        "extractive occupation",
+        "secondary production"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Commerce",
+      "question": "Service rendered to the public is provided by?",
+      "options": ["government", "civil servants", "professionals", "domestic servants"],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Commerce",
+      "question": "The creation of goods and services to satisfy human wants is referred to as?",
+      "options": ["manufacturing", "commercialization", "production", "entrepreneurship"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Commerce",
+      "question": "Which of the following is a limitation of division of labour?",
+      "options": [
+        "Decline in craftsmanship",
+        "Monotony of work",
+        "Reduction in output",
+        "Reduction in labour force"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Commerce",
+      "question": "Resources obtained from the extractive sector that are transformed into finished products are examples of?",
+      "options": [
+        "primary production",
+        "tertiary production",
+        "direct production",
+        "secondary production"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Commerce",
+      "question": "From the diagram above, what does I stand for? (Commerce → Trade → I → II → Retailer → Wholesaler → Foreign → Export → Import)",
+      "options": ["Aids to trade", "Publicity", "Home trade", "Advertising"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Commerce",
+      "question": "An individual that links the producer with the retailer is?",
+      "options": ["an agent", "a wholesaler", "an entrepreneur", "a principal"],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Commerce",
+      "question": "One of the functions of a retailer is the?",
+      "options": [
+        "financing activities of production",
+        "provision of credit facilities to relations",
+        "provision of jobs for customers",
+        "breaking of bulk"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Commerce",
+      "question": "The main aim of selling directly to the consumers by manufacturers is to?",
+      "options": [
+        "reduce transportation cost",
+        "make contact with individual consumers",
+        "discourage the activities of middlemen",
+        "maximize profit margin"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Commerce",
+      "question": "Balance of payment problems arise if a country's?",
+      "options": [
+        "exports are more than imports",
+        "imports are more than exports",
+        "currency devaluation",
+        "invisible exports are more than visible exports"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Commerce",
+      "question": "The three components of a country's balance of payments are?",
+      "options": [
+        "current account, capital account and monetary movement account",
+        "capital account, trade account and business record",
+        "sales account, profit and loss account and capital account",
+        "monetary movement account, trade account and sales ledger"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Commerce",
+      "question": "A document that indicates obligation that is transferable by delivery and endorsement is a?",
+      "options": [
+        "bill of lading",
+        "bill of exchange",
+        "documentary evidence",
+        "negotiable instrument"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Commerce",
+      "question": "The document which can be exchange for a bill of lading is?",
+      "options": ["freight note", "mate receipt", "export invoice", "ship report"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Commerce",
+      "question": "The price quoted which includes the cost of insurance, freight and all delivery charges to the importer's warehouse is?",
+      "options": ["Free Alongside Ship", "Franco", "Free on Board", "Free on Rail"],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Commerce",
+      "question": "The purchase of goods under the CWO system of payment implies that?",
+      "options": [
+        "money must be enclosed when ordering",
+        "payment must be made on delivery",
+        "payment must be made within few days",
+        "cash must be paid on the spot"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Commerce",
+      "question": "The most effective but limited medium of advertising in Nigeria is?",
+      "options": ["billboard", "television", "newspaper", "radio"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Commerce",
+      "question": "A cheque that has been drawn but not presented for payment can still be honoured?",
+      "options": ["within 6 months", "after 9 months", "within 9 months", "after 6 months"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Commerce",
+      "question": "The major source of income to commercial banks is?",
+      "options": ["loans", "deposits", "interest", "overdrafts"],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Commerce",
+      "question": "An ancillary to trade that easily links consumers with suppliers is?",
+      "options": ["tourism", "banking", "communication", "transportation"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Commerce",
+      "question": "Mr. Lawal insured his warehouse against burglary but it was later gutted by fire. This implies that?",
+      "options": [
+        "the loss should be borne by the insurer",
+        "Mr. Lawal is liable only for half of the estimated loss",
+        "the insurer should make a consolation payment for the loss",
+        "the loss should be borne by Mr. Lawal"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Commerce",
+      "question": "The agreement of insurers to spread risks among themselves is a major feature of?",
+      "options": ["reinsurance", "life insurance", "underwriter", "marine insurance"],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Commerce",
+      "question": "Inbound tourism occurs when?",
+      "options": [
+        "non-residents of a country travel to other countries",
+        "resident of a country travel to another country",
+        "non-resident of a country travel within it",
+        "resident of a country travel within it"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "category": "Commerce",
+      "question": "One of the major disadvantages of pipeline transportation is its?",
+      "options": [
+        "high cost of construction",
+        "limitation in scope",
+        "vulnerability to climate changes",
+        "high maintenance cost"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Commerce",
+      "question": "The business organization that can effectively combine management with control is?",
+      "options": [
+        "private limited liability company",
+        "sole proprietorship",
+        "public limited liability company",
+        "co-operation society"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Commerce",
+      "question": "When two or more companies agree to execute a project too large for one to handle, this is referred to as?",
+      "options": ["an amalgamation", "a cartel", "a merger", "a consortium"],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Commerce",
+      "question": "In the event of voluntary liquidation, the appointment of a liquidator is the responsibility of the?",
+      "options": ["directors", "creditors", "promoters", "court"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Commerce",
+      "question": "A source of business financing which involves pledging of a specific asset is?",
+      "options": ["bond", "mortgage", "debentures", "loan"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Commerce",
+      "question": "An example of a trade association is?",
+      "options": ["ALGON", "NLC", "NURTW", "NULGE"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Commerce",
+      "question": "A broker is an agent who links a potential investor with?",
+      "options": [
+        "a shareholder who wants to register a company",
+        "other members of the exchange who want to trade",
+        "a stockbroker on the stock exchange",
+        "a quoted company"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Commerce",
+      "question": "Second-tier Securities Market differ from the First-tier Securities Market in that the former is?",
+      "options": [
+        "highly restricted",
+        "regulated by the SEC",
+        "regulated by the NIPC",
+        "less restricted"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Commerce",
+      "question": "A communication process providing information for decision-making in an organization is the?",
+      "options": [
+        "Management Information System",
+        "Transmission Control Protocol",
+        "Information Retrieval System",
+        "File Transfer Protocol"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Commerce",
+      "question": "The managerial ability of a supervisor in an organization may be underutilized if the?",
+      "options": [
+        "morale of the supervised is high",
+        "span of control is wide",
+        "span of control is narrow",
+        "morale of the supervisor is low"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Commerce",
+      "question": "The arrangement and interrelationship of the various components and positions of a business is referred to as?",
+      "options": [
+        "organizational structure",
+        "clarity of objective",
+        "unity of direction",
+        "line structure"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Commerce",
+      "question": "The variety of goods and services which a company offers for sale is its?",
+      "options": ["place mix", "promotion mix", "price mix", "product mix"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Commerce",
+      "question": "Activities undertaken to create awareness for goods by conducting contest is?",
+      "options": ["marketing concept", "consumerism", "sales promotion", "marketing mix"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Commerce",
+      "question": "The slogan, a wonderful world, used by a communication network is a form of?",
+      "options": [
+        "product differentiation",
+        "persuasive advertising",
+        "publicity",
+        "packaging"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Commerce",
+      "question": "To make a simple contract valid, the intention must be?",
+      "options": [
+        "legal and written",
+        "legal and binding",
+        "legal and attractive",
+        "legal and harmonious"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 41,
+      "category": "Commerce",
+      "question": "The major parties to an agency relationship are the?",
+      "options": [
+        "principal and the creditor",
+        "bailee and the bailor",
+        "principal and the agent",
+        "shareholder and the creditor"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 42,
+      "category": "Commerce",
+      "question": "One of the obligations of an employer to an employee is to?",
+      "options": [
+        "indemnify him against liabilities incurred on duty",
+        "award scholarship to his children",
+        "terminate his appointment without prior notice",
+        "indemnify him against injuries caused through negligence"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Commerce",
+      "question": "The body charged with the responsibility of regulating foods and drugs in Nigeria is the?",
+      "options": ["SON", "NDLEA", "NAFDAC", "CAC"],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Commerce",
+      "question": "The physical components of a computer system refers to the?",
+      "options": ["system unit", "hardware", "software", "compact disk"],
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "category": "Commerce",
+      "question": "An example of a computer operating system is?",
+      "options": ["the PageMaker", "the Word Perfect", "Microsoft Word 2000", "Windows 2000"],
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "category": "Commerce",
+      "question": "Intranet differs from extranet in that the former?",
+      "options": [
+        "requires a modem before it could be used",
+        "can generally be accessed by the public",
+        "is restricted to employees of an organization",
+        "requires internet protocols"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Commerce",
+      "question": "A software application which enables a user to display and interact with texts, images and videos is the?",
+      "options": ["web server", "Internet Protocol", "CorelDraw", "web browser"],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Commerce",
+      "question": "A predominant make-up language for web pages is the?",
+      "options": ["IP", "HTTP", "HTML", "TCP"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Commerce",
+      "question": "The symbol at in an internet mail address is used to?",
+      "options": [
+        "separate the user name from the machine name",
+        "link the user with other Internet users",
+        "locate the addresses of Internet users",
+        "link the user with the machine"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Commerce",
+      "question": "A business organization is said to be socially responsible when it?",
+      "options": [
+        "gets involved in issues relating to the society",
+        "rewards its staff for long-term service",
+        "offers discounts to customers",
+        "invites the public to its annual general meetings"
+      ],
+      "answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "quizId": "jamb_biology_2011",
+  "title": "JAMB Biology 2011",
+   "questions": [
+    {
+      "id": 1,
+      "category": "Biology",
+      "question": "Which Question Paper Type of Biology is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Biology",
+      "question": "The function of the red head in male Agama lizards is to",
+      "options": [
+        "conceal and camouflage the animal from predators",
+        "scare other males from the territory",
+        "attract female lizards for mating purposes",
+        "warm predators of the distastefulness of the animal"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Biology",
+      "question": "In which of the following species is the biomass of an individual the smallest?",
+      "options": ["Agama sp.", "Bufo sp.", "Spirogyra sp.", "Tilapia sp."],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Biology",
+      "question": "Seed plants are divided into",
+      "options": [
+        "tracheophytes and ferns",
+        "angiosperms and gymnosperms",
+        "monocotyledons and dicotyledons",
+        "thallophytes and bryophytes"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Biology",
+      "question": "In which of the following groups of vertebrates is parental care mostly exhibited?",
+      "options": ["Reptilia", "Amphibia", "Aves", "Mammalia"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Biology",
+      "question": "Which of the organisms represented are notable agricultural pests?",
+      "image": "diagrams/q6-8.png",
+      "options": ["II and IV", "I and IV", "II and III", "I and III"],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Biology",
+      "question": "An economic importance of the organism represented by IV is that",
+      "image": "diagrams/q6-8.png",
+      "options": [
+        "it transmits water borne disease to humans",
+        "it is destructive to farm crops",
+        "its faeces pollutes drinking water",
+        "it helps in the control of mosquito larvae"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Biology",
+      "question": "The adult form of III is a vector of",
+      "image": "diagrams/q6-8.png",
+      "options": ["sleeping sickness", "river blindness", "cholera", "elephantiasis"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Biology",
+      "question": "The adaptive importance of nuptial flight from termite colonies is to",
+      "options": [
+        "disperse the reproductives in order to establish new colonies",
+        "provide abundant food for birds and other animals during the early rains",
+        "ensure cross-breeding between members of one colony and another",
+        "expel the reproductives so as to provide enough food for other members"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Biology",
+      "question": "The gas evolved in the process is",
+      "image": "diagrams/q10-11.png",
+      "options": ["carbon (IV) oxide", "nitrogen", "oxygen", "carbon (II) oxide"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Biology",
+      "question": "The experimental set-up above is used to demonstrate the process of",
+      "image": "diagrams/q10-11.png",
+      "options": ["diffusion", "photosynthesis", "fermentation", "plasmolysis"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Biology",
+      "question": "Which of the following can cause shrinkage of living cells?",
+      "options": ["Hypotonic solution", "Isotonic solution", "Deionized water", "Hypertonic solution"],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Biology",
+      "question": "Which of the following is true of leucocytes?",
+      "options": [
+        "they are respiratory pigments",
+        "they are most numerous and ramify all cells",
+        "they are large and nucleated",
+        "they are involved in blood clotting"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Biology",
+      "question": "The conversion of a nutrient into a molecule in the body of a consumer is referred to as",
+      "options": ["digestion", "assimilation", "absorption", "inhibition"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Biology",
+      "question": "The ability of living organism to detect and respond to changes in the environment is referred to as",
+      "options": ["locomotion", "irritability", "growth", "taxis"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Biology",
+      "question": "In mammals, the exchange of nutrients and metabolic products occurs in the",
+      "options": ["lungs", "oesophagus", "trachea", "lymph"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Biology",
+      "question": "An example of an endospermous seed is",
+      "options": ["maize grain", "cashew nut", "cotton seed", "bean seed"],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Biology",
+      "question": "I. Parasitism → Sundew. II. Autotrophism →Amoeba. III. Saprophytism → Alga. IV Heterotrophism → Agama. Which of the above modes of nutrition is correctly matched with the organism that exhibits it?",
+      "options": ["II", "III", "II", "I"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Biology",
+      "question": "I. Test tube containing cane sugar and water. II. Test tube containing cane sugar and diluted acid. III. Test tube containing cane sugar and its degrading enzyme. In which of the test tubes will glucose be detected after complete hydrolysis?",
+      "options": ["I and II only", "II and III only", "I only", "I, II and III"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Biology",
+      "question": "The enzyme involved in the hydrolysis is",
+      "options": ["rennin", "erepsin", "sucrase", "maltase"],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Biology",
+      "question": "The part of the mammalian ear responsible for the maintenance of balance is the",
+      "options": ["cochlea", "pinna", "perilymph", "ossicles"],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Biology",
+      "question": "The path followed by air as it passes through the lungs in mammals is",
+      "options": [
+        "trachea → bronchi → bronchioles → alveoli",
+        "bronchi → trachea → alveoli → bronchioles",
+        "trachea → bronchioles → bronchi → alveoli",
+        "bronchioles → alveoli → bronchi → trachea"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Biology",
+      "question": "The movement response of a cockroach away from a light source can be described as",
+      "options": ["positive phototaxism", "negative phototaxism", "negative phototropism", "positive phototropism"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Biology",
+      "question": "The vascular tissues in higher plants are responsible for",
+      "options": [
+        "the movement of food and water",
+        "suction pressure",
+        "transpiration pull",
+        "the transport of gases and water"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Biology",
+      "question": "Which of the following organs regulates the levels of water, salts, hydrogen ions and urea in the mammalian blood?",
+      "options": ["Liver", "Kidney", "Bladder", "Colon"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Biology",
+      "question": "The sequence of the one-way gaseous exchange mechanism in a fish is",
+      "options": [
+        "operculum → gills → mouth",
+        "gills → operculum → mouth",
+        "mouth → operculum → gills",
+        "mouth → gills → operculum"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Biology",
+      "question": "The type of asexual reproduction that is common to both Paramecium and protists is",
+      "options": ["budding", "sporulation", "fragmentation", "fission"],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Biology",
+      "question": "In nature, plants and animals are perpetually engaged in mutualism because",
+      "options": [
+        "they are rivals",
+        "all animals rely on food produced by plants",
+        "they utilize respiratory wastes of each other",
+        "they are neighbours"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Biology",
+      "question": "In an experiment to determine the percentage of humus and water in a soil sample, the following results were obtained: Weight of the evaporating basin alone = 80.5g, Weight of basin and soil = 101.5g, Weight after drying the soil in the oven = 99.0g, Weight of basin and roasted soil = 95.5g. The percentage of humus in the soil sample is",
+      "options": ["16.7%", "17.6%", "26.7%", "16.2%"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Biology",
+      "question": "An example of a filter-feeding animal is",
+      "options": ["shark", "butterfly", "whale", "mosquito"],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Biology",
+      "question": "Which of the following is a feature of the population pyramid of a developing country?",
+      "options": ["long lifespan", "low birth rate", "low death rate", "short lifespan"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Biology",
+      "question": "The interaction of a community of organisms with its abiotic environment constitutes",
+      "options": ["niche", "a food chain", "an ecosystem", "a microhabitat"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Biology",
+      "question": "The vector of the malaria parasite is",
+      "options": ["female Aedes mosquito", "female Anopheles mosquito", "male Culex mosquito", "female Culex mosquito"],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Biology",
+      "question": "Which of the following instruments is used to measure relative humidity?",
+      "options": ["Hydrometer", "Thermometer", "Hygrometer", "Anemometer"],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Biology",
+      "question": "Exo-erythrocytic phase of the life cycle of malaria parasite occurs in the",
+      "options": [
+        "liver of humans",
+        "reticuloendothelial cells of humans",
+        "Malpighian tubules of mosquito",
+        "brain of humans"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Biology",
+      "question": "Habitats are generally classified into",
+      "options": [
+        "biotic and abiotic",
+        "aquatic and terrestrial",
+        "arboreal and marine biomes",
+        "microhabitats and macrohabitats"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Biology",
+      "question": "Dracunculiasis can be contacted through",
+      "options": [
+        "eating contaminated food",
+        "drinking contaminated water",
+        "bathing in contaminated water",
+        "bites of blackfly"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Biology",
+      "question": "Which of the following groups of environmental factors are densitydependent?",
+      "options": [
+        "Food, salinity, accumulation of metabolites and light",
+        "Temperature, salinity predation and disease",
+        "Food predation, disease and accumulation of metabolites",
+        "Temperature food disease and light"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Biology",
+      "question": "Millet, sorghum, maize and onions are common crops grown in Nigeria in the",
+      "options": ["tropical rainforests", "Sudan savanna", "montane forests", "Sahel savanna"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Biology",
+      "question": "In which of the following biomes is the south western part of Nigeria located?",
+      "options": ["Temperate forest", "Tropical rainforest", "Tropical woodland", "Desert"],
+      "answer": "B"
+    },
+    {
+      "id": 41,
+      "category": "Biology",
+      "question": "The inheritable characters that are determined by a gene located on the X-chromosome is",
+      "options": ["recessive", "sex-linked", "homozygous", "dominant"],
+      "answer": "C"
+    },
+    {
+      "id": 42,
+      "category": "Biology",
+      "question": "Lack of space in a population could lead to an increase in",
+      "options": ["water scarcity", "birth rate", "disease rate", "drought"],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Biology",
+      "question": "If the cross of a red-flowered plant with a white-flowered plant produces a pink-flowered plant, it is an example of",
+      "options": ["codominance", "incomplete dominance", "mutation", "linkage"],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Biology",
+      "question": "Which of the following theories was NOT considered by Darwin in his evolutionary theory?",
+      "options": ["Variation", "Survival of the fittest", "Use and disuse", "Competition"],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Biology",
+      "question": "The crossing of individuals of the same species with different genetic characters is",
+      "options": ["cross breeding", "polygenic inheritance", "non-disjunction", "inbreeding"],
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "category": "Biology",
+      "question": "The number of alleles controlling blood groups in humans",
+      "options": ["3", "4", "5", "2"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Biology",
+      "question": "During blood transfusion, agglutination may occur as a result of the reaction between",
+      "options": [
+        "contrasting antigens and antibodies",
+        "two different antigens",
+        "two different antibodies",
+        "similar antigens and antibodies"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Biology",
+      "question": "The fallacy in Lamarck's evolutionary theory was the assumption that",
+      "options": [
+        "traits are acquired through disuse of body parts",
+        "acquired traits are heritable",
+        "acquired traits are seldom formed",
+        "traits are acquired through the use of body parts"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Biology",
+      "question": "The bright coloured eye spots on the wings of moth are an example of",
+      "options": ["warning colouration", "disruptive colouration", "crypsis", "mimicry"],
+      "answer": "D"
+    },
+    {
+      "id": 50,
+      "category": "Biology",
+      "question": "The wings of a bat and those of a bird are examples of",
+      "options": ["convergent evolution", "continuous variation", "coevolution", "divergent evolution"],
+      "answer": "D"
+    }
+  ]
+}

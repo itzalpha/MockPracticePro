@@ -1,0 +1,389 @@
+{
+  "quizId": "jamb_biology_2016",
+  "title": "JAMB Biology 2016",
+     "questions": [
+    {
+      "id": 1,
+      "category": "Biology",
+      "question": "Which of the following structures is a protective adaptive feature of the Agama Lizard to the environment?",
+      "options": ["Nuchal crest", "Claws", "Scaly skin", "Gular fold"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Biology",
+      "question": "Which of the following adapts an insect for feeding?",
+      "options": ["suitable mouthparts", "paired antennae", "segmented body", "jointed appendages"],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Biology",
+      "question": "Which of the following results from the cross between Yy and Yy?",
+      "options": ["2Yy-2yy", "2Yy:yy:YY", "YY:2Yy:yy", "YY: Yy:2yy"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Biology",
+      "question": "Which of the following is NOT part of the carbon cycle?",
+      "options": ["Organic carbon", "Decomposition", "Nitrates formation", "Photosynthesis"],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Biology",
+      "question": "I. Tissues II. System III. Cell IV. Organs. Which of the above is the level of organization of a leaf?",
+      "options": ["IV", "I", "III", "II"],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Biology",
+      "question": "In cellular respiration, energy is stored in the form of",
+      "options": ["heat energy", "adenosine diphosphate", "adenosine monophosphate", "adenosine triphosphate"],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Biology",
+      "question": "The principal organ for the manufacture of food in autotrophy is the",
+      "options": ["root hair", "growing root", "mature fruit", "green leaf"],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Biology",
+      "question": "A disease that results from lack of iodine in the diet of humans is",
+      "options": ["beriberi", "scurvy", "rickets", "goiter"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Biology",
+      "question": "The process whereby some organism with certain favourable features get established in an area is",
+      "options": ["gene mutation", "dispersal", "overcrowding", "natural selection"],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Biology",
+      "question": "The rise and fall of ocean water during the day is referred to as",
+      "options": ["gravity", "a pull", "tide", "zone"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Biology",
+      "question": "Which of the following is a producer in an aquatic habitat?",
+      "options": ["Nymphaea", "Dryopteris", "planarian", "Similium"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Biology",
+      "question": "The relationship that exist between a shark and Remora is",
+      "options": ["parasitism", "commensalism", "saprophytism", "symbiosis"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Biology",
+      "question": "I. Tissue II. System III. Cell IV Organ. The correct sequence of increasing level of complexity is",
+      "options": ["IV-II-III", "I-II-III-IV", "IV-III-I-II", "III-I-IV-II"],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Biology",
+      "question": "Which of the following is not an inheritable disease?",
+      "options": ["Poliomyelitis", "Sickle-cell anaemia", "Mental illness", "Haemophilia"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Biology",
+      "question": "Which of the finger print types occur most frequently in the population of human beings?",
+      "options": ["Double-loop", "Whorl", "Arch", "Loop"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Biology",
+      "question": "Beriberi results from a deficiency of",
+      "options": ["vitamin A", "vitamin E", "vitamin B", "vitamin C"],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Biology",
+      "question": "Bacteria which add atmospheric nitrogen to the soil are",
+      "options": ["putrefying bacteria", "nitrifying bacteria", "nitrogen fixing bacteria", "denitrifying bacteria"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Biology",
+      "question": "The spines of the hedgehog is an adaptive features for",
+      "options": ["Courtship", "defence", "water conservation", "obtaining food"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Biology",
+      "question": "The dental formula of carnivores is represented by",
+      "options": [
+        "I 3/3, C 1/1, pm 4/4, m 2/3",
+        "I 3/3, C 1/1, pm 4/4, m 3/3",
+        "I 3/3, C 1/1, pm 3/3, m 3/3",
+        "I 2/2, C 1/1, pm 3/3, m 3/3"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Biology",
+      "question": "Which of the following instruments is used to measure temperature?",
+      "options": ["Thermometer", "Hygrometer", "Anemometer", "Hydrometer"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Biology",
+      "question": "In human, puffiness and water retention in the body is a possible symptom of",
+      "options": ["bladder malfunction", "poor digestion", "kidney malfunction", "obesity"],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Biology",
+      "question": "The theory of evolution which postulates that all living organisms have a common ancestor was proposed by",
+      "options": ["Linnaeus", "Darwin", "Lamarck", "Mendel"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Biology",
+      "question": "Mammals requires roughage in their food to",
+      "options": ["provide energy", "slow down aging", "ease digestion", "prevent disease"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Biology",
+      "question": "Variation can occur among offspring of living organism because",
+      "options": [
+        "seeds are produced by self-pollination",
+        "zygotes are produced by cross fertilisation",
+        "they are produced by binary fission",
+        "they are produced without fertilisation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Biology",
+      "question": "The most important biotic factors which affect plants and animals in the habitat are",
+      "options": [
+        "temperature and rainfall",
+        "temperature and turbidity",
+        "salinity and relative humidity",
+        "rainfall and relative humidity"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Biology",
+      "question": "The lowest unit of classification is the",
+      "options": ["Kingdom", "class", "phylum", "species"],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Biology",
+      "question": "Two important process involved in the absorption and transport of materials in plants are",
+      "options": [
+        "flaccidity and turgidity",
+        "diffusion and plasmolysis",
+        "plasmolysis and capillarity",
+        "osmosis and diffusion"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Biology",
+      "question": "A series of organism existing in an ecosystem through which energy is transformed can be referred to as",
+      "options": ["food cycle", "food chain", "pyramid of numbers", "food web"],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Biology",
+      "question": "The cell organelle solely responsible for respiration is the",
+      "options": ["nucleus", "nucleolus", "endoplasmic reticulum", "mitochondrion"],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Biology",
+      "question": "In which part of Nigeria are Mangrove swamps found?",
+      "options": ["Chad Basin", "Niger Delta", "Benue Valley", "Mambilla Plateau"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Biology",
+      "question": "The breeding methods that are useful in selective breeding of animals and plants are",
+      "options": [
+        "inbreeding and cross-breeding",
+        "inbreeding and hetero-breeding",
+        "inbreeding and out-breeding",
+        "inbreeding and self-breeding"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Biology",
+      "question": "In a small unicellular organism, diffusion is sufficient for transport because",
+      "options": [
+        "the surface area to volume ratio is small",
+        "they have lungs for diffusion",
+        "materials have to move over long distance",
+        "the surface area to volume ratio is large"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Biology",
+      "question": "The function of the spinal cord is to",
+      "options": [
+        "stand the body structure erect",
+        "control involuntary actions",
+        "transmit impulses to the brain",
+        "regulates developmental changes"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Biology",
+      "question": "The first vertebrates to venture out of water and live on land are the",
+      "options": ["Pisces", "Amphibians", "Reptiles", "Aves"],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Biology",
+      "question": "Which of the following factors mostly determine the major biomes of the world?",
+      "options": [
+        "pressure and wind speed",
+        "temperature and wind speed",
+        "pressure and rainfall",
+        "Temperature and rainfall"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Biology",
+      "question": "I. Strong winds II. high temperature III. Dry and porous soils. Which group of plants are specially adapted to grow under environmental conditions stated above?",
+      "options": ["Thallophytes", "Mesophytes", "Xerophytes", "Hydrophytes"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Biology",
+      "question": "The lowest unit of a biogeographical plant species is",
+      "options": ["micro flora", "macro fauna", "micro fauna", "macro flora"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Biology",
+      "question": "Which of the following is rich source of vitamin K?",
+      "options": ["Tomato", "Guava", "Milk", "Onion"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Biology",
+      "question": "Severe diarrhea, dehydration and weakness are symptoms of",
+      "options": ["cholera", "chickenpox", "malaria", "yellow fever"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Biology",
+      "question": "A common characteristic found among the crustaceans is the possession of",
+      "options": [
+        "a pair of antennae",
+        "a pair of walking legs on each segment",
+        "four pairs of walking legs on the cephalothorax",
+        "two pairs of antennae"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Biology",
+      "question": "In which of the following groups of invertebrates are flagella and cilia found?",
+      "options": ["annelids", "protists", "coelenterates", "Arthropods"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Biology",
+      "question": "Physiological variation in human population is evidence in the",
+      "options": [
+        "difference in the fingerprints",
+        "physical appearance of individuals",
+        "differences in height and weight",
+        "ability to roll the tongue"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Biology",
+      "question": "In photosynthesis, oxygen is liberated during",
+      "options": ["conversion of energy", "photolysis", "splitting of carbon (IV)oxide", "glycolysis"],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Biology",
+      "question": "Use the information below to answer the question. [Data table not shown]. What is the total height of rice that grew within the years of cultivation?",
+      "image": "diagrams/q44-45.png",
+      "options": ["240 cm", "239 cm", "340 cm", "339 cm"],
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "category": "Biology",
+      "question": "What is the average of the heights of rice within the period of cultivation?",
+      "image": "diagrams/q44-45.png",
+      "options": ["68cm", "47.8cm", "48cm", "67.8cm"],
+      "answer": "B"
+    },
+    {
+      "id": 46,
+      "category": "Biology",
+      "question": "The type vertebra represented in the diagram is",
+      "image": "diagrams/q46-47.png",
+      "options": ["Atlas", "Lumbar", "Axis", "Sacrum"],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "category": "Biology",
+      "question": "The structure labeled I is",
+      "image": "diagrams/q46-47.png",
+      "options": ["Centrum", "neural canal", "neural spine", "transverse process"],
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "quizId": "jamb_physics_2013",
+  "year": 2013,
+  "title": "2013 JAMB Physics Questions - Paper Type D",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Physics",
+      "question": "Which Question Paper Type of Physics is given to you?",
+      "options": ["Type D", "Type I", "Type B", "Type U"],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Physics",
+      "question": "When a brick is taken from the earth's surface to the moon, its mass",
+      "options": ["remains constant", "reduces", "increases", "becomes zero"],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Physics",
+      "question": "The resultant of two forces is 50 N. If the forces are perpendicular to each other and one of them makes an angle of 30° with the resultant, find its magnitude.",
+      "options": ["100.0 N", "57.7 N", "43.3 N", "25.0 N"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Physics",
+      "question": "The pair of physical quantities that are scalar only are",
+      "options": ["volume and area", "moment and momentum", "length and displacement", "impulse and time"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Physics",
+      "question": "A simple pendulum of length 0.4 m has a period of 2 s. What is the period of a similar pendulum of length 0.8 m at the same place?",
+      "options": ["8 s", "4 s", "2√2 s", "√2 s"],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Physics",
+      "question": "A train with an initial velocity of 20 ms⁻¹ is subjected to a uniform deceleration of 2 ms⁻². The time required to bring the train to a complete halt is",
+      "options": ["5 s", "10 s", "20 s", "40 s"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Physics",
+      "question": "Calculate the apparent weight loss of a man weighing 70 kg in an elevator moving downwards with an acceleration of 1.5 ms⁻². [g ≈ 10 ms⁻²]",
+      "options": ["686 N", "595 N", "581 N", "1105 N"],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Physics",
+      "question": "A piece of cork floats in a liquid. What fraction of its volume will be immersed in the liquid? [Density of cork = 0.25 × 10³ kgm⁻³, density of liquid = 1.25 × 10³ kgm⁻³]",
+      "options": ["0.8", "0.5", "0.2", "0.1"],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Physics",
+      "question": "An object is moving with a velocity of 5 ms⁻¹. At what height must a similar body be situated to have a potential energy equal in value with kinetic energy of the moving body? [g = 10 ms⁻²]",
+      "options": ["25.0 m", "20.0 m", "1.3 m", "1.0 m"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Physics",
+      "question": "If a pump is capable of lifting 5000 kg of water through a vertical height of 60 m in 15 min, the power of the pump is [g = 10 ms⁻²]",
+      "options": ["2.5 × 10⁵ Js⁻¹", "2.5 × 10⁴ Js⁻¹", "3.3 × 10³ Js⁻¹", "3.3 × 10² Js⁻¹"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Physics",
+      "question": "The coefficient of friction between two perfectly smooth surfaces is",
+      "options": ["infinity", "one", "half", "zero"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Physics",
+      "question": "What effort will a machine of efficiency 90% apply to lift a load of 180 N if its effort arm is twice as long as its load arm?",
+      "options": ["80 N", "90 N", "100 N", "120 N"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Physics",
+      "question": "Calculate the work done when a force of 20 N stretches a spring by 50 mm.",
+      "options": ["0.5 J", "1.5 J", "2.0 J", "2.5 J"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Physics",
+      "question": "At what depth below sea level would one experience a change of pressure equal to one atmosphere? [Density of sea water = 1013 kgm⁻³, one atmosphere = 1.01 × 10⁵ Nm⁻², g = 10 ms⁻²]",
+      "options": ["0.1 m", "1.0 m", "10.0 m", "100.0 m"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Physics",
+      "question": "What volume of alcohol will have same mass as 4.2 m³ of petrol? [density of alcohol = 720 kgm⁻³, density of petrol = 800 kgm⁻³]",
+      "options": ["0.8 m³", "1.4 m³", "3.6 m³", "4.9 m³"],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Physics",
+      "question": "Calculate the length which corresponds to a temperature of 20°C if the steam and ice points of an ungraduated thermometer are 400 mm apart.",
+      "options": ["20 mm", "30 mm", "60 mm", "80 mm"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Physics",
+      "question": "A wire of length 100.0 m at 30°C has linear expansivity of 2 × 10⁻⁵ K⁻¹. Calculate the length of the wire at a temperature of 10°C.",
+      "options": ["100.08 m", "100.04 m", "99.96 m", "99.92 m"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Physics",
+      "question": "A gas at a pressure of 10⁵ Nm⁻² expands from 0.6 m³ to 1.2 m³ at constant temperature. The work done is",
+      "options": ["7.0 × 10⁶ J", "6.0 × 10⁶ J", "6.0 × 10⁵ J", "6.0 × 10⁴ J"],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Physics",
+      "question": "Two liquids X and Y having the same mass are supplied with the same quantity of heat. If the temperature rise in X is twice that of Y, the ratio of specific heat capacity of X to that of Y is",
+      "options": ["2:1", "1:2", "4:1", "1:4"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Physics",
+      "question": "Foods cook quicker in salt water than in pure water because of the effect of",
+      "options": [
+        "dissolved substances on the boiling point",
+        "atmospheric pressure on the boiling point",
+        "food nutrients on the thermal energy",
+        "salts on the thermal conductivity of water"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Physics",
+      "question": "Steam from boiling water causes more damage on the skin than does boiling water because",
+      "options": [
+        "water has a high specific heat",
+        "steam has latent heat of vaporization",
+        "the steam is at higher temperature than the water",
+        "steam brings heat more easily by convection"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Physics",
+      "question": "What will happen to the boiling point of pure water when it is heated in a place 30 m below sea level?",
+      "options": ["It will be more than 100°C", "It will be less than 100°C", "It will still be at 100°C", "It will be fluctuating"],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Physics",
+      "question": "The rise or fall of liquid in a narrow tube is because of the",
+      "options": ["viscosity of the liquid", "surface tension of the liquid", "friction between the walls of the tube and the liquid", "osmotic pressure of the liquid"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Physics",
+      "question": "The mechanism of heat transfer from one point to another through the vibration of the molecules of the medium is",
+      "options": ["convection", "conduction", "radiation", "diffusion"],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Physics",
+      "question": "A wave travelling through stretched strings is known as",
+      "options": ["electromagnetic wave", "microwave", "mechanical wave", "seismic wave"],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "category": "Physics",
+      "question": "A transverse wave and a longitudinal wave travelling in the same direction in a medium differ essentially in their",
+      "options": [
+        "frequency",
+        "amplitude",
+        "direction of vibration of the particles of the medium",
+        "period of vibration of the particles of the medium"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Physics",
+      "question": "What is the velocity of sound at 100°C, if the velocity of sound at 0°C is 340 ms⁻¹?",
+      "options": ["497 ms⁻¹", "440 ms⁻¹", "397 ms⁻¹", "240 ms⁻¹"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Physics",
+      "question": "If a sonometer has a fundamental frequency of 450 Hz, what is the frequency of the fifth overtone?",
+      "options": ["2700 Hz", "456 Hz", "44 Hz", "75 Hz"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Physics",
+      "question": "A man 1.5 m tall is standing 3 m in front of a pinhole camera whose distance between the hole and the screen is 0.1 m. What is the height of the image of the man on the screen?",
+      "options": ["0.05 m", "0.15 m", "0.30 m", "1.00 m"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Physics",
+      "question": "A ray of light passing through the centre of curvature of a concave mirror is reflected by the mirror at",
+      "options": ["0°", "45°", "90°", "180°"],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Physics",
+      "question": "From the diagram below, calculate the incident angle i.",
+      "options": ["41°", "49°", "55°", "61°"],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Physics",
+      "question": "Total internal reflection will not occur when light travels from",
+      "options": ["water to air", "water into glass", "glass to air", "glass into water"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Physics",
+      "question": "What does the diagram above represent?",
+      "options": ["telescope in normal use", "microscope in normal use", "telescope in abnormal use", "microscope in abnormal use"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Physics",
+      "question": "If the linear magnification of the objective and eyepiece convex lenses of a compound microscope are 4 and 7 respectively, calculate the angular magnification of the microscope.",
+      "options": ["2", "3", "11", "28"],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Physics",
+      "question": "The angle of deviation of light of various colours passing through a triangular prism increases in the order",
+      "options": ["red → green → blue", "green → violet → blue", "blue → red → green", "blue → green → red"],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Physics",
+      "question": "Calculate the force acting on an electron of charge 1.5 × 10⁻¹⁹ C placed in an electric field of intensity 10⁵ Vm⁻¹.",
+      "options": ["1.5 × 10⁻¹⁴ N", "1.5 × 10⁻¹³ N", "1.5 × 10⁻¹⁴ N", "1.5 × 10⁻¹⁵ N"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Physics",
+      "question": "Capacitors are used in the induction coil to",
+      "options": ["control circuits", "dissipate energy", "prevent electric sparks", "prevent distortion of electric fields"],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Physics",
+      "question": "A cell of emf 1.5 V is connected in series with a 1 Ω resistor and a current of 0.3 A flows through the resistor. Find the internal resistance of the cell.",
+      "options": ["4 Ω", "3.0 Ω", "1.5 Ω", "1.0 Ω"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Physics",
+      "question": "Which of the following obeys Ohm's law?",
+      "options": ["electrolytes", "metals", "diode", "glass"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Physics",
+      "question": "A house has ten 40 W and five 100 W bulbs. How much will it cost the owner of the house to keep them lit for 10 hours if the cost of a unit (kWh) is ₦5?",
+      "options": ["₦90", "₦50", "₦45", "₦40"],
+      "answer": "C"
+    },
+    {
+      "id": 41,
+      "category": "Physics",
+      "question": "An electric device is rated 2000 W, 250 V. Calculate the maximum current it can take.",
+      "options": ["9 A", "8 A", "7 A", "6 A"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Physics",
+      "question": "When a charge moves through an electric circuit in the direction of an electric force, it",
+      "options": [
+        "gains both potential and kinetic energy",
+        "gains potential energy and loses kinetic energy",
+        "loses potential energy and gains kinetic energy",
+        "loses both potential and kinetic energy"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 43,
+      "category": "Physics",
+      "question": "To convert a galvanometer to voltmeter, a",
+      "options": [
+        "high resistance is connected to it in series",
+        "high resistance is connected to it in parallel",
+        "low resistance is connected to it in series",
+        "low resistance is connected to it in parallel"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Physics",
+      "question": "Induced emfs are best explained using",
+      "options": ["Ohm's law", "Faraday's law", "Coulomb's law", "Lenz's law"],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Physics",
+      "question": "If a current of 2.5 A flows through an electrolyte for 3 hours and 1.8 g of a substance is deposited, what is the mass of the substance that will be deposited if a current of 4 A flows through it for 4.8 hours?",
+      "options": ["2.4 g", "3.2 g", "4.6 g", "4.8 g"],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Physics",
+      "question": "Calculate the energy of the third level of an atom if the ground state energy is -24 eV.",
+      "options": ["-9.20 eV", "-8.20 eV", "-2.75 eV", "-1.75 eV"],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Physics",
+      "question": "In photo-emission, the number of photoelectrons ejected per second depends on the",
+      "options": ["frequency of the beam", "work function of the metal", "threshold frequency of the metal", "intensity of the beam"],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Physics",
+      "question": "The particle nature of light is demonstrated by the",
+      "options": ["photoelectric effect", "speed of light", "colours of light", "diffraction of light"],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Physics",
+      "question": "The energy of a photon having a wavelength of 10⁻¹⁰ m is (h = 6.63 × 10⁻³⁴ Js, c = 3.0 × 10⁸ ms⁻¹)",
+      "options": ["2.0 × 10⁻¹⁵ J", "1.7 × 10⁻¹³ J", "2.0 × 10⁻¹² J", "1.7 × 10⁻¹² J"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Physics",
+      "question": "The bond between silicon and germanium is",
+      "options": ["dative", "covalent", "trivalent", "ionic"],
+      "answer": "B"
+    }
+  ]
+}

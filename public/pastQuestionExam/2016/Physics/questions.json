@@ -1,0 +1,332 @@
+{
+  "quizId": "jamb_physics_2016",
+  "year": 2016,
+  "title": "2016 JAMB Physics Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Physics",
+      "question": "What is the least possible error encountered when taking measurement with a meter rule?",
+      "options": ["0.5 mm", "1.0 mm", "0.2 mm", "0.1 mm"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Physics",
+      "question": "The electromotive force in the secondary winding is",
+      "options": ["stabilizing", "reducing", "increasing", "varying"],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Physics",
+      "question": "If a pump is capable of lifting 5000 kg of water through a vertical height of 60 m in 15 mins, the power of the pump is [g = 10 ms⁻²]",
+      "options": ["3.3 × 10³ Js⁻¹", "2.5 × 10⁴ Js⁻¹", "2.5 × 10⁵ Js⁻¹", "3.3 × 10² Js⁻¹"],
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "category": "Physics",
+      "question": "Calculate the temperature change when 500 J of heat is supplied to 100 g of water. (Specific heat capacity of water = 4200 Jkg⁻¹K⁻¹)",
+      "options": ["12.1°C", "2.1°C", "1.2°C", "0.1°C"],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Physics",
+      "question": "Which of the following particles CANNOT be deflected by both electric and magnetic fields?",
+      "options": ["gamma rays", "alpha particles", "wave particles", "beta particles"],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Physics",
+      "question": "Under which of the following conditions do gases conduct electricity?",
+      "options": ["high pressure and low p.d.", "low pressure and high p.d.", "low pressure and low p.d.", "high pressure and high p.d."],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Physics",
+      "question": "Dispersion occurs when white light passes through a glass prism because of the",
+      "options": [
+        "defects in the glass",
+        "high density of the glass",
+        "different speeds of the colours in the glass",
+        "different hidden colours in the glass"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Physics",
+      "question": "Calculate the e.m.f. of the cell in the above circuit if its internal resistance is negligible.",
+      "options": ["12 V", "36 V", "2 V", "8 V"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Physics",
+      "question": "An object of mass 80 kg is pulled on a horizontal rough ground by a force of 500 N. Find the coefficient of static friction. [g ≈ 10 ms⁻²]",
+      "options": ["0.6", "0.4", "1.0", "0.8"],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Physics",
+      "question": "The diagram above shows a plank RS pivoted at its centre of gravity O and is in equilibrium with the weights P and Q. If a weight 2P is added to P, the plank will be in equilibrium again by",
+      "options": [
+        "moving P nearer to O",
+        "moving Q nearer to O",
+        "adding a weight Q to Q",
+        "moving P further away from O"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Physics",
+      "question": "A glass plate 0.9 cm thick has a refractive index of 1.50. How long does it take for a pulse of light to pass through the plate? [c = 3.0 × 10⁸ ms⁻¹]",
+      "options": ["3.0 × 10⁻¹⁰ s", "4.5 × 10⁻¹¹ s", "3.0 × 10⁻¹¹ s", "4.5 × 10⁻¹⁰ s"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Physics",
+      "question": "The main purpose of the transformer in an a.c. radio set is to",
+      "options": [
+        "increase power to the radio",
+        "convert energy from a.c. to d.c.",
+        "step up the voltage",
+        "step down the voltage"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Physics",
+      "question": "The energy associated with the emitted photon when a mercury atom changes from one state to another is 3.3 × 10⁻¹⁹ J. Calculate the frequency of the photon. [h = 6.6 × 10⁻³⁴ Js]",
+      "options": ["3.2 × 10⁻⁵³ Hz", "3.1 × 10⁻⁵³ Hz", "1.3 × 10⁻⁵³ Hz", "5.0 × 10¹⁴ Hz"],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Physics",
+      "question": "²³⁵₉₂U + ¹₀n → ¹⁴⁴₅₆Ba + ⁹⁰₃₆Kr + 2X. In the reaction above, X is",
+      "options": ["electron", "neutron", "neutrino", "proton"],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Physics",
+      "question": "To protect a material from the influence of an external magnetic field, the material should be kept in a",
+      "options": ["soft iron ring", "loop of copper wire", "triangular zinc ring", "square steel ring"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Physics",
+      "question": "The refractive index of the medium M in the diagram above is",
+      "options": ["√2", "√3", "1/√3", "1/√2"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Physics",
+      "question": "Thermal equilibrium between two objects exists when",
+      "options": [
+        "the heat capacities of both objects are the same",
+        "the quantity of heat in both objects are the same",
+        "the temperature of both objects are equal",
+        "one object loses heat continuously to the other"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Physics",
+      "question": "Which of the following is a characteristic of stationary waves?",
+      "options": [
+        "the antinode is a point of minimum displacement",
+        "the distance between two successive nodes is one wavelength",
+        "they can be transverse or longitudinal",
+        "they are formed by two identical waves travelling in opposite directions"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Physics",
+      "question": "The height at which the atmosphere ceases to exist is about 80 km. If the atmospheric pressure at ground level is 760 mmHg, the pressure at a height of 20 km above the ground level is",
+      "options": ["480 mmHg", "570 mmHg", "190 mmHg", "380 mmHg"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Physics",
+      "question": "A metal of mass 0.5 kg is heated to 100°C and then transferred to a well-lagged calorimeter of heat capacity 80 J K⁻¹ containing water of heat capacity 420 J K⁻¹ at 20°C. If the final temperature of the mixture is 30°C, the specific heat capacity of the metal is",
+      "options": ["92 J kg⁻¹ K⁻¹", "286 J kg⁻¹ K⁻¹", "133 J kg⁻¹ K⁻¹", "887 J kg⁻¹ K⁻¹"],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Physics",
+      "question": "In the series a.c. circuit shown below, the p.d. across the inductor is 8 V r.m.s. The effective voltage is",
+      "options": ["10 V", "2 V", "14 V", "48 V"],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Physics",
+      "question": "In a closed organ pipe producing a musical note, an antinode will always be produced at",
+      "options": ["the closed end", "the middle", "the open end", "all the parts of the pipe"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Physics",
+      "question": "What happens when a certain quantity of pure ice is completely changed to water at 0°C?",
+      "options": [
+        "latent heat is absorbed, the mass decreases and the volume increases",
+        "latent heat is absorbed, the mass remains constant and the volume decreases",
+        "latent heat is given out, the mass increases and the volume remains constant",
+        "latent heat is given out, the mass remains constant and the volume decreases"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Physics",
+      "question": "In the diagram above, P, Q and R are vectors. Which of the following options gives the correct relationship between the vectors?",
+      "options": ["P = Q + R", "P = Q - R", "P = R - Q", "P + Q + R = 0"],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Physics",
+      "question": "If two parallel conductors carry currents flowing in the same direction, the conductors will",
+      "options": ["repel each other", "attract each other", "both move in the same direction", "have no effect on each other"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Physics",
+      "question": "Which of the following correctly explain(s) why a green leaf appears green in a bright daylight? I. It absorbs only the green component of sunlight II. It absorbs all colours in sunlight except green III. It reflects only the green component of sunlight",
+      "options": ["I only", "II and III only", "I and II only", "II only"],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Physics",
+      "question": "Which of the following factors has no effect on the e.m.f. of a primary cell?",
+      "options": ["nature of plate", "size of the cell", "temperature", "nature of the electrolyte"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Physics",
+      "question": "When the bottom tip of a vibrating tuning fork is held in contact with a wooden box, a louder sound is heard. This phenomenon is known as",
+      "options": ["beats", "echoing", "reverberation", "resonance"],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Physics",
+      "question": "A particle of mass m which is at rest splits up into two. If the mass and the velocity of one of the particles are m/2 and v respectively, calculate the velocity of the second particle.",
+      "options": ["v", "v/2", "v/4", "v/8"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Physics",
+      "question": "The electrochemical equivalent of silver is 0.0012 g/C. If 36.0 g of silver is to be deposited by electrolysis on a surface by passing a steady current for 5.0 minutes, the current must be",
+      "options": ["6000 A", "100 A", "10 A", "1.0 A"],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Physics",
+      "question": "The principle of operation of an induction coil is based on ___",
+      "options": ["Ohm's law", "Ampere's law", "Faraday's law", "Coulomb's law"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Physics",
+      "question": "A radioactive sample initially contains N atoms. After three half-lives, the number of atoms that have disintegrated is",
+      "options": ["N/8", "N/3", "7N/8", "3N/4"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Physics",
+      "question": "Mercury is suitable as a barometric fluid because it",
+      "options": [
+        "expands uniformly",
+        "is several times denser than water",
+        "is opaque",
+        "is a good conductor of heat"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Physics",
+      "question": "Which of the following features is NOT a characteristic of natural radioactivity?",
+      "options": [
+        "radioactivity is a nuclear phenomenon",
+        "radioactivity is exhibited only by elements of mass number greater than 206",
+        "the radioactivity of an element is affected by electric and magnetic fields in the surroundings",
+        "radioactive substances emit three types of radiations: α-rays, β-rays and γ-rays"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Physics",
+      "question": "Which of the following is a correct explanation of the INERTIA of a body?",
+      "options": [
+        "reluctance to start moving at rest and its reluctance to stop moving once it has begun to move",
+        "reluctance to stop moving",
+        "readiness to start moving",
+        "reluctance to start moving and its readiness to stop moving once it has begun to move"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Physics",
+      "question": "If the force on a charge of 0.2 coulomb in an electric field is 4 N, the intensity of the field is",
+      "options": ["0.8 N/C", "20.0 N/C", "0.8 N/C", "4.2 N/C"],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Physics",
+      "question": "The point beyond which a stretched spring does not return to its original length is called the",
+      "options": ["breaking point", "spring constant", "elastic limit", "elasticity point"],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Physics",
+      "question": "Which of the following statements is applicable to a real image? I. It can be observed on a screen II. It is always inverted and in front of the mirror III. It only seems to exist IV. It is formed by the actual converging of rays of light.",
+      "options": ["I, II and III only", "I, II and IV only", "I and III only", "I and II only"],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Physics",
+      "question": "Which of the following does not cause a reduction of the surface tension of water?",
+      "options": ["soap solution", "detergent", "alcohol", "grease"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Physics",
+      "question": "In what range of temperature is the expansion of water anomalous?",
+      "options": ["+208°C to +212°C", "-80°C to -76°C", "0°C to 4°C", "-4°C to 0°C"],
+      "answer": "C"
+    }
+  ]
+}

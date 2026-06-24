@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --cream: #f5f0e8;
+            --parchment: #ede5d4;
+            --warm-white: #faf7f2;
+            --ink: #1c1a17;
+            --ink-light: #4a453d;
+            --ink-faint: #8c8378;
+            --amber: #c8832a;
+            --amber-light: #e8a84a;
+            --forest: #2d5a3d;
+            --forest-light: #4a8a5f;
+            --burgundy: #8b2635;
+            --cobalt: #1e4e8c;
+            --rule: rgba(28, 26, 23, 0.12);
+            --shadow: 0 4px 24px rgba(28, 26, 23, 0.12);
+            --shadow-lg: 0 12px 48px rgba(28, 26, 23, 0.16);
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--cream);
+            color: var(--ink);
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Decorative background texture */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image:
+                repeating-linear-gradient(0deg, transparent, transparent 28px, rgba(28,26,23,0.03) 28px, rgba(28,26,23,0.03) 29px),
+                repeating-linear-gradient(90deg, transparent, transparent 28px, rgba(28,26,23,0.015) 28px, rgba(28,26,23,0.015) 29px);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--amber), var(--forest), var(--cobalt), var(--burgundy));
+            z-index: 100;
+        }
+
+        .page {
+            position: relative;
+            z-index: 1;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 60px 20px 80px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ── HEADER ── */
+        .masthead {
+            text-align: center;
+            margin-bottom: 56px;
+            animation: fadeDown 0.7s ease-out both;
+        }
+
+        .masthead-rule {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .masthead-rule::before,
+        .masthead-rule::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--amber), transparent);
+        }
+
+        .masthead-ornament {
+            font-size: 1.2rem;
+            color: var(--amber);
+            letter-spacing: 8px;
+        }
+
+        .masthead h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.8rem, 8vw, 4.5rem);
+            font-weight: 900;
+            letter-spacing: -1px;
+            line-height: 1;
+            color: var(--ink);
+        }
+
+        .masthead h1 em {
+            font-style: italic;
+            color: var(--amber);
+        }
+
+        .masthead-sub {
+            font-family: 'DM Mono', monospace;
+            font-size: 0.7rem;
+            font-weight: 300;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+            margin-top: 10px;
+        }
+
+        /* ── CARD ── */
+        .card {
+            background: var(--warm-white);
+            border: 1px solid rgba(28,26,23,0.1);
+            border-radius: 4px;
+            padding: 48px;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            animation: fadeUp 0.6s ease-out 0.15s both;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--amber), var(--amber-light));
+            border-radius: 4px 4px 0 0;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 28px;
+            color: var(--ink);
+            text-align: center;
+        }
+
+        .section-title small {
+            display: block;
+            font-family: 'DM Mono', monospace;
+            font-size: 0.65rem;
+            font-weight: 400;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+            margin-top: 4px;
+        }
+
+        /* ── FORM ── */
+        .field {
+            margin-bottom: 24px;
+        }
+
+        .field label {
+            display: block;
+            font-family: 'DM Mono', monospace;
+            font-size: 0.65rem;
+            font-weight: 500;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--ink-light);
+            margin-bottom: 8px;
+        }
+
+        .field input {
+            width: 100%;
+            padding: 14px 18px;
+            background: var(--cream);
+            border: 1.5px solid rgba(28,26,23,0.18);
+            border-radius: 3px;
+            font-family: 'DM Mono', monospace;
+            font-size: 0.95rem;
+            color: var(--ink);
+            transition: border-color 0.25s, box-shadow 0.25s;
+            letter-spacing: 1px;
+        }
+
+        .field input:focus {
+            outline: none;
+            border-color: var(--amber);
+            box-shadow: 0 0 0 3px rgba(200,131,42,0.12);
+        }
+
+        .field input::placeholder {
+            color: var(--ink-faint);
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* ── BUTTON ── */
+        .btn {
+            width: 100%;
+            padding: 16px 24px;
+            background: var(--ink);
+            color: var(--cream);
+            border: none;
+            border-radius: 3px;
+            font-family: 'DM Mono', monospace;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.25s, transform 0.15s, box-shadow 0.25s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(200,131,42,0.15) 0%, transparent 60%);
+            opacity: 0;
+            transition: opacity 0.25s;
+        }
+
+        .btn:hover {
+            background: #2e2b26;
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(28,26,23,0.2);
+        }
+
+        .btn:hover::after { opacity: 1; }
+        .btn:active { transform: translateY(0); }
+
+        .btn.secondary {
+            background: transparent;
+            color: var(--ink);
+            border: 1.5px solid rgba(28,26,23,0.2);
+        }
+
+        .btn.secondary:hover {
+            background: var(--parchment);
+            border-color: var(--ink);
+        }
+
+        /* ── ALERT ── */
+        .alert {
+            padding: 12px 16px;
+            border-radius: 3px;
+            font-size: 0.875rem;
+            margin-bottom: 20px;
+            border-left: 3px solid;
+        }
+
+        .alert.error {
+            background: rgba(139,38,53,0.06);
+            border-color: var(--burgundy);
+            color: var(--burgundy);
+        }
+
+        .alert.success {
+            background: rgba(45,90,61,0.06);
+            border-color: var(--forest);
+            color: var(--forest);
+        }
+
+        /* ── STUDENT BADGE ── */
+        .student-badge {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: var(--parchment);
+            border: 1px solid rgba(28,26,23,0.1);
+            border-radius: 3px;
+            padding: 14px 18px;
+            margin-bottom: 28px;
+        }
+
+        .student-avatar {
+            width: 40px;
+            height: 40px;
+            background: var(--ink);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: var(--cream);
+            flex-shrink: 0;
+        }
+
+        .student-info-text { flex: 1; }
+
+        .student-info-text .s-name {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--ink);
+        }
+
+        .student-info-text .s-id {
+            font-family: 'DM Mono', monospace;
+            font-size: 0.7rem;
+            color: var(--ink-faint);
+            letter-spacing: 1px;
+            margin-top: 2px;
+        }
+
+        /* ── PROGRESS ── */
+        .progress-wrap {
+            margin-bottom: 32px;
+        }
+
+        .progress-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 8px;
+        }
+
+        .progress-label {
+            font-family: 'DM Mono', monospace;
+            font-size: 0.65rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+        }
+
+        .progress-timer {
+            font-family: 'DM Mono', monospace;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--amber);
+        }
+
+        .progress-track {
+            height: 4px;
+            background: rgba(28,26,23,0.1);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--amber), var(--forest));
+            border-radius: 2px;
+            transition: width 0.4s ease;
+        }
+
+        /* ── QUESTION ── */
+        .q-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .q-number {
+            font-family: 'DM Mono', monospace;
+            font-size: 0.65rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+            white-space: nowrap;
+        }
+
+        .q-divider {
+            flex: 1;
+            height: 1px;
+            background: var(--rule);
+        }
+
+        .cat-tag {
+            font-family: 'DM Mono', monospace;
+            font-size: 0.6rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: 2px;
+            border: 1px solid;
+            white-space: nowrap;
+        }
+
+        .cat-math    { color: #b5750a; border-color: #b5750a; background: rgba(181,117,10,0.08); }
+        .cat-science { color: var(--forest); border-color: var(--forest); background: rgba(45,90,61,0.08); }
+        .cat-history { color: var(--burgundy); border-color: var(--burgundy); background: rgba(139,38,53,0.08); }
+        .cat-geography { color: var(--cobalt); border-color: var(--cobalt); background: rgba(30,78,140,0.08); }
+        .cat-general { color: var(--ink-light); border-color: var(--ink-light); background: rgba(74,69,61,0.08); }
+
+        .q-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            line-height: 1.65;
+            color: var(--ink);
+            margin-bottom: 28px;
+        }
+
+        /* ── OPTIONS ── */
+        .options { display: flex; flex-direction: column; gap: 10px; }
+
+        .option {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 15px 20px;
+            background: var(--cream);
+            border: 1.5px solid rgba(28,26,23,0.12);
+            border-radius: 3px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        .option:hover {
+            border-color: var(--amber);
+            background: rgba(200,131,42,0.04);
+        }
+
+        .option.selected {
+            border-color: var(--amber);
+            background: rgba(200,131,42,0.06);
+            box-shadow: 0 0 0 2px rgba(200,131,42,0.15);
+        }
+
+        .option-letter {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 1.5px solid rgba(28,26,23,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'DM Mono', monospace;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: var(--ink-light);
+            flex-shrink: 0;
+            transition: all 0.2s;
+        }
+
+        .option.selected .option-letter {
+            background: var(--amber);
+            border-color: var(--amber);
+            color: white;
+        }
+
+        .option-text {
+            font-size: 0.95rem;
+            color: var(--ink);
+            line-height: 1.4;
+        }
+
+        /* ── RESULTS ── */
+        .result-hero {
+            text-align: center;
+            padding: 32px 0;
+            border-bottom: 1px solid var(--rule);
+            margin-bottom: 32px;
+        }
+
+        .result-label {
+            font-family: 'DM Mono', monospace;
+            font-size: 0.65rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+            margin-bottom: 16px;
+        }
+
+        .score-fraction {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 12vw, 6rem);
+            font-weight: 900;
+            color: var(--ink);
+            line-height: 1;
+            position: relative;
+            display: inline-block;
+        }
+
+        .score-fraction .denom {
+            color: var(--amber);
+        }
+
+        .score-pct {
+            font-family: 'DM Mono', monospace;
+            font-size: 1rem;
+            color: var(--ink-faint);
+            margin-top: 8px;
+        }
+
+        .result-verdict {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--ink-light);
+            margin-top: 20px;
+        }
+
+        .stat-row {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+
+        .stat-box {
+            flex: 1;
+            text-align: center;
+            padding: 16px;
+            background: var(--parchment);
+            border-radius: 3px;
+            border: 1px solid rgba(28,26,23,0.08);
+        }
+
+        .stat-value {
+            font-family: 'DM Mono', monospace;
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: var(--ink);
+        }
+
+        .stat-label {
+            font-family: 'DM Mono', monospace;
+            font-size: 0.6rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+            margin-top: 4px;
+        }
+
+        .breakdown-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--ink);
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .cat-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(28,26,23,0.05);
+        }
+
+        .cat-row:last-child { border-bottom: none; }
+
+        .cat-bar-wrap {
+            flex: 1;
+            height: 6px;
+            background: rgba(28,26,23,0.08);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .cat-bar {
+            height: 100%;
+            border-radius: 3px;
+            background: linear-gradient(90deg, var(--amber), var(--forest));
+            transition: width 0.8s ease;
+        }
+
+        .cat-score-text {
+            font-family: 'DM Mono', monospace;
+            font-size: 0.75rem;
+            color: var(--ink-light);
+            white-space: nowrap;
+        }
+
+        /* ── LOADING ── */
+        .loading-state {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .spinner {
+            width: 36px;
+            height: 36px;
+            border: 3px solid rgba(200,131,42,0.2);
+            border-top-color: var(--amber);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+            margin: 0 auto 16px;
+        }
+
+        .loading-text {
+            font-family: 'DM Mono', monospace;
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 28px;
+        }
+
+        /* ── UTILS ── */
+        .hidden { display: none !important; }
+
+        /* ── ANIMATIONS ── */
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-6px); }
+            40%, 80% { transform: translateX(6px); }
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.85); opacity: 0; }
+            70% { transform: scale(1.04); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .shake { animation: shake 0.4s ease; }
+        .pop-in { animation: popIn 0.5s cubic-bezier(0.34,1.56,0.64,1) both; }
+
+        /* question transition */
+        .q-transition {
+            animation: fadeUp 0.35s ease-out both;
+        }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 600px) {
+            .card { padding: 28px 20px; }
+            .stat-row { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- Masthead -->
+    <header class="masthead">
+        <div class="masthead-rule">
+            <span class="masthead-ornament">✦ ✦ ✦</span>
+        </div>
+        <h1>Quiz<em>Master</em></h1>
+        <p class="masthead-sub">Knowledge Assessment &nbsp;·&nbsp; Multi-Subject Edition</p>
+    </header>
+
+    <!-- LOGIN -->
+    <div id="loginScreen" class="card">
+        <h2 class="section-title">
+            Student Verification
+            <small>Enter your credentials to begin</small>
+        </h2>
+
+        <div id="loginError" class="alert error hidden"></div>
+        <div id="loginSuccess" class="alert success hidden"></div>
+
+        <div class="field">
+            <label for="studentId">Student ID</label>
+            <input type="text" id="studentId" placeholder="e.g. STU2024001"
+                   onkeydown="if(event.key==='Enter') login()">
+        </div>
+
+        <button class="btn" onclick="login()">Verify &amp; Begin Examination</button>
+    </div>
+
+    <!-- LOADING -->
+    <div id="loadingScreen" class="card hidden">
+        <div class="loading-state">
+            <div class="spinner"></div>
+            <div class="loading-text">Verifying credentials…</div>
+        </div>
+    </div>
+
+    <!-- QUIZ -->
+    <div id="quizScreen" class="card hidden">
+        <div class="student-badge">
+            <div class="student-avatar" id="studentAvatar">J</div>
+            <div class="student-info-text">
+                <div class="s-name" id="studentName">—</div>
+                <div class="s-id" id="studentIdDisplay">—</div>
+            </div>
+        </div>
+
+        <div class="progress-wrap">
+            <div class="progress-meta">
+                <span class="progress-label" id="questionNumber">Question 1 of 12</span>
+                <span class="progress-timer" id="timer">0:00</span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill" style="width:0%"></div>
+            </div>
+        </div>
+
+        <div id="questionBlock">
+            <div class="q-header">
+                <span class="q-number" id="qNum">Q1</span>
+                <span class="q-divider"></span>
+                <span class="cat-tag" id="categoryBadge">—</span>
+            </div>
+            <p class="q-text" id="questionText"></p>
+            <div class="options" id="optionsContainer"></div>
+        </div>
+
+        <div class="btn-group">
+            <button class="btn" id="nextBtn" onclick="nextQuestion()">Next Question →</button>
+        </div>
+    </div>
+
+    <!-- RESULTS -->
+    <div id="resultScreen" class="card hidden">
+        <div class="student-badge">
+            <div class="student-avatar" id="resultAvatar">J</div>
+            <div class="student-info-text">
+                <div class="s-name" id="resultStudentName">—</div>
+                <div class="s-id" id="resultStudentId">—</div>
+            </div>
+        </div>
+
+        <div class="result-hero">
+            <div class="result-label">Final Score</div>
+            <div class="score-fraction pop-in">
+                <span id="scoreNum">0</span><span class="denom">/<span id="scoreTotal">0</span></span>
+            </div>
+            <div class="score-pct" id="scorePct">0%</div>
+            <div class="result-verdict" id="resultMessage">—</div>
+        </div>
+
+        <div class="stat-row">
+            <div class="stat-box">
+                <div class="stat-value" id="statCorrect">—</div>
+                <div class="stat-label">Correct</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-value" id="statWrong">—</div>
+                <div class="stat-label">Incorrect</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-value" id="statTime">—</div>
+                <div class="stat-label">Time Taken</div>
+            </div>
+        </div>
+
+        <div class="breakdown-title">Performance by Subject</div>
+        <div id="categoryScores"></div>
+
+        <div class="btn-group">
+            <button class="btn" onclick="restartQuiz()">Take Quiz Again</button>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    const LETTERS = ['A','B','C','D','E'];
+    let studentsDatabase = null, quizData = null;
+    let currentStudent = null, currentQuestionIndex = 0;
+    let userAnswers = [], score = 0, startTime = null, timerInterval = null;
+
+    // ── EMBEDDED DATA (fallback when JSON files can't be fetched) ──────────────
+    // Edit these directly if not using external JSON files.
+    const EMBEDDED_STUDENTS = {
+      "students": [
+        {"id": "TEST001",    "name": "Test Student"}
+      ]
+    };
+
+    const EMBEDDED_QUIZ = {
+      "quizId": "multi_subject_001",
+      "title": "Multi-Subject Quiz",
+      "questions": [
+        {"id":1,"category":"Math","question":"What is the smallest prime number?","options":["0","1","2","3"],"answer":"2"},
+        {"id":2,"category":"Math","question":"What is 15% of 200?","options":["20","25","30","35"],"answer":"30"},
+        {"id":3,"category":"Math","question":"What is the value of π (pi) approximately?","options":["2.14","3.14","4.14","5.14"],"answer":"3.14"},
+        {"id":4,"category":"Science","question":"Which planet is known as the Red Planet?","options":["Venus","Mars","Jupiter","Saturn"],"answer":"Mars"},
+        {"id":5,"category":"Science","question":"Which element has the chemical symbol 'Au'?","options":["Silver","Gold","Copper","Aluminum"],"answer":"Gold"},
+        {"id":6,"category":"Science","question":"What is the speed of light?","options":["300,000 km/s","150,000 km/s","450,000 km/s","600,000 km/s"],"answer":"300,000 km/s"},
+        {"id":7,"category":"History","question":"In which year did World War II end?","options":["1943","1944","1945","1946"],"answer":"1945"},
+        {"id":8,"category":"History","question":"Who wrote 'Romeo and Juliet'?","options":["Charles Dickens","William Shakespeare","Jane Austen","Mark Twain"],"answer":"William Shakespeare"},
+        {"id":9,"category":"History","question":"Who painted the Mona Lisa?","options":["Vincent van Gogh","Pablo Picasso","Leonardo da Vinci","Michelangelo"],"answer":"Leonardo da Vinci"},
+        {"id":10,"category":"Geography","question":"What is the capital of France?","options":["London","Berlin","Paris","Madrid"],"answer":"Paris"},
+        {"id":11,"category":"Geography","question":"What is the largest ocean on Earth?","options":["Atlantic Ocean","Indian Ocean","Arctic Ocean","Pacific Ocean"],"answer":"Pacific Ocean"},
+        {"id":12,"category":"Geography","question":"How many continents are there?","options":["5","6","7","8"],"answer":"7"}
+      ]
+    };
+    // ──────────────────────────────────────────────────────────────────────────
+
+    async function tryFetch(url) {
+        // Returns parsed JSON or null — never throws.
+        try {
+            const r = await fetch(url);
+            if (!r.ok) return null;
+            return await r.json();
+        } catch {
+            return null;
+        }
+    }
+
+    async function loadStudentsDatabase() {
+        const fetched = await tryFetch('students.json');
+        studentsDatabase = fetched || EMBEDDED_STUDENTS;
+        if (!fetched) console.info('students.json not found — using embedded student data.');
+    }
+
+    async function loadQuizData() {
+        const fetched = await tryFetch('quiz-data.json');
+        quizData = fetched || EMBEDDED_QUIZ;
+        if (!fetched) console.info('quiz-data.json not found — using embedded quiz data.');
+    }
+
+    function verifyStudentId(id) {
+        return studentsDatabase.students.find(s => s.id === id.trim()) || null;
+    }
+
+    async function login() {
+        const idInput = document.getElementById('studentId');
+        const studentId = idInput.value.trim();
+        const errDiv = document.getElementById('loginError');
+        const okDiv  = document.getElementById('loginSuccess');
+
+        errDiv.classList.add('hidden');
+        okDiv.classList.add('hidden');
+
+        if (!studentId) {
+            errDiv.textContent = 'Please enter your Student ID to continue.';
+            errDiv.classList.remove('hidden');
+            idInput.classList.add('shake');
+            setTimeout(() => idInput.classList.remove('shake'), 400);
+            return;
+        }
+
+        document.getElementById('loginScreen').classList.add('hidden');
+        document.getElementById('loadingScreen').classList.remove('hidden');
+
+        // Always ensure data is loaded before verifying
+        if (!studentsDatabase) await loadStudentsDatabase();
+        if (!quizData)         await loadQuizData();
+
+        const student = verifyStudentId(studentId);
+
+        if (!student) {
+            document.getElementById('loadingScreen').classList.add('hidden');
+            document.getElementById('loginScreen').classList.remove('hidden');
+            errDiv.textContent = 'Student ID not recognised. Please check and try again.';
+            errDiv.classList.remove('hidden');
+            idInput.focus();
+            return;
+        }
+
+        currentStudent = student;
+
+        setTimeout(() => {
+            document.getElementById('loadingScreen').classList.add('hidden');
+            document.getElementById('quizScreen').classList.remove('hidden');
+
+            const initial = student.name.charAt(0).toUpperCase();
+            document.getElementById('studentAvatar').textContent = initial;
+            document.getElementById('studentName').textContent = student.name;
+            document.getElementById('studentIdDisplay').textContent = student.id;
+
+            startQuiz();
+        }, 700);
+    }
+
+    function startQuiz() {
+        currentQuestionIndex = 0;
+        userAnswers = [];
+        score = 0;
+        startTime = Date.now();
+        startTimer();
+        displayQuestion();
+    }
+
+    function startTimer() {
+        timerInterval = setInterval(() => {
+            const elapsed = Math.floor((Date.now() - startTime) / 1000);
+            document.getElementById('timer').textContent = formatTime(elapsed);
+        }, 1000);
+    }
+
+    function formatTime(s) {
+        const m = Math.floor(s / 60);
+        return `${m}:${(s % 60).toString().padStart(2,'0')}`;
+    }
+
+    function displayQuestion() {
+        const q = quizData.questions[currentQuestionIndex];
+        const total = quizData.questions.length;
+        const progress = ((currentQuestionIndex + 1) / total) * 100;
+
+        document.getElementById('progressFill').style.width = progress + '%';
+        document.getElementById('questionNumber').textContent = `Question ${currentQuestionIndex + 1} of ${total}`;
+        document.getElementById('qNum').textContent = `Q${currentQuestionIndex + 1}`;
+
+        const cat = q.category || 'General';
+        const badge = document.getElementById('categoryBadge');
+        badge.textContent = cat;
+        badge.className = `cat-tag cat-${cat.toLowerCase()}`;
+
+        document.getElementById('questionText').textContent = q.question;
+
+        const container = document.getElementById('optionsContainer');
+        container.innerHTML = '';
+        q.options.forEach((opt, i) => {
+            const div = document.createElement('div');
+            div.className = 'option';
+            div.innerHTML = `<span class="option-letter">${LETTERS[i]}</span><span class="option-text">${opt}</span>`;
+            div.onclick = () => selectOption(i);
+            // Re-apply selected state if navigating back (not in this version, but keeping tidy)
+            container.appendChild(div);
+        });
+
+        // Re-apply selection if exists
+        if (userAnswers[currentQuestionIndex] !== undefined) {
+            const opts = container.querySelectorAll('.option');
+            opts[userAnswers[currentQuestionIndex]].classList.add('selected');
+        }
+
+        const nextBtn = document.getElementById('nextBtn');
+        nextBtn.textContent = currentQuestionIndex === total - 1 ? 'Submit Examination ✓' : 'Next Question →';
+
+        // Transition effect
+        const block = document.getElementById('questionBlock');
+        block.classList.remove('q-transition');
+        void block.offsetWidth;
+        block.classList.add('q-transition');
+    }
+
+    function selectOption(index) {
+        document.querySelectorAll('.option').forEach(o => o.classList.remove('selected'));
+        document.querySelectorAll('.option')[index].classList.add('selected');
+        userAnswers[currentQuestionIndex] = index;
+    }
+
+    function nextQuestion() {
+        if (userAnswers[currentQuestionIndex] === undefined) {
+            const block = document.getElementById('questionBlock');
+            block.classList.add('shake');
+            setTimeout(() => block.classList.remove('shake'), 400);
+            return;
+        }
+
+        currentQuestionIndex++;
+        if (currentQuestionIndex < quizData.questions.length) {
+            displayQuestion();
+        } else {
+            finishQuiz();
+        }
+    }
+
+    function finishQuiz() {
+        clearInterval(timerInterval);
+        const timeTaken = Math.floor((Date.now() - startTime) / 1000);
+
+        score = 0;
+        const catScores = {};
+
+        quizData.questions.forEach((q, i) => {
+            const cat = q.category || 'General';
+            if (!catScores[cat]) catScores[cat] = { correct: 0, total: 0 };
+            catScores[cat].total++;
+
+            const chosen = userAnswers[i] !== undefined ? q.options[userAnswers[i]] : null;
+            if (chosen === q.answer) {
+                score++;
+                catScores[cat].correct++;
+            }
+        });
+
+        showResults(catScores, timeTaken);
+    }
+
+    function showResults(catScores, timeTaken) {
+        document.getElementById('quizScreen').classList.add('hidden');
+        document.getElementById('resultScreen').classList.remove('hidden');
+
+        const total = quizData.questions.length;
+        const pct = Math.round((score / total) * 100);
+
+        const initial = currentStudent.name.charAt(0).toUpperCase();
+        document.getElementById('resultAvatar').textContent = initial;
+        document.getElementById('resultStudentName').textContent = currentStudent.name;
+        document.getElementById('resultStudentId').textContent = currentStudent.id;
+
+        document.getElementById('scoreNum').textContent = score;
+        document.getElementById('scoreTotal').textContent = total;
+        document.getElementById('scorePct').textContent = pct + '%';
+        document.getElementById('statCorrect').textContent = score;
+        document.getElementById('statWrong').textContent = total - score;
+        document.getElementById('statTime').textContent = formatTime(timeTaken);
+
+        const verdicts = [
+            [90, 'Outstanding — a true scholar!'],
+            [70, 'Excellent work — well done.'],
+            [50, 'A solid attempt — keep studying.'],
+            [0,  'Keep practising — you will improve.']
+        ];
+        const v = verdicts.find(([threshold]) => pct >= threshold);
+        document.getElementById('resultMessage').textContent = v[1];
+
+        const catDiv = document.getElementById('categoryScores');
+        catDiv.innerHTML = '';
+        Object.entries(catScores).forEach(([cat, data]) => {
+            const cp = Math.round((data.correct / data.total) * 100);
+            const row = document.createElement('div');
+            row.className = 'cat-row';
+            row.innerHTML = `
+                <span class="cat-tag cat-${cat.toLowerCase()}" style="min-width:80px;text-align:center">${cat}</span>
+                <div class="cat-bar-wrap"><div class="cat-bar" style="width:${cp}%"></div></div>
+                <span class="cat-score-text">${data.correct}/${data.total} &nbsp;${cp}%</span>
+            `;
+            catDiv.appendChild(row);
+        });
+    }
+
+    function restartQuiz() {
+        document.getElementById('resultScreen').classList.add('hidden');
+        document.getElementById('loginScreen').classList.remove('hidden');
+        document.getElementById('studentId').value = '';
+        document.getElementById('loginError').classList.add('hidden');
+        document.getElementById('loginSuccess').classList.add('hidden');
+        currentStudent = null;
+    }
+
+    window.login = login;
+    window.nextQuestion = nextQuestion;
+    window.restartQuiz = restartQuiz;
+</script>
+</body>
+</html>

@@ -1,0 +1,397 @@
+{
+  "quizId": "jamb_physics_2012",
+  "year": 2012,
+  "title": "2012 JAMB Physics Questions - Paper Type PURPLE",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Physics",
+      "question": "Which Question paper type of physics as indicated above is given to you?",
+      "options": ["Type Green", "Type Purple", "Type Red", "Type Yellow"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Physics",
+      "question": "In order to remove the error of parallax when taking measurements with a metre rule, the eye should be focused",
+      "options": [
+        "slantingly towards the left on the markings",
+        "slantingly towards the right on the markings",
+        "vertically downwards on the markings",
+        "vertically upwards on the markings"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Physics",
+      "question": "A load is pulled at a uniform speed along horizontal floor by a rope at 45° to floor. If the force in the rope is 1500 N, what is the frictional force on the load?",
+      "options": ["1524 N", "1350 N", "1260 N", "1061 N"],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Physics",
+      "question": "From the diagram above, OT is",
+      "options": ["18 N", "14 N", "5 N", "2 N"],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Physics",
+      "question": "From the velocity-time graph shown above, which of the following quantities CANNOT be determined?",
+      "options": ["Deceleration", "Initial velocity", "Total distance travelled", "Initial acceleration"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Physics",
+      "question": "Calculate the total distance covered by a train before coming to rest if its initial speed is 30 ms⁻¹ with a constant retardation of 0.1 ms⁻².",
+      "options": ["5500 m", "4500 m", "4200 m", "3000 m"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Physics",
+      "question": "A car starts from rest and moves with a uniform acceleration of 30 ms⁻² for 20 s. Calculate the distance covered at the end of the motion.",
+      "options": ["6 km", "12 km", "18 km", "24 km"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Physics",
+      "question": "A rocket is fired from the earth's surface to a distant planet. By Newton's law of universal gravitation, the force F will",
+      "options": ["increase as r reduces", "increase as G varies", "remains constant", "increase as r increases"],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Physics",
+      "question": "If a freely suspended object is pulled to one side and released, it oscillates about the point of suspension because the",
+      "options": [
+        "acceleration is directly proportional to the displacement",
+        "motion is directed away from the equilibrium point",
+        "acceleration is directly proportional to the square of the displacement",
+        "velocity is minimum at the equilibrium point"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Physics",
+      "question": "An object moves in a circular path of radius 0.5 m with a speed of 1 ms⁻¹. What is its angular velocity?",
+      "options": ["8 rad s⁻¹", "4 rad s⁻¹", "2 rad s⁻¹", "1 rad s⁻¹"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Physics",
+      "question": "From the diagram above, calculate the work done when the particle moves from x = 0 m to x = 80 m.",
+      "options": ["1200 J", "2400 J", "6000 J", "7000 J"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Physics",
+      "question": "The diagram above shows a wooden block just about to slide down an inclined plane whose inclination to the horizontal is α. The coefficient of frictional force between the block and the plane is",
+      "options": ["sin α", "tan α", "cot α", "cos α"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Physics",
+      "question": "An object of mass 20 kg slides down an inclined plane at an angle of 30° to the horizontal. The coefficient of static friction is [g ≈ 10 ms⁻²]",
+      "options": ["0.2", "0.3", "0.5", "0.6"],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Physics",
+      "question": "A block and tackle is used to raise a load of 25 N through a vertical distance of 30 m. What is the efficiency of the system if the work done against friction is 1500 J? [g ≈ 10 ms⁻²]",
+      "options": ["62.5%", "73.3%", "83.3%", "94.3%"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Physics",
+      "question": "If a load of 1 kg stretches a cord by 1.2 cm, what is the force constant of the cord? [g ≈ 10 ms⁻²]",
+      "options": ["866 Nm⁻¹", "833 Nm⁻¹", "769 Nm⁻¹", "667 Nm⁻¹"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Physics",
+      "question": "An object of volume 1 m³ and mass 2 kg is totally immersed in a liquid of density 1 kgm⁻³. Calculate its apparent weight.",
+      "options": ["20 N", "10 N", "2 N", "1 N"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Physics",
+      "question": "The pressure at any point in a liquid at rest depends only on the",
+      "options": ["depth and the density", "mass and the volume", "quantity and the surface area", "surface area and the viscosity"],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Physics",
+      "question": "A balloon whose volume is 300 m³ is filled with hydrogen. If the density of air is 1.3 kgm⁻³, find the upthrust on the balloon. [g ≈ 10 ms⁻²]",
+      "options": ["3000 N", "3800 N", "3900 N", "4200 N"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Physics",
+      "question": "Clinical thermometers are examples of",
+      "options": ["pressure gas thermometer", "resistance thermometer", "alcohol thermometer", "mercury-in-glass thermometer"],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Physics",
+      "question": "Two metals P and Q are heated through the same temperature difference. If the ratio of the linear expansivities of P to Q is 2:3 and the ratio of their lengths is 3:4 respectively, the ratio of the increase in lengths of P to Q is",
+      "options": ["1:2", "2:1", "8:9", "9:8"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Physics",
+      "question": "2000 cm³ of a gas is collected at 27°C and 700 mmHg. What is the volume of the gas at standard temperature and pressure?",
+      "options": ["1896.5 cm³", "1767.3 cm³", "1676.3 cm³", "1456.5 cm³"],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Physics",
+      "question": "Calculate the temperature change when 500 J of heat is supplied to 100 g of water. (Specific heat capacity of water = 4200 Jkg⁻¹K⁻¹)",
+      "options": ["12.1°C", "2.1°C", "1.2°C", "0.1°C"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Physics",
+      "question": "Which of the following is NOT a factor that can increase the rate of evaporation of water in a lake?",
+      "options": [
+        "Increase in the pressure of the atmosphere",
+        "Rise in temperature",
+        "Increase in the average speed of the molecules of water",
+        "Increase in the kinetic energy of the molecules of water"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Physics",
+      "question": "The quantity of heat energy required to melt completely 1 kg of ice at -30°C is (latent heat of fusion = 3.5 × 10⁵ Jkg⁻¹, specific heat capacity of ice = 2.1 × 10³ Jkg⁻¹K⁻¹)",
+      "options": ["4.13 × 10⁵ J", "4.13 × 10⁵ J", "3.56 × 10⁴ J", "3.56 × 10² J"],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Physics",
+      "question": "I. It is a rapid, constant and irregular motion of tiny particles. II. It gives evidence that tiny particles of matter called molecules exist. III. It takes place only in gases. IV. It gives evidence that molecules are in a constant state of random motion. Which of the combinations above is correct about Brownian motion?",
+      "options": ["I, II and III", "II, III and IV only", "I, III and IV only", "I, II and IV only"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Physics",
+      "question": "The equation of a wave travelling in a horizontal direction is expressed as y = 15 sin (60t - x). What is its wavelength?",
+      "options": ["60 m", "15 m", "5 m", "2 m"],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Physics",
+      "question": "From the diagram above, if the particles F is at a distance x from O to the right, the phase of the vibration will be different from that at O by",
+      "options": ["2πx/λ", "πx/λ", "λx/2π", "λx/π"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Physics",
+      "question": "Which of the following factors will affect the velocity of sound?",
+      "options": [
+        "An increase in the pitch of the sound",
+        "An increase in the loudness of the sound",
+        "Wind travelling in the same direction of the sound",
+        "A change in the atmospheric pressure at constant temperature"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Physics",
+      "question": "The characteristic of a vibration that determines its intensity is the",
+      "options": ["frequency", "overtone", "wavelength", "amplitude"],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Physics",
+      "question": "Where can a man place his face to get an enlarged image when using a concave mirror to shave?",
+      "options": [
+        "between the centre of curvature and the principal focus",
+        "at principal focus",
+        "between the principal focus and the pole",
+        "at the centre of curvature"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Physics",
+      "question": "A pinhole camera is placed 300 m in front of a building so that the image is formed on a screen 5 cm from the pinhole. If the image is 2.5 cm high, the height of the building will be",
+      "options": ["25 m", "50 m", "100 m", "150 m"],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Physics",
+      "question": "The magnification of an object 2 cm tall when placed 10 cm in front of a plane mirror is",
+      "options": ["6.0", "1.0", "0.7", "0.6"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Physics",
+      "question": "After reflection from the concave mirror, rays of light from the sun converge",
+      "options": ["at the radius of curvature", "at the focus", "beyond the radius of curvature", "between the focus and radius of curvature"],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Physics",
+      "question": "A glass block of thickness 10 cm is placed on an object. If an observer views the object vertically, the displacement of the object is (refractive index of glass = 1.5)",
+      "options": ["3.33 cm", "5.00 cm", "6.67 cm", "8.50 cm"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Physics",
+      "question": "I. Rays of light travel from a less dense medium to a denser medium. II. The angle of incidence is greater than critical angle. III. Rays of light travel from a denser medium to a less dense medium. Which of the statements above are conditions for total internal reflection to occur?",
+      "options": ["I & II only", "I & III only", "II & III only", "II only"],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Physics",
+      "question": "The use of lenses is NOT applicable in the",
+      "options": ["projector", "human eye", "periscope", "telescope"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Physics",
+      "question": "Dispersion of white light is the ability of white light to",
+      "options": [
+        "penetrate air, water and glass",
+        "move in a straight line",
+        "move around corners",
+        "separate to its component colours"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Physics",
+      "question": "A newly charged 12 V accumulator can easily start a car whereas eight new dry cells in series with an effective e.m.f. of 12 V cannot start the same car because",
+      "options": [
+        "the current capacity is high",
+        "the current capacity is low",
+        "it cannot be re-charged",
+        "it cannot easily be connected to a car"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Physics",
+      "question": "Six identical cells, each of e.m.f. 2 V are connected as shown above. The effective e.m.f. of the cell is",
+      "options": ["0 V", "4 V", "6 V", "12 V"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Physics",
+      "question": "The fuse in an electric device is always connected to the",
+      "options": ["neutral side of an electric supply", "earth side of an electric supply", "live side of an electric supply", "terminal side of an electric supply"],
+      "answer": "C"
+    },
+    {
+      "id": 41,
+      "category": "Physics",
+      "question": "A particle carrying a charge of 1.0 × 10⁻⁸ C enters a magnetic field at 3.0 × 10² ms⁻¹ at right angles to the field. If the force on this particle is 1.8 × 10⁻⁸ N, what is the magnitude of the field?",
+      "options": ["6.0 × 10⁻¹ T", "6.0 × 10⁻² T", "6.0 × 10⁻³ T", "6.0 × 10⁻⁴ T"],
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "category": "Physics",
+      "question": "Which of the following is the correct shape of the graph of capacitive reactance Xc versus frequency f for a pure capacitor in an a.c. circuit?",
+      "options": ["A", "B", "C", "D"],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Physics",
+      "question": "The current output from an a.c. source is given as I = 10 sin ωt. The d.c. equivalent of the current is",
+      "options": ["5.0 A", "7.1 A", "10.0 A", "14.1 A"],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Physics",
+      "question": "A conductor of length 1 m moves with a velocity of 50 ms⁻¹ at an angle of 30° to the direction of a uniform magnetic field of flux density 1.5 Wbm⁻². What is the e.m.f. induced in the conductor?",
+      "options": ["37.5 V", "50.5 V", "75.0 V", "80.5 V"],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Physics",
+      "question": "The process of detecting a pin mistakenly swallowed by a child using X-ray is",
+      "options": ["diagnosis", "therapy", "crystallography", "radiography"],
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "category": "Physics",
+      "question": "Which of the following particles CANNOT be deflected by both electric and magnetic fields?",
+      "options": ["Gamma rays", "Alpha particles", "Wave particles", "Beta particles"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Physics",
+      "question": "A piece of radioactive material contains 1000 atoms. If its half-life is 20 seconds, the time taken for 125 atoms to remain is",
+      "options": ["20 seconds", "40 seconds", "60 seconds", "80 seconds"],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Physics",
+      "question": "The p-n junction diodes can act as rectifiers because they",
+      "options": [
+        "conduct current when forward biased",
+        "conduct current when reverse-biased",
+        "block current when forward biased",
+        "conduct current in both directions"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Physics",
+      "question": "If a reverse-biased voltage is applied across a p-n junction, the depletion layer width is",
+      "options": ["increased", "decreased", "constant", "halved"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Physics",
+      "question": "I. Small size II. Low power requirement III. Not easily damaged by high temperature IV. Highly durable. Which of the above are the advantages of semiconductors?",
+      "options": ["I, II and III only", "II, III and IV only", "I, II and IV only", "I, II, III and IV"],
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "quizId": "jamb_biology_2015",
+  "title": "JAMB Biology 2015",
+    "questions": [
+    {
+      "id": 1,
+      "category": "Biology",
+      "question": "Which of the following has the most primitive respiratory system?",
+      "options": ["insect", "fish", "snail", "mouse"],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Biology",
+      "question": "One adaptation shown by hydrophytes in fresh water habitats is the",
+      "options": [
+        "waxy cuticle on shoot surface",
+        "poor development of roots and xylem tissues",
+        "well-developed roots and supporting system",
+        "leaves reduced to spines"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Biology",
+      "question": "Which of the following use diffusion as the principal method of gaseous exchange?",
+      "options": ["grasshopper", "rat spines", "lizard", "earthworm"],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Biology",
+      "question": "The theory which supports the view that the large muscles developed by an athlete will be passed on to the offspring was proposed by",
+      "options": ["Mendel", "Darwin", "Lamark", "Pasteur"],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Biology",
+      "question": "The chromosomes of members of the kingdom Monera are within the",
+      "options": ["nucleoplasm", "nucleus", "nucleolus", "cytoplasm"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Biology",
+      "question": "The mangrove swamp in Nigeria is restricted to the",
+      "options": ["Sahel savanna", "Guinea savanna", "Tropical rainforest", "Sudan savanna"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Biology",
+      "question": "The pancreas secretes enzymes for the digestion of",
+      "options": [
+        "fats, proteins and carbohydrates",
+        "fats, vitamins and cellulose",
+        "fats, carbohydrates and vitamins",
+        "proteins, cellulose and minerals"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Biology",
+      "question": "The causative agent of bird flu is a",
+      "options": ["protozoan", "virus", "bacterium", "fungus"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Biology",
+      "question": "A water medium is necessary for fertilization in",
+      "options": ["conifers", "angiosperms", "ferns", "fungi"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Biology",
+      "question": "An example of a sex-linked trait is the",
+      "options": [
+        "colour of the skin in humans",
+        "ability to roll the tongue",
+        "possession of facial hair in adult humans",
+        "ability to grow long hair in females"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Biology",
+      "question": "In which of the following Nigerian states can montane vegetation be found?",
+      "options": ["Bauchi", "Plateau", "Taraba", "Enugu"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Biology",
+      "question": "Which of the following is true of cloning?",
+      "options": [
+        "it is welcomed as an ethically and normally sound science",
+        "it involves the asexual multiplication of the tissues of the original organism",
+        "the clone is similar to but not exactly like the original organism",
+        "only one cell of the original organism is needed to imitate the process"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Biology",
+      "question": "The process of shedding the exoskeleton of an arthropod is known as",
+      "options": ["ecdysis", "in star formation", "metamorphosis", "osmosis"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Biology",
+      "question": "Which of the following is a major cause of constipation in humans?",
+      "options": ["lack of roughage", "vitamin B", "vitamin E", "lack of salts"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Biology",
+      "question": "In mammals, the organ directly on top of the kidney is the",
+      "options": ["adrenal gland", "prostate gland", "pancreas", "thyroid gland"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Biology",
+      "question": "An accurate identification of a rapist can be carried out by conducting a",
+      "options": ["RNA analysis", "blood group test", "behavioural traits test", "DNA analysis"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Biology",
+      "question": "An example of a fish that aestivates is",
+      "options": ["croaker", "lung fish", "shark", "cat fish"],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Biology",
+      "question": "The opening and closing of the stoma are regulated by",
+      "options": ["respiration", "osmosis", "diffusion", "transpiration"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Biology",
+      "question": "Which of the following is common to the mosquito, housefly and blackfly?",
+      "options": [
+        "they are parasites of man",
+        "their immature stages are aquatic",
+        "they undergo complete metamorphosis",
+        "their adults have two pairs of wings"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Biology",
+      "question": "The organs that will be most useful to giant African rats in finding their way in underground habitats are the",
+      "options": ["nostrils", "eyes", "vibrissae", "tails"],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Biology",
+      "question": "A crucible of 5gm weighed 10gm after filling with fresh soil. It is then heated in an oven at 100°C for 1 hour. After cooling in a desiccator, the weight was 8gm. The percentage of water in the soil is",
+      "options": ["0.8", "0.2", "0.4", "0.6"],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Biology",
+      "question": "The waste product of plants used in the conversion of hide to leather is",
+      "options": ["alkaloid", "resin", "tannin", "gum"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Biology",
+      "question": "The correct sequence of the movement of urea during formation is",
+      "options": [
+        "glomerulus - Bowman's capsule - convoluted tubule - Henle's loop - collecting tubule",
+        "convoluted tubule - glomerulus - Henle's loop - Bowman's capsule - collecting tubule",
+        "glomerulus - Bowman's capsule – convoluted tubule - Henle's loop - collecting tubule",
+        "convoluted tubule - Bowman's capsule - Henle's loop - glomerulus – collecting tubule"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Biology",
+      "question": "In lizards, the lowering of the gular fold is used to",
+      "options": ["defend their territory", "attract mates", "frighten enemies", "catch insects"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Biology",
+      "question": "The photosynthetic pigments include",
+      "options": [
+        "chloroplast and cytochromes",
+        "melanin and haemoglobin",
+        "chlorophyll and carotenoids",
+        "carotenoids and haemoglobin"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "category": "Biology",
+      "question": "The highest level of ecological organization is the",
+      "options": ["ecosystem", "niche", "biosphere", "population"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Biology",
+      "question": "A biotic factor which affects the distribution and abundance of organism in a terrestrial habitat is",
+      "options": ["pH", "competition", "temperature", "light"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Biology",
+      "question": "The eye defect that rises because the cornea is not curved smoothly is",
+      "options": ["astigmatism", "short-sightedness", "long-sightedness", "presbyopia"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Biology",
+      "question": "Which of the following is an example of parasitism?",
+      "options": [
+        "a squirrel living in an abandoned nest of a bird",
+        "mistletoe growing on an orange tree",
+        "fungi growing on a dead tree branch",
+        "cattle egrets taking ticks from the body of cattle"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Biology",
+      "question": "The increasing order of the particle size in the following soil types is",
+      "options": [
+        "cattle sand – clay-gravel",
+        "clay - silt sand – gravel",
+        "silt - clay - sand - gravel",
+        "clay - sand - silt – gravel"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Biology",
+      "question": "Which of following factors can bring about competition in a population?",
+      "options": ["emigration", "drought", "mortality", "dispersion"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Biology",
+      "question": "Stunted growth and poor root development are a result of a deficiency in",
+      "options": ["phosphorus", "calcium", "sulphur", "iron"],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Biology",
+      "question": "The cell organelle solely responsible for respiration is the",
+      "image": "diagrams/q33-34.png",
+      "options": ["nucleus", "nucleolus", "endoplasmic reticulum", "mitochondrion"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Biology",
+      "question": "The organelle responsible for heredity is",
+      "image": "diagrams/q33-34.png",
+      "options": ["IV", "I", "II", "III"],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Biology",
+      "question": "The process illustrated is",
+      "image": "diagrams/q35-36.png",
+      "options": [
+        "gametogenesis",
+        "sexual reproduction in Rhizopus",
+        "sexual reproduction in Spirogyra",
+        "sporulation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Biology",
+      "question": "The structure labelled I is the",
+      "image": "diagrams/q35-36.png",
+      "options": ["zygospore", "conidiophore", "sporangium", "hypha"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Biology",
+      "question": "The organelle responsible for sexual reproduction is",
+      "image": "diagrams/q37-38.png",
+      "options": ["IV", "I", "II", "III"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Biology",
+      "question": "The part labelled IV is responsible for",
+      "image": "diagrams/q37-38.png",
+      "options": ["respiration", "ingestion", "locomotion", "osmoregulation"],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Biology",
+      "question": "The part labelled I is the",
+      "image": "diagrams/q39-40.png",
+      "options": ["pulmonary artery", "bicuspid valve", "aorta", "vena cava"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Biology",
+      "question": "Oxygenated blood is pumped to the entire body from the part labelled",
+      "image": "diagrams/q39-40.png",
+      "options": ["IV", "I", "II", "III"],
+      "answer": "B"
+    },
+    {
+      "id": 41,
+      "category": "Biology",
+      "question": "The experiment demonstrates",
+      "image": "diagrams/q41-42.png",
+      "options": ["hydrotropism", "phototropism", "thigmotropism", "hydrotropism"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Biology",
+      "question": "The part marked I will contain a high concentration of",
+      "image": "diagrams/q41-42.png",
+      "options": ["ethylene", "abscisic acid", "auxin", "ascorbic acid"],
+      "answer": "C"
+    },
+    {
+      "id": 43,
+      "category": "Biology",
+      "question": "The breeding posture illustrated in the diagram is known as",
+      "image": "diagrams/q43-44.png",
+      "options": ["reproductive swimming", "amplexus", "mating", "courtship"],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Biology",
+      "question": "The diagram shows that the organisms are",
+      "image": "diagrams/q43-44.png",
+      "options": ["viviparous", "hermaphrodite", "ovoviviparous", "oviparous"],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Biology",
+      "question": "Insulin is produced by the endocrine organ labeled",
+      "image": "diagrams/q45-47.png",
+      "options": ["I", "IV", "III", "II"],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Biology",
+      "question": "Which of the following will be true of dog II which lost its tail in an accident if it mates with dog III?",
+      "image": "diagrams/q45-47.png",
+      "options": [
+        "all its offspring will be born without tails",
+        "3/4 of its offspring will be born without tails",
+        "none of its offspring will be born without a tail",
+        "1/4 of its offspring will be born without tails"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Biology",
+      "question": "If the dogs are offspring of a monohybrid cross and the gene G for grey head is dominant over the allele g, the individual whose genotype is likely to be gg is",
+      "image": "diagrams/q45-47.png",
+      "options": ["I", "IV", "III", "II"],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Biology",
+      "question": "The type of protective adaptation exhibited by the animal is",
+      "image": "diagrams/q48-49.png",
+      "options": ["flash coloration", "countershading colouration", "warning colouration", "disruptive colouration"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Biology",
+      "question": "The structure labeled I is",
+      "image": "diagrams/q48-49.png",
+      "options": ["tactile", "radiosensitive", "photosensitive", "chemoreceptive"],
+      "answer": "B"
+    },
+    {
+      "id": 50,
+      "category": "Biology",
+      "question": "",
+      "options": [],
+      "answer": ""
+    }
+  ]
+}

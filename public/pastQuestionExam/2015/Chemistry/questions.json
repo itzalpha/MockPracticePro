@@ -1,0 +1,352 @@
+{
+  "quizId": "jamb_chemistry_2015",
+  "year": 2015,
+  "title": "2015 JAMB Chemistry Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Chemistry",
+      "question": "Which of the following statements is correct?",
+      "options": [
+        "The average kinetic energy of a gas is directly proportional to its temperature",
+        "At constant temperature, the volume of a gas increases as the pressure increases",
+        "The pressure of a gas is inversely proportional to its volume",
+        "The temperature of a gas is directly proportional to its volume"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Chemistry",
+      "question": "Which are the correct IUPAC names for H-CO₂CH₃ and CH≡CH?",
+      "options": [
+        "Methyl methanoate and ethene",
+        "Methanoic acid and ethyne",
+        "Ethyl methanoate and ethyne",
+        "Methyl methanoate and ethyne"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Chemistry",
+      "question": "A solution X on mixing with AgNO₃ solution, gives a white precipitate soluble in NH₃(aq). A solution Y, when added to X, also gives a white precipitate which is soluble on boiling. Solution Y contains",
+      "options": ["Ag⁺ ion", "Pb²⁺ ion", "Pb⁴⁺ ion", "Zn²⁺ ion"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Chemistry",
+      "question": "Methane is a member of the homologous series called",
+      "options": ["alkenes", "alcohols", "esters", "alkanes"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Chemistry",
+      "question": "Which of the following bonds exists in crystalline ammonium chloride (NH₄Cl)?",
+      "options": [
+        "ionic and covalent",
+        "ionic and co-ordinate",
+        "ionic, covalent and co-ordinate",
+        "covalent, co-ordinate and metallic"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Chemistry",
+      "question": "Some copper (II) sulphate pentahydrate (CuSO₄·5H₂O), was heated at 120°C with the following results: Wt of crucible = 10.00 g; Wt of crucible + CuSO₄·5H₂O = 14.98g; Wt of crucible + residue = 13.54g. How many molecules of water of crystallization were lost? [H=1, Cu=63.5, O=16, S=32]",
+      "options": ["1", "2", "3", "4"],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Chemistry",
+      "question": "Which of the curves shown above represents the relationships between the volume (v) and pressure (p) of an ideal gas at constant temperature?",
+      "options": ["1", "2", "3", "4"],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Chemistry",
+      "question": "12.0g of a mixture of potassium carbonate and potassium chloride were dissolved in a 250 cm³ standard flask. 25 cm³ of this solution required 40.00 cm³ of 0.1M HCl for neutralization. What is the percentage by weight of K₂CO₃ in the mixture? (K = 39, O = 16, C = 12)",
+      "options": ["60", "72", "82", "92"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Chemistry",
+      "question": "Which of the following groups of physical properties increases from left to right of the Periodic Table? 1. Ionization energy 2. Atomic radius 3. Electronegativity 4. Electron affinity",
+      "options": ["1 and 2", "1, 2 and 3", "3 and 4", "1, 2, 3 and 4"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Chemistry",
+      "question": "An element Z, contained 90% of ⁸Z¹⁶ and 10% of ⁸Z¹⁸. Its relative atomic mass is",
+      "options": ["16.0", "16.2", "17.0", "17.8"],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Chemistry",
+      "question": "What are the possible oxidation numbers for an element if its atomic number is 17?",
+      "options": ["-1 and 7", "-1 and 6", "-3 and 5", "-2 and 6"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Chemistry",
+      "question": "How many valence electrons are contained in the element represented by ³¹₁₅P?",
+      "options": ["3", "5", "15", "31"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Chemistry",
+      "question": "10.0 dm³ of air containing H₂S as an impurity was passed through a solution of Pb(NO₃)₂ until all the H₂S had reacted. The precipitate of PbS was found to weigh 5.02 g. According to the equation: Pb(NO₃)₂ + H₂S → PbS + 2HNO₃, the percentage by volume of hydrogen sulphide in the air is",
+      "options": ["50.2", "47.0", "4.70", "0.47"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Chemistry",
+      "question": "A quantity of air was passed through a weighed amount of alkaline pyrogallol. An increase in the weight of the pyrogallol would result from the absorption of",
+      "options": ["nitrogen", "neon", "argon", "oxygen"],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Chemistry",
+      "question": "Water for town supply is chlorinated to make it free from",
+      "options": ["bad odour", "bacteria", "temporary hardness", "permanent hardness"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Chemistry",
+      "question": "4.0 g of sodium hydroxide in 250 cm³ of solution contains",
+      "options": ["0.40 moles per dm³", "0.10 moles per dm³", "0.04 moles per dm³", "0.02 moles per dm³"],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Chemistry",
+      "question": "A major effect of oil pollution in coastal waters is the",
+      "options": [
+        "destruction of marine life",
+        "desalination of the water",
+        "increase in the acidity of the water",
+        "detoxification of the water"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Chemistry",
+      "question": "In general, an increase in temperature increases the solubility of a solute in water because",
+      "options": [
+        "more solute molecules collide with each other",
+        "most solutes dissolve with the evolution of heat",
+        "more solute molecules dissociate at higher temperatures",
+        "most solutes dissolve with absorption of heat"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Chemistry",
+      "question": "The relatively high boiling points of alkanols are due to",
+      "options": ["ionic bonding", "aromatic character", "covalent bonding", "hydrogen bonding"],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Chemistry",
+      "question": "Given that 15.00 cm³ of H₂SO₄ was required to completely neutralize 25.00 cm³ of 0.125 mol dm⁻³ NaOH, calculate the molar concentration of the acid solution",
+      "options": ["0.925 mol dm⁻³", "0.156 mol dm⁻³", "0.104 mol dm⁻³", "0.023 mol dm⁻³"],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Chemistry",
+      "question": "What volume of 0.1 mol dm⁻³ solution of tetraoxosulphate (VI) acid would be needed to dissolve 2.86g of sodium trioxocarbonate (IV) decahydrate crystals? [H = 1, C = 12, O = 16, S = 32, Na = 23]",
+      "options": ["20 cm³", "40 cm³", "80 cm³", "100 cm³"],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Chemistry",
+      "question": "The solution with the lowest pH value is",
+      "options": [
+        "5 ml of 1/10 HCl",
+        "10 ml of 1/10 HCl",
+        "15 ml of 1/5 HCl",
+        "20 ml of 1/8 HCl"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Chemistry",
+      "question": "In which order are the following salts sensitive to light?",
+      "options": [
+        "AgI > AgCl > AgBr",
+        "AgCl > AgI > AgBr",
+        "AgBr > AgCl > AgI",
+        "AgCl > AgBr > AgI"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Chemistry",
+      "question": "A metal M displaces Zinc from zinc chloride solution. This shows that",
+      "options": [
+        "M is more electronegative than Zinc",
+        "Zinc is above hydrogen in the series",
+        "M is more electropositive than zinc",
+        "electrons flow from zinc to M"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Chemistry",
+      "question": "Steam changes the colour of anhydrous cobalt (II) chloride from",
+      "options": ["blue to pink", "white to red", "white to green", "blue to white"],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Chemistry",
+      "question": "When at equilibrium, which of the reactions below will shift to the right if the pressure is increased and the temperature is kept constant?",
+      "options": [
+        "2SO₃(g) ⇌ 2SO₂(g) + O₂(g)",
+        "2CO₂(g) ⇌ 2CO(g) + O₂(g)",
+        "2H₂(g) + O₂(g) ⇌ 2H₂O(g)",
+        "2NO(g) ⇌ N₂(g) + O₂(g)"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Chemistry",
+      "question": "2CO(g) + O₂(g) → 2CO₂(g). Given that ΔH [CO] is -110.4 kJ mol⁻¹ and ΔH [CO₂] is -393.0 kJ mol⁻¹, the energy change for the reaction above is",
+      "options": ["-503.7 kJ", "-282.6 kJ", "+282.6 kJ", "+503.7 kJ"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Chemistry",
+      "question": "Which of these properties gives a solid its definite shape?",
+      "options": [
+        "Strong attraction between molecules",
+        "High melting point",
+        "High boiling point",
+        "Weak intermolecular attraction"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Chemistry",
+      "question": "When a crystal was added to the clear solution of its salt, the crystal did not dissolve and the solution remained unchanged. This showed that the solution was",
+      "options": ["supersaturated", "concentrated", "unsaturated", "saturated"],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Chemistry",
+      "question": "If the electron configuration of an element is 1s² 2s² 2p⁵, how many unpaired electrons are there?",
+      "options": ["2", "5", "1", "4"],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Chemistry",
+      "question": "The substance that is used in the steel industry for the removal of carbon, sulphur and phosphorus impurities from pig iron is",
+      "options": ["oxygen", "chlorine", "nitrogen", "hydrogen"],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Chemistry",
+      "question": "Hydrogen sulphide gas can act as",
+      "options": [
+        "an oxidizing agent",
+        "a dehydrating agent",
+        "a bleaching agent",
+        "a precipitating agent"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Chemistry",
+      "question": "Which of the following is used as a rocket fuel?",
+      "options": ["HNO₃", "CH₃COOH", "H₂SO₄", "HCl"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Chemistry",
+      "question": "The bleaching action of chlorine is effective due to the presence of",
+      "options": ["hydrogen chloride", "water", "air", "oxygen"],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Chemistry",
+      "question": "Mineral acids are usually added to commercial hydrogen peroxide to",
+      "options": ["oxidize it", "decompose it", "minimize its decomposition", "reduce it to water and oxygen"],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Chemistry",
+      "question": "Aluminium containers are frequently used to transport trioxonitrate (V) acid because aluminium",
+      "options": [
+        "has a low density",
+        "does not react with the acid",
+        "does not corrode",
+        "has a silvery-white appearance"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Chemistry",
+      "question": "Ethyne is passed through a hot tube containing organo-nickel catalyst to produce",
+      "options": ["isoprene", "polythene", "ethanol", "benzene"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Chemistry",
+      "question": "The process of converting starch to ethanol is",
+      "options": ["cracking", "distillation", "fermentation", "oxidation"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Chemistry",
+      "question": "An endothermic reaction is one during which heat is ____ and can be represented by the symbol____. Which of the following combinations can be used accurately to complete the above definition?",
+      "options": ["liberated -ΔH", "liberated +ΔH", "absorbed -ΔH", "absorbed +ΔH"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Chemistry",
+      "question": "Consider the exothermic reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g). If the temperature of the reaction is reduced from 800°C to 500°C, and no other change takes place, then",
+      "options": [
+        "the reaction rate increases",
+        "concentration of SO₂ decreases",
+        "concentration of SO₂ increases",
+        "SO₂ gas becomes unreactive"
+      ],
+      "answer": "C"
+    }
+  ]
+}

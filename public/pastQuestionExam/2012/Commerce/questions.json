@@ -1,0 +1,496 @@
+{
+  "quizId": "jamb_commerce_2012",
+  "title": "JAMB Commerce 2012",
+    "questions": [
+    {
+      "id": 1,
+      "category": "Commerce",
+      "question": "Which question paper type of commerce as indicated above is given to you?",
+      "options": ["Type Green", "Type Purple", "Type Red", "Type Yellow"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Commerce",
+      "question": "One of the major benefits of commerce to government is to",
+      "options": [
+        "improve the standard of living",
+        "generate revenue for growth and development",
+        "encourage cooperation among public organisations",
+        "encourage the development of sociocultural values"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Commerce",
+      "question": "An example of an activity in the construction industry is",
+      "options": ["blacksmithing", "bricklaying", "car assembling", "shoemaking"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Commerce",
+      "question": "One of the inputs in production that can be motivated by remuneration is",
+      "options": ["capital", "entrepreneur", "labour", "land"],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Commerce",
+      "question": "The allocation of tasks to different skills in a production process is referred to as",
+      "options": [
+        "production technique",
+        "production function",
+        "division of labour",
+        "delegation of responsibility"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Commerce",
+      "question": "The sales of goods through a medium that accepts money and delivers the items to the customer is",
+      "options": [
+        "an automated teller machine",
+        "a vending machine",
+        "a counting machine",
+        "a branding machine"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Commerce",
+      "question": "The main purpose of branding is to",
+      "options": [
+        "create identity for a product",
+        "make a product look attractive",
+        "create product awareness",
+        "increase sales volume"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Commerce",
+      "question": "The basis for international trade is embedded in the principle of",
+      "options": [
+        "absolute advantage",
+        "globalization",
+        "deregulation",
+        "comparative advantage"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Commerce",
+      "question": "The major problem encountered in international trade is that of",
+      "options": [
+        "distance",
+        "differences in culture",
+        "politics",
+        "differences in currency"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Commerce",
+      "question": "The document a seller uses in dispatching goods to a customer by a carrier is",
+      "options": ["a bill of lading", "an invoice", "an advice note", "a delivery note"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Commerce",
+      "question": "A document which serves as an order with details of goods required by an intending purchaser is",
+      "options": ["a freight note", "an indent", "a bill of lading", "a way bill"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Commerce",
+      "question": "If a customer pays within nine days of receiving goods and takes advantage of 3% off the invoice price, this is stated as",
+      "options": ["3/9; net 30", "9/27; net 30", "30; net 9/3", "9/30; net 3"],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Commerce",
+      "question": "Which of the following is a characteristic of a bearer cheque?",
+      "options": [
+        "it is made with transverse lines",
+        "it is made payable to whoever presents it",
+        "it is made without transverse lines",
+        "it is only payable into the payees account"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Commerce",
+      "question": "A bill of exchange paid before its due date at an amount less than its face value is said to have been",
+      "options": ["accepted", "rejected", "discounted", "dishonoured"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Commerce",
+      "question": "The most effective type of advertising for branded products is",
+      "options": [
+        "mass advertising",
+        "persuasive advertising",
+        "informative advertising",
+        "competitive advertising"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Commerce",
+      "question": "A current account holder pays fees for services in form of",
+      "options": [
+        "bank charges",
+        "interest rates",
+        "commission on turnover",
+        "minimum lending rate"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Commerce",
+      "question": "Printed messages sent by cable are recorded as",
+      "options": ["telegram", "SMS", "telex", "MMS"],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Commerce",
+      "question": "Communication is relevant to business activities because it",
+      "options": [
+        "creates wealth for people",
+        "reduces the cost and risk of travelling",
+        "connects people",
+        "enhances delivery of goods and services"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Commerce",
+      "question": "The right of an insurance company to stand in place of an insured against a third party, who is liable for the occurrence of a loss, is the principle of",
+      "options": [
+        "proximate cause",
+        "insurable interest",
+        "insurance priority",
+        "subrogation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Commerce",
+      "question": "Assurance is different from insurance in that the former is based on",
+      "options": ["probability", "possibility", "risk", "uncertainty"],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Commerce",
+      "question": "A person who undertakes life insurance is said to be an",
+      "options": ["insurer", "assurer", "assured", "insured"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Commerce",
+      "question": "Tourism serves the purpose of",
+      "options": [
+        "cross-cultural understanding and peaceful interaction",
+        "opening values for leaving the country",
+        "economic development and naturalization",
+        "exploiting the country's natural endowment"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Commerce",
+      "question": "The type of letters that are delivered through the normal mail or by airmail express service is referred to as",
+      "options": [
+        "inland letters",
+        "registered letters",
+        "airmail letters",
+        "express letters"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Commerce",
+      "question": "A business organization that exploits the capabilities of a member to remedy weaknesses of another is",
+      "options": [
+        "joint venture",
+        "partnership",
+        "nominal partnership",
+        "cooperative"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Commerce",
+      "question": "The most important business objective is to",
+      "options": [
+        "improve investments",
+        "provide quality products",
+        "target consumer satisfaction",
+        "carve a niche for the business"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "category": "Commerce",
+      "question": "In case of a liquidation of a public limited liability company, those that are first paid are",
+      "options": [
+        "ordinary shareholders",
+        "preference shareholders",
+        "cumulative preference shareholders",
+        "debenture holders"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Commerce",
+      "question": "A feature common to public and private limited liability companies is that",
+      "options": [
+        "both can sue and be sued",
+        "the minimum number of their shareholders is five",
+        "the transfer of their shares is not restricted",
+        "their annual accounts are published for public use"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Commerce",
+      "question": "A business organization can obtain long term financing through",
+      "options": [
+        "bank overdraft",
+        "the sale of shares",
+        "credit purchases",
+        "bureau de change"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Commerce",
+      "question": "The portion of the authorized share capital given out to the public for subscription is",
+      "options": [
+        "called-up capital",
+        "issued capital",
+        "paid-up capital",
+        "reserved capital"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Commerce",
+      "question": "A company has an authorized capital of 40 million shares at N1 each, out of which 32 million are issued and fully paid-up. What happens to the remaining 8 million shares?",
+      "options": [
+        "it has been issued but not paid-up",
+        "it has been applied for but not issued",
+        "it is not paid-up",
+        "it has not yet been issued"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Commerce",
+      "question": "If the rate of turnover of a company in 1999 was 4 times while the average stock was ₦49,600, determine the turnover.",
+      "options": ["₦199,400", "₦198,400", "₦100,200", "₦99,200"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Commerce",
+      "question": "Given: opening stock ₦1,800, purchases ₦2,800, sales ₦8,000, closing stock ₦350, carriage on sales ₦500. Calculate the value of the unused stock.",
+      "options": ["₦800", "₦500", "₦350", "₦320"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Commerce",
+      "question": "The main objective of a trade association is to",
+      "options": [
+        "protect its members against litigation",
+        "boost the trade of its members",
+        "secure credit for its members",
+        "protect its members against victimization"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Commerce",
+      "question": "The promotion and protection of trade industry and agriculture through trade fairs is a function of",
+      "options": [
+        "NACRDB",
+        "NACCIMA",
+        "the consumer protection council",
+        "the chamber of commerce"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Commerce",
+      "question": "Dealing in quoted securities on the Nigerian Stock Exchange is restricted to authorized",
+      "options": ["companies", "brokers", "investors", "principals"],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Commerce",
+      "question": "Securities that entitle the investor to coupon rates are",
+      "options": ["bonds", "equities", "warrants", "treasury bills"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Commerce",
+      "question": "Under what management function will the motivation of employees fall",
+      "options": ["staffing", "controlling", "organizing", "directing"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Commerce",
+      "question": "The promotion of team spirit in an organization is referred to as",
+      "options": [
+        "unity of direction",
+        "espirit de corps",
+        "unity of purpose",
+        "discipline"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Commerce",
+      "question": "One of the characteristics of a good organizational chart is that it should",
+      "options": [
+        "be rigid",
+        "show government policy",
+        "facilitate communication",
+        "be acceptable"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 40,
+      "category": "Commerce",
+      "question": "An organization which focuses on consumer satisfaction is practicing",
+      "options": [
+        "consumerism",
+        "market segmentation",
+        "selling concept",
+        "marketing concept"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Commerce",
+      "question": "Goods and services are made available to consumers through",
+      "options": [
+        "the channel of distribution",
+        "sales promotion",
+        "the advertising agency",
+        "the middle men"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "category": "Commerce",
+      "question": "A person who in consideration for an extra commission takes responsibility for goods sold on credit and in case of default is a",
+      "options": ["commission agent", "del credere agent", "broker", "factor"],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Commerce",
+      "question": "Yahaya bought a piece of furniture on a credit sale agreement from Ahmed and resold it to Ali before all instalments were made. The court upheld that Ahmed could not recover possession of the items from Ali. The reason for the judgement was because",
+      "options": [
+        "ownership was transferred on completion of instalment",
+        "ownership was transferred on delivery",
+        "Yahaya could not pass title to a third party",
+        "Ali was still indebted to Yahaya"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Commerce",
+      "question": "The body which ensures that consumers are protected against harmful products in Nigeria is",
+      "options": ["NAFDAC", "NDLEA", "SON", "CPC"],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Commerce",
+      "question": "The process of decoding data in a computer is known as",
+      "options": ["dilution", "default drive", "decryption", "data security"],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Commerce",
+      "question": "Which of the following is a type of system software?",
+      "options": ["utility programmes", "registers", "hard drives", "packages"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Commerce",
+      "question": "Computers that process all data as binary zeros and ones are",
+      "options": ["analog computers", "digital computers", "hybrid computers", "desktop computers"],
+      "answer": "B"
+    },
+    {
+      "id": 48,
+      "category": "Commerce",
+      "question": "Modern means of payment is greatly facilitated by",
+      "options": ["e-commerce", "paper money", "e-banking", "credit transfer"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Commerce",
+      "question": "The provision of quality and safe products which guarantee the health of consumers is an example of",
+      "options": [
+        "quality control",
+        "price control",
+        "civic responsibility",
+        "social responsibility"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 50,
+      "category": "Commerce",
+      "question": "A business organization must always consider the overall effect of its actions on the",
+      "options": ["competitor", "product", "profit", "society"],
+      "answer": "D"
+    }
+  ]
+}

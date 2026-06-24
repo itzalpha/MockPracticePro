@@ -1,0 +1,387 @@
+{
+  "quizId": "jamb_physics_2014",
+  "year": 2014,
+  "title": "2014 JAMB Physics Questions - Paper Type F",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Physics",
+      "question": "Which question paper type of physics is given to you?",
+      "options": ["Type F", "Type E", "Type L", "Type S"],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Physics",
+      "question": "What is the least possible error encountered when taking measurement with a meter rule?",
+      "options": ["0.1 mm", "1.0 mm", "0.5 mm", "0.2 mm"],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Physics",
+      "question": "A quantity which requires magnitude and direction to be specified is",
+      "options": ["temperature", "distance", "displacement", "mass"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Physics",
+      "question": "I. Electrical potential II. Torque III. Kinetic Energy IV. Momentum. Which of the quantities listed are vectors?",
+      "options": ["II and IV", "I and II", "I and III", "II and III"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Physics",
+      "question": "Which type of motion do the wheels of a moving car undergo?",
+      "options": [
+        "vibratory and translational motion",
+        "random and translational motion",
+        "rotational and oscillatory motion",
+        "translational and rotational motion"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Physics",
+      "question": "From the diagram below, the region of zero acceleration is",
+      "options": ["MN", "NS", "SP", "PQ"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Physics",
+      "question": "A car accelerates uniformly from rest at 3 ms⁻². Its velocity after traveling a distance of 24 m is",
+      "options": ["12 ms⁻¹", "144 ms⁻¹", "72 ms⁻¹", "36 ms⁻¹"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Physics",
+      "question": "Calculate the escape velocity of a satellite launched from the earth's surface if the radius of the earth is 6.4 × 10⁶ m. [g = 10 ms⁻²]",
+      "options": ["25.3 kms⁻¹", "4.2 kms⁻¹", "4.0 kms⁻¹", "11.3 kms⁻¹"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Physics",
+      "question": "An object of weight 80 N on earth is taken to a planet where acceleration due to gravity is one-third of its value on earth. The weight of the object on the planet is",
+      "options": ["48 N", "12 N", "27 N", "36 N"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Physics",
+      "question": "One of the conditions necessary for an object to be in equilibrium when acted upon by a number of parallel forces is that the vector sum of the forces is",
+      "options": ["average", "zero", "negative", "positive"],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Physics",
+      "question": "What happens when three coplanar non-parallel forces are in equilibrium?",
+      "options": [
+        "their lines of action are parallel",
+        "they are represented in magnitude only",
+        "they are represented in direction only",
+        "their lines of action meet at a point"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Physics",
+      "question": "An object of mass 20 kg is released from a height of 10 m above the ground level. The kinetic energy of the object just before it hits the ground is [g = 10 ms⁻²]",
+      "options": ["200 J", "4000 J", "2000 J", "500 J"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Physics",
+      "question": "The energy in the nucleus of atoms produce heat which can be used to generate",
+      "options": ["kinetic energy", "mechanical energy", "electrical energy", "potential energy"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Physics",
+      "question": "A machine whose efficiency is 75% is used to lift a load of 1000 N. Calculate the effort put into the machine if it has a velocity ratio of 4.",
+      "options": ["343.32 N", "233.33 N", "333.33 N", "334.33 N"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Physics",
+      "question": "A wheel and axle is used to raise a load whose weight is 800 N when an effort of 250 N is applied. If the radii of the wheel and axle are 800 mm and 200 mm respectively, the efficiency of the machine is",
+      "options": ["90%", "80%", "85%", "87%"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Physics",
+      "question": "A force of 500 N is applied to a steel wire of cross-sectional area 0.2 m². The tensile stress is",
+      "options": ["2.5 × 10⁴ Nm⁻²", "1.0 × 10² Nm⁻²", "1.0 × 10³ Nm⁻²", "2.5 × 10³ Nm⁻²"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Physics",
+      "question": "From the diagram above, the point that represents the elastic limit is",
+      "options": ["Q", "R", "S", "T"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Physics",
+      "question": "The small droplet of water that forms on the grass in early hours of the morning is",
+      "options": ["hail", "mist", "dew", "fog"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Physics",
+      "question": "What is the equivalent of 20 K in Celsius scale?",
+      "options": ["293°C", "68°C", "36°C", "20°C"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Physics",
+      "question": "A glass bottle of initial volume 2 × 10⁴ cm³ is heated from 20°C to 50°C. If the linear expansivity of glass is 9 × 10⁻⁶ K⁻¹, the volume of the bottle at 50°C is",
+      "options": ["20016.2 cm³", "20005.4 cm³", "20008.1 cm³", "20013.5 cm³"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Physics",
+      "question": "The equation PᵃVᵇTᶜ = constant reduces to Charles' Law if",
+      "options": ["a = 1, b = 1 and c = 0", "a = 1, b = 0 and c = -1", "a = 0, b = 1 and c = 1", "a = 0, b = 1 and c = -1"],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Physics",
+      "question": "The quantity of heat needed to raise the temperature of a body by 1 K is the body's",
+      "options": ["heat capacity", "internal energy", "specific heat capacity", "latent heat of fusion"],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Physics",
+      "question": "The melting point of a substance is equivalent to its",
+      "options": ["vapor pressure", "solidification temperature", "liquefaction temperature", "solidification pressure"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Physics",
+      "question": "The temperature at which the water vapor present in the air is just sufficient to saturate air is",
+      "options": ["boiling point", "ice point", "saturation point", "dew point"],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Physics",
+      "question": "Heat transfer by convection in a liquid is due to the",
+      "options": [
+        "latent heat of vaporization of the liquid",
+        "increased vibration of the molecules of the liquid about their mean position",
+        "variation of density of the liquid",
+        "expansion of the liquid as it is heated"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "category": "Physics",
+      "question": "The distance between two successive crests of a wave is 15 cm and the velocity is 300 ms⁻¹. Calculate the frequency.",
+      "options": ["2.0 × 10² Hz", "4.5 × 10³ Hz", "2.0 × 10³ Hz", "4.5 × 10² Hz"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Physics",
+      "question": "A boy receives the echo of his clap reflected by a nearby hill 0.8 s later. How far is he from the hill? (Speed of sound in air = 330 ms⁻¹)",
+      "options": ["528 m", "66 m", "136 m", "264 m"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Physics",
+      "question": "The diagram above shows a stationary wave of wavelength 40 cm in a closed tube. The length of the resonating air column is",
+      "options": ["10 cm", "20 cm", "30 cm", "40 cm"],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Physics",
+      "question": "An object is placed 10 m from a pinhole camera of length 25 cm. Calculate the linear magnification.",
+      "options": ["2.5 × 10⁻²", "2.5 × 10⁻¹", "2.5 × 10¹", "2.5 × 10²"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Physics",
+      "question": "The focal length of a concave mirror is 2.0 cm. If an object is placed 8.0 cm from it, the image distance is",
+      "options": ["2.7 cm", "2.0 cm", "2.3 cm", "2.5 cm"],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Physics",
+      "question": "In a compound microscope, the objective and the eyepiece focal lengths are",
+      "options": ["long", "short", "the same", "at infinity"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Physics",
+      "question": "When a telescope is in normal use, the final image is at",
+      "options": ["the focus", "the radius of curvature", "the near point", "infinity"],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Physics",
+      "question": "When a negatively charged rod is brought near the cap of a charged gold leaf electroscope which has positive charges, the leaf",
+      "options": ["collapses", "collapses and diverges again", "diverges", "remains the same"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Physics",
+      "question": "What charge is stored in a 0.1 F capacitor when a 10 V supply is connected across it?",
+      "options": ["1 C", "5 C", "4 C", "2 C"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Physics",
+      "question": "Calculate the effective capacitance of the circuit above.",
+      "options": ["1 μF", "2 μF", "3 μF", "4 μF"],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Physics",
+      "question": "The maximum power transfer occurs in a cell when the external resistance is",
+      "options": [
+        "twice the internal resistance of the cell",
+        "the same as the internal resistance of the cell",
+        "greater than the internal resistance of the cell",
+        "less than the internal resistance of the cell"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Physics",
+      "question": "If a metal wire 4 m long and cross-sectional area 0.8 mm² has a resistance of 60 Ω, find the resistivity of the wire.",
+      "options": ["5.3 × 10⁻⁷ Ωm", "3.0 × 10⁻⁵ Ωm", "1.2 × 10⁻⁶ Ωm", "3.2 × 10⁻⁶ Ωm"],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Physics",
+      "question": "A circuit has a resistance of 200 Ω. The resistance of the circuit can be reduced to 120 Ω when",
+      "options": [
+        "a 300 Ω resistor is connected to it in parallel",
+        "an 80 Ω resistor is connected to it in series",
+        "a 150 Ω resistor is connected to it in parallel",
+        "a 240 Ω resistor is connected to it in series"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Physics",
+      "question": "PHCN measures its electrical energy in",
+      "options": ["W", "kWh", "Wh", "J"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Physics",
+      "question": "What is the best method of demagnetizing a steel bar magnet?",
+      "options": ["hammering", "heating it", "rough handling it", "solenoid method"],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Physics",
+      "question": "The magnitude of the angle of dip at the equator is",
+      "options": ["360°", "0°", "90°", "180°"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Physics",
+      "question": "The diagram above is that of",
+      "options": ["a step-up transformer", "a step-down transformer", "an auto transformer", "an oil transformer"],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Physics",
+      "question": "The electromotive force in the secondary winding is",
+      "options": ["increasing", "reducing", "stabilizing", "varying"],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Physics",
+      "question": "What type of reaction is represented by the equation ²₁H + ²₁H → ³₂He + ¹₀n + energy?",
+      "options": ["ionization", "fusion", "fission", "chain"],
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "category": "Physics",
+      "question": "When an atom undergoes a beta decay, the atomic number of the nucleus",
+      "options": ["remains unchanged", "decreases by one", "increases by one", "becomes zero"],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Physics",
+      "question": "Calculate the mass of the copper deposited during electrolysis when a current of 4 A passes through a copper salt for 2 hours. [ece of copper z = 3.3 × 10⁻⁷ kgC⁻¹]",
+      "options": ["2.9 × 10⁵ kg", "9.5 × 10⁻⁷ kg", "9.5 × 10⁻³ kg", "2.9 × 10⁻⁴ kg"],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Physics",
+      "question": "Which gas produces a pink coloured light in a discharge tube?",
+      "options": ["mercury", "argon", "air", "neon"],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Physics",
+      "question": "When ²¹⁰₈₂Pb decays to ²⁰⁶₈₀Hg, it emits",
+      "options": [
+        "two alpha and two beta particles",
+        "an alpha particle",
+        "one beta particle",
+        "one alpha and one beta particle"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 49,
+      "category": "Physics",
+      "question": "In a common emitter configuration, the output voltage is through the",
+      "options": ["resistor", "base", "collector", "emitter"],
+      "answer": "C"
+    },
+    {
+      "id": 50,
+      "category": "Physics",
+      "question": "Which of the graphs below shows the characteristic of an I-V transistor?",
+      "options": ["A", "B", "C", "D"],
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "quizId": "jamb_physics_2018",
+  "year": 2018,
+  "title": "2018 JAMB Physics Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Physics",
+      "question": "A man walks 1 km due east and then 1 km due north. His displacement is _____",
+      "options": ["√2 km N 45° E", "1 km N 30° E", "1 km N 15° E", "√2 km N 60° E"],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Physics",
+      "question": "The density of 400 cm³ of palm oil was 0.9 g/cm³ before frying. If the density of the oil was 0.6 g/cm³ after frying, assuming no loss of oil to spilling, its new volume was",
+      "options": ["360 cm³", "600 cm³", "240 cm³", "800 cm³"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Physics",
+      "question": "Which of the following is true of an electrical charge?",
+      "options": [
+        "positive charge means deficit of electrons",
+        "negative charge means excess of electrons",
+        "electric current means movement of electrons",
+        "all of the above"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Physics",
+      "question": "Natural radioactivity consists of the emission of _______.",
+      "options": [
+        "α-particles and β-rays",
+        "α-particles and X-rays",
+        "α-particles, β-rays and γ-rays",
+        "γ-rays and X-rays"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Physics",
+      "question": "Which of the following does NOT describe the image formed by a plane mirror?",
+      "options": [
+        "erect",
+        "laterally inverted",
+        "same distance from mirror as object",
+        "magnified"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Physics",
+      "question": "What is the resultant resistance of the circuit given above?",
+      "options": ["8 Ω", "11 Ω", "4 Ω", "3.6 Ω"],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Physics",
+      "question": "Which of the following best describes the energy changes which take place when a steam engine drives a generator which lights a lamp?",
+      "options": [
+        "heat → light → sound → kinetic",
+        "heat → kinetic → electricity → heat and light",
+        "kinetic → light → heat → electricity",
+        "electricity → kinetic → heat → light"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Physics",
+      "question": "Cathode rays are ______",
+      "options": [
+        "high-energy electromagnetic waves",
+        "protons",
+        "neutrons",
+        "streams of electrons"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Physics",
+      "question": "A narrow beam of white light can be split into different colours by a glass prism. The correct explanation is that",
+      "options": [
+        "white light is an electromagnetic wave",
+        "the prism has all the colours of the white light",
+        "different colours of white light travel with different speeds in glass",
+        "white light has undergone total internal reflection in the prism"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Physics",
+      "question": "Figure 2 represents a block-and-tackle pulley system on which an effort of W Newtons supports a load of 120.0 N. If the efficiency of the machine is 40%, then the value of W is",
+      "options": ["28.0 N", "48.0 N", "288.0 N", "50.0 N"],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Physics",
+      "question": "What type of reaction is represented by the following scheme? ²₁H + ²₁H → ³₂He + ¹₀n + energy",
+      "options": ["fusion reaction", "fission reaction", "chain reaction", "radioactive decay"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Physics",
+      "question": "The amount of heat needed to raise the temperature of 10 kg of copper by 1 K is its ____",
+      "options": ["specific heat capacity", "latent heat", "heat capacity", "internal energy"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Physics",
+      "question": "The electrochemical equivalent of silver is 0.0012 g/C. If 36.0 g of silver is to be deposited by electrolysis on a surface by passing a steady current for 5.0 minutes, the current must be",
+      "options": ["6000 A", "100 A", "10 A", "1 A"],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Physics",
+      "question": "Shadows and eclipses result from the",
+      "options": ["refraction of light", "reflection of light", "diffraction of light", "rectilinear propagation of light"],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Physics",
+      "question": "Which of the following obeys Ohm's Law?",
+      "options": ["all metals", "diode only", "all electrolytes", "glass"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Physics",
+      "question": "Which of the following statements are TRUE OF ISOTOPES? I. Isotopes of an element have the same chemical properties because they have the same number of electrons II. Isotopes of elements are normally separated using physical properties III. Isotopes of an element have the same number of protons in their nuclei.",
+      "options": ["I and II only", "I and III only", "II and III only", "I, II and III"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Physics",
+      "question": "In the diagram above, the hanging mass m is adjusted until m is on the verge of sliding. The coefficient of static friction between mass m and the table is",
+      "options": ["M/m", "m/M", "M/(M+m)", "m/(M+m)"],
+      "answer": "D"
+    },
+    {
+      "id": 18,
+      "category": "Physics",
+      "question": "Which of the following may be used to explain a mirage? I. Layers of air near the road surface have varying refractive indices in hot weather II. Road surfaces sometimes become good reflectors in hot weather III. Light from the sky can be reflected upwards after coming close to the road surface.",
+      "options": ["I and III only", "II and III only", "II only", "I, II and III"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Physics",
+      "question": "In the diagram below, if the atmosphere pressure is 760 mm, the pressure in the chamber G is",
+      "options": ["660 mm", "830 mm", "690 mm", "860 mm"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Physics",
+      "question": "Which of the following has the lowest internal resistance when new?",
+      "options": ["Leclanché cell", "Daniel cell", "torch battery", "accumulator"],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Physics",
+      "question": "The pitch of an acoustic device can be increased by",
+      "options": [
+        "decreasing the loudness",
+        "increasing the amplitude",
+        "increasing the frequency",
+        "decreasing the intensity"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Physics",
+      "question": "One of the features of the fission process is that",
+      "options": [
+        "it leads to chain reaction",
+        "its products are not radioactive",
+        "neutrons are not released",
+        "the sum of the masses of the reactants equals the sum of the masses of the products"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Physics",
+      "question": "The linear expansivity of brass is 2 × 10⁻⁵ K⁻¹. If the volume of a piece of brass is 15.00 cm³ at 0°C, what is the volume at 100°C?",
+      "options": ["16.03 cm³", "15.09 cm³", "16.00 cm³", "15.03 cm³"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Physics",
+      "question": "A lead bullet of mass 0.05 kg is fired with a velocity of 200 ms⁻¹ into a lead block of mass 0.95 kg. Given that the lead block can move freely, the final kinetic energy after impact is",
+      "options": ["150 J", "100 J", "50 J", "200 J"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Physics",
+      "question": "In a series R-L-C circuit at resonance, the voltages across the resistor and the inductor are 20 V and 40 V respectively. What is the voltage across the capacitor?",
+      "options": ["30 V", "70 V", "50 V", "40 V"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Physics",
+      "question": "If the fraction of the atoms of a radioactive material left after 120 years is 1/64, what is the half-life of the material?",
+      "options": ["20 years", "10 years", "2 years", "24 years"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Physics",
+      "question": "In the diagram below, which of the simple pendula will resonate with P when set into oscillation?",
+      "options": ["U", "T", "R and T", "Q and R"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Physics",
+      "question": "The time rate of loss of heat by a body is proportional to the",
+      "options": [
+        "temperature of the surroundings",
+        "temperature of the body",
+        "difference in temperature between the body and its surroundings",
+        "ratio of the temperature of the body to that of its surroundings"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Physics",
+      "question": "A positively charged rod X is brought near an uncharged metal sphere Y and is then touched by a finger with X still in place. When the finger is removed, the result is that Y has",
+      "options": [
+        "no charge and a zero potential",
+        "a positive charge and a zero potential",
+        "a negative charge and a positive potential",
+        "a negative charge and a negative potential"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Physics",
+      "question": "Electrical appliances in homes are normally earthed so that",
+      "options": [
+        "a person touching the appliances is safe from electric shock",
+        "both the a.c. and d.c. sources can be used",
+        "the appliances are maintained at a higher p.d. than the earth",
+        "the appliances are maintained at a lower p.d. than the earth"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Physics",
+      "question": "The process whereby a liquid turns spontaneously into vapour is called",
+      "options": ["regelation", "evaporation", "boiling", "sublimation"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Physics",
+      "question": "Which of the following diagrams represents correctly an n-p-n transistor?",
+      "options": ["A", "B", "C", "D"],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Physics",
+      "question": "The differences observed in solids, liquids and gases may be accounted for by",
+      "options": [
+        "their relative masses",
+        "their melting points",
+        "the spacing and forces acting between the molecules",
+        "the different molecules in each of them"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Physics",
+      "question": "Convex mirrors are used as driving mirrors because images formed are",
+      "options": [
+        "erect, virtual and diminished",
+        "erect, real and diminished",
+        "erect, virtual and magnified",
+        "inverted, virtual and diminished"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Physics",
+      "question": "Musical instruments playing the same note can be distinguished from one another owing to the differences in their",
+      "options": ["quality", "pitch", "intensity", "loudness"],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Physics",
+      "question": "In the diagram above, if the south-poles of two magnets stroke a steel bar, the polarities at T and V will respectively be",
+      "options": ["north and south", "south and south", "north and north", "south and north"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Physics",
+      "question": "In homes, electrical appliances and lamps are connected in parallel because",
+      "options": [
+        "less current will be used",
+        "less voltage will be used",
+        "parallel connection does not heat up the wires",
+        "series connection uses high voltage"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Physics",
+      "question": "An object moves in a circular path of radius 0.5 m with a speed of 1 ms⁻¹. What is its angular velocity?",
+      "options": ["8 rad s⁻¹", "4 rad s⁻¹", "1 rad s⁻¹", "2 rad s⁻¹"],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Physics",
+      "question": "What effort will a machine of efficiency 90% apply to lift a load of 180 N if its effort arm is twice as long as its load arm?",
+      "options": ["100 N", "90 N", "80 N", "120 N"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Physics",
+      "question": "Calculate the effective capacitance of the circuit above.",
+      "options": ["4 μF", "3 μF", "2 μF", "1 μF"],
+      "answer": "D"
+    }
+  ]
+}

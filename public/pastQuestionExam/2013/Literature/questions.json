@@ -1,0 +1,412 @@
+{
+  "quizId": "jamb_literature_2013",
+  "year": 2013,
+  "title": "2013 JAMB Literature Questions - Paper Type U",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Literature",
+      "question": "Which Question Paper Type of Literature-in-English is given to you?",
+      "options": ["Type B", "Type I", "Type C", "Type U"],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: 'James: Let me swear, woman. And I will swear by my father's coffin that if....' The lines depict James as a",
+      "options": ["traditionalist", "Christian", "pagan", "Muslim"],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: The speaker is referring to",
+      "options": ["Fosuwa", "Awere", "Maanan", "Hannah"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: 'Aaron...All I need really is a place in an Art school, engineering can go hang itself.' The dominant figure of speech in the excerpt above is",
+      "options": ["metonymy", "synecdoche", "personification", "metaphor"],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: From the play, the character of Aaron represents the",
+      "options": ["painters", "art work", "new generation", "old generation"],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: 'Uncle, this is a Montague, our foe; A villain that is hither come in spite, To scorn at our solemnity this night.' The villain in the excerpt above is",
+      "options": [
+        "attempting to steal",
+        "attending a feast uninvited",
+        "engaging in a shouty match",
+        "holding a sword to commit murder"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: 'What, drawn and talk of peace? I hate the word As I hate hell, all Montagues, and thee Have at thee, coward!' The lines above reveal the speaker as a",
+      "options": ["violence seeker", "peace maker", "real Montague", "trouble shooter"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: Romeo's mood, at the beginning of the play can be described as",
+      "options": [
+        "melancholic and sentimental",
+        "dreamy and hopeful",
+        "frustrated and pensive",
+        "gay and elated"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: 'O deadly sin! O rude unthankfulness! Thy fault our law calls death, but the kind Prince, taking thy part, hath rushed aside the law, And turned that black word 'death' to banishment.' The speaker in the passage above is",
+      "options": ["Lord Montague", "Friar Lawrence", "Apothecary", "Lord Capulet"],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: 'Put up thy sword Or manage it to part these men with me.' The speech above was made when",
+      "options": [
+        "Tybalt challenges Romeo to duel",
+        "Prince Escalus arrives to make peace between the families",
+        "Romeo and Paris engaged themselves in a fight",
+        "Benvolio tries to separate the servants of the feuding families"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Literature",
+      "question": "Based on Ferdinand Oyono's The Old Man and the Medal: For his sacrifices to the church, Meka gets",
+      "options": [
+        "appointed into the church elders' council",
+        "the privilege to choose a permanent place to sit",
+        "a place near an aged leper",
+        "a land to build a new house"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Literature",
+      "question": "Based on Ferdinand Oyono's The Old Man and the Medal: 'Since I came to this country, I have never seen cocoa as well dried as yours.' The speaker above is",
+      "options": ["Nkolo", "the Commandant", "the Catechist", "Nua"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Literature",
+      "question": "Based on Ferdinand Oyono's The Old Man and the Medal: To the white men, the medal that is given symbolizes",
+      "options": ["harmonious relationship", "love", "peace", "friendship"],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Literature",
+      "question": "Based on Buchi Emecheta's The Joy of Motherhood: Nnu Ego is blamed for the misfortunes of her",
+      "options": ["parents", "husband", "siblings", "children"],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Literature",
+      "question": "Based on Buchi Emecheta's The Joy of Motherhood: According to the novel, Nnaife becomes frustrated when",
+      "options": [
+        "Oshiaju secures a scholarship to study abroad",
+        "he is arrested and charged for attempted murder of his in-law",
+        "his wife gives birth to female twins",
+        "he is recruited into the army"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Literature",
+      "question": "Based on Buchi Emecheta's The Joy of Motherhood: Adaku remains faithful to Nnaife until she",
+      "options": [
+        "starts keeping unnecessary friends",
+        "is unable to give birth to a male child",
+        "is rebuked by the Ibuza society for abusing Nnu Ego",
+        "becomes rich and powerful"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: The Ministry of Love is concerned with",
+      "options": ["peace and freedom", "torture and pain", "joy and peace", "hatred and pain"],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: The instruments of power and torture belong to",
+      "options": ["the government", "the party", "the thought police", "individuals"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: The action in the novel is built around",
+      "options": ["Winston Smith", "O'Brien", "Julia", "Big Brother"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: Winston Smith works in the Record Department of the Ministry of",
+      "options": ["love", "truth", "peace", "plenty"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Literature",
+      "question": "Based on selected poems: The dominant poetic technique employed in Adeoti's Naked Soles is",
+      "options": ["zeugma", "oxymoron", "hyperbole", "onomatopoeia"],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Literature",
+      "question": "Based on selected poems: Rubadiri's An African Thunderstorm can be described as",
+      "options": ["didactic", "dramatic", "traditional", "satirical"],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Literature",
+      "question": "Based on selected poems: 'Since it was you who in all these thin seasons.' The device employed in the line above from Kunene's The Heritage of Liberation, is an example of",
+      "options": ["apostrophe", "allusion", "anecdote", "aside"],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Literature",
+      "question": "Based on selected poems: 'Let me ask for what reason or rhyme women refuse to marry? Woman cannot exist except by man, what is there in that to vex some of them so?' The lines above from Give Me The Minstrel's Seat is an example of",
+      "options": ["pathetic fallacy", "chiasmus", "ironical statement", "rhetorical question"],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Literature",
+      "question": "Based on selected poems: 'Time winged chariot.' The line above from Marvell's To His Coy Mistress depicts",
+      "options": [
+        "how fast time flies",
+        "the usefulness of time",
+        "the measurement of time",
+        "how fast events unfold"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Literature",
+      "question": "Based on selected poems: Lawrence's Bat opens with the description of the",
+      "options": ["scene", "creatures", "bats", "scenery"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Literature",
+      "question": "Based on selected poems: The theme of Eliot's The Journey of the Magi is",
+      "options": ["quest for salvation", "escape from persecution", "nature", "journey"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Literature",
+      "question": "Based on selected poems: Acquah's In The Navel of the Soul describes the",
+      "options": [
+        "lack of experienced midwives in the society",
+        "excesses of the new generation churches and politicians",
+        "complications of motherhood and child bearing",
+        "conflict between the church and tradition"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Literature",
+      "question": "Based on selected poems: 'Listen...they will tell you...to beat drums is mere children's play, the adult's is to start echoes...' The lines above from Launko's End of the War, enhance the -----",
+      "options": ["rhyme of the poem", "rhythm of the poem", "language of the poem", "use of imagery"],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Literature",
+      "question": "Based on selected poems: The language of Cope's Sonnet VII is",
+      "options": ["complicated", "simple", "poetic", "difficult"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A device used by a writer to recall past event in a literary work is",
+      "options": ["interlude", "anti-climax", "flashback", "foreshadowing"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A paragraph in prose is equivalent to a",
+      "options": ["trope in poetry", "verse in poetry", "stanza in poetry", "meter in poetry"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A fable is a brief narrative illustrating wisdom and",
+      "options": ["urgency", "origin", "custom", "truth"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A device used in poetry to achieve emphasis or stress a point is known as",
+      "options": ["rhyme", "assonance", "repetition", "alliteration"],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A literary work that ridicules the shortcomings of people or ideas is",
+      "options": ["a masque", "a satire", "an irony", "a fable"],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: The figure of speech in which the writer means the exact opposite of what he intends to say is",
+      "options": ["satire", "irony", "paradox", "metaphor"],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Action without speech in a play is",
+      "options": ["soliloquy", "aside", "epilogue", "mime"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A literary work that teaches moral is said to be",
+      "options": ["impressive", "didactic", "instructive", "corrective"],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A mistake committed by the hero which leads to his downfall is known as",
+      "options": ["comic relief", "terse", "climax", "tragic flaw"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: The speech made by a character to himself on stage is",
+      "options": ["monologue", "epilogue", "aside", "soliloquy"],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Women as a clam, on the sea's crescent I saw your jealous eye quench the sea's Fluorescence, dance on the pulse incessant.' Wole Soyinka: Night. The lines above suggest that women are",
+      "options": ["magicians", "covetous", "dogmatic", "seers"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Busy old fool, Unruly sun, Why dost thou thus, Through windows, And through curtains, Call on us?' J. Donne: The Sun Rising. The excerpt above suggests",
+      "options": ["praise of nature", "invitation to the sun", "welcoming the sun", "indictment of the sun"],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: The figure of speech involved in the lines above is",
+      "options": ["simile", "personification", "epigram", "pun"],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Will no one tell me what she sings? Perhaps the plaintive numbers flow for old, unhappy, far off things. Or is it some more humble lay, Familiar matter of today?' The lines above show that the persona",
+      "options": [
+        "does not understand the girl's language",
+        "is so much in love with the girl",
+        "so hates the words of the girl",
+        "understands the girl's songs"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: The lines end in a literary device known as",
+      "options": ["transferred epithet", "rhetorical question", "irony", "conceit"],
+      "answer": "B"
+    },
+    {
+      "id": 46,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Oh incomprehensible God! Shall my pilot be My inborn stars to that Final call to thee...' The literary device used in the first line is",
+      "options": ["apostrophe", "burlesque", "rhetoric", "passion"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Busy old fool, unruly sun, Why dost thou thus.' J. Donne: The Sun Rising. From the lines above, the poet sees the sun as",
+      "options": ["a necessary evil", "a light provider", "illumination after darkness", "an unnecessary evil"],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'The body perishes, the heart stays young. The platter wears away with serving food. No log retains its bark when old, No lover peaceful while the rival weeps.' The theme of the poem above is",
+      "options": [
+        "permanence of love",
+        "decaying nature of wood",
+        "non-peaceful nature of love",
+        "diminishing nature of love"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'No lover peaceful while the rival weeps' means that",
+      "options": [
+        "there is true and permanent love",
+        "the two lovers weep together",
+        "the pain of one lover is felt by the other",
+        "there is no permanent love"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 50,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Will college make you a better Olokun priest? Will it make you serve our ancestors better? Look at me. An able-bodied, strong-hearted priest of Olokun. Did I go to college?' Grace Osifo: Dizzy Angel. The literary device used in the passage above is",
+      "options": ["simile", "parallelism", "onomatopoeia", "metaphor"],
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "quizId": "jamb_chemistry_2017",
+  "year": 2017,
+  "title": "2017 JAMB Chemistry Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Chemistry",
+      "question": "The flame used by welders in cutting metals is",
+      "options": ["butane flame", "acetylene flame", "kerosene flame", "oxy-acetylene flame"],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Chemistry",
+      "question": "At room temperature (300 K) in fig 1 below",
+      "options": [
+        "Y is twice as soluble as X",
+        "X is twice as soluble as Y",
+        "X and Y are soluble to the same extent",
+        "X is three times as soluble as Y"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Chemistry",
+      "question": "Tetraoxosulphate (VI) acid is prepared using the chemical reaction SO₃(g) + H₂O(l) → H₂SO₄(l). Given the heats of formation for SO₃(g), H₂O(l) and H₂SO₄(l) as -395 kJ mol⁻¹, -286 kJ mol⁻¹ and -811 kJ mol⁻¹ respectively, the enthalpy change accompanying this reaction is",
+      "options": ["-1032 kJ", "-130 kJ", "+130 kJ", "+1032 kJ"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Chemistry",
+      "question": "In two separate experiments, 0.36 g and 0.71 g of chlorine combined with a metal X to give Y and Z. An analysis showed that Y and Z contain 0.20 g and 0.40 g of X respectively. The data above represents the law of",
+      "options": ["multiple proportion", "conservation of mass", "constant composition", "reciprocal proportion"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Chemistry",
+      "question": "If an element X of atomic number Z and mass number Y is irradiated by an intense concentration of neutrons, the relevant nuclear equation is",
+      "options": [
+        "ʸ₂X + ¹₀n → ʸ⁻¹₂₊₁X",
+        "ʸ₂X + ¹₀n → ʸ⁺¹₂X",
+        "ʸ₂X + ¹₀n → ʸ₂₊₁X",
+        "ʸ₂X + ¹₀n → ʸ⁺¹₂₋₁X"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Chemistry",
+      "question": "The vapour density of a gas may be defined as",
+      "options": [
+        "the mass of a unit volume of the gas compared to an equal volume of water vapour",
+        "the mass of a unit volume of the gas compared to an equal volume of hydrogen",
+        "the mass of a unit volume of the gas compared to an equal volume of oxygen",
+        "the mass of a unit volume of the gas minus the vapour pressure of water"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Chemistry",
+      "question": "30 cm³ of oxygen at 10 atmosphere pressure is placed in a 20 dm³ container. Calculate the new pressure if temperature is kept constant.",
+      "options": ["6.7 atm", "15.0 atm", "60.0 atm", "66.0 atm"],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Chemistry",
+      "question": "A liquid begins to boil when",
+      "options": [
+        "its vapour pressure is equal to the vapour pressure of its solid at the given temperature",
+        "molecules start escaping its surface",
+        "its vapour pressure equals the atmospheric pressure",
+        "its volume is slightly increased"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Chemistry",
+      "question": "Four elements W, X, Y and Z have atomic numbers 2, 6, 16 and 20 respectively. Which of these elements is a metal?",
+      "options": ["X", "W", "Z", "Y"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Chemistry",
+      "question": "When cathode rays are deflected onto the electrode of an electrometer, the instrument becomes",
+      "options": ["negatively charged", "positively charged", "neutral", "bipolar"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Chemistry",
+      "question": "When large hydrocarbon molecules are heated at high temperature in the presence of a catalyst to give smaller molecules, the process is known as",
+      "options": ["disintegration", "polymerization", "cracking", "degradation"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Chemistry",
+      "question": "If concentrated sulphuric acid is added to sugar and warmed gently, the sugar changes from white to brown and finally to a black mass of carbon. In this reaction, concentrated sulphuric acid is acting as",
+      "options": ["a drying agent", "an oxidizing agent", "a dehydrating agent", "a reducing agent"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Chemistry",
+      "question": "Smoke consists of",
+      "options": [
+        "solid particles dispersed in liquid",
+        "solid or liquid particles dispersed in gas",
+        "gas or liquid particles dispersed in liquid",
+        "liquid particles dispersed in liquid"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Chemistry",
+      "question": "In the electrolysis of dilute sulphuric acid using platinum electrodes, the products obtained at the anode and cathode are:",
+      "options": [
+        "sulphur and hydrogen",
+        "hydrogen and oxygen",
+        "oxygen and hydrogen",
+        "hydrogen and sulphate ions"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Chemistry",
+      "question": "P(g) + Q(g) ⇌ 3R(s) + S(g) ΔH is negative. Which of the following will increase the yield of R?",
+      "options": [
+        "using a larger closed vessel",
+        "increasing the temperature",
+        "removing some S",
+        "adding a positive catalyst"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Chemistry",
+      "question": "The mass of silver deposited when a current of 10 A is passed through a solution of silver salt for 4830 s is [Ag = 108, F = 96500 C mol⁻¹]",
+      "options": ["108.0 g", "54.0 g", "27.0 g", "13.5 g"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Chemistry",
+      "question": "CO(g) + H₂O(g) → CO₂(g) + H₂(g). From the reaction above, calculate the standard heat change if the standard enthalpies of formation of CO₂(g), H₂O(g) and CO(g) in kJ mol⁻¹ are -394, -242 and -110 respectively.",
+      "options": ["-282 kJ mol⁻¹", "-42 kJ mol⁻¹", "+42 kJ mol⁻¹", "+262 kJ mol⁻¹"],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Chemistry",
+      "question": "If the electron configuration of an element is 1s² 2s² 2p⁵, how many unpaired electrons are there?",
+      "options": ["2", "5", "1", "4"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Chemistry",
+      "question": "Which of the following gases can best be used for demonstrating the fountain experiment? (i) Nitrogen (ii) Ammonia (iii) Nitrogen (I) oxide (iv) Hydrogen chloride",
+      "options": ["(ii) and (iii)", "(i) and (iii)", "(ii) and (iv)", "(ii) only"],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Chemistry",
+      "question": "The coloured nature of transition metal ions is associated with their partially filled",
+      "options": ["f-orbital", "s-orbital", "p-orbital", "d-orbital"],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Chemistry",
+      "question": "Which of the following separation processes is most likely to yield high quality ethanol (≥ 95%) from palm wine?",
+      "options": [
+        "fractional distillation without a dehydrant",
+        "simple distillation with a dehydrant",
+        "fractional distillation with a dehydrant",
+        "column chromatography"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Chemistry",
+      "question": "The products formed on hydrolysis of CH₃CH₂CN are",
+      "options": [
+        "CH₃CH₂COOH and NH₃",
+        "CH₃CH₂COONa and NH₃",
+        "CH₃CH₂COOH and NH₄⁺",
+        "CH₃CH₂CH₂OH and NH₃"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Chemistry",
+      "question": "In the reaction: 3CuO + 2NH₃ → 3Cu + 3H₂O + N₂, how many electrons are transferred for each mole of copper produced?",
+      "options": ["4.0 × 10⁻²³", "3.0 × 10⁻²³", "1.2 × 10²⁴", "6.0 × 10²⁴"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Chemistry",
+      "question": "The electronic configuration of an element is 1s² 2s² 2p⁶ 3s² 3p³. How many unpaired electrons are there in the element?",
+      "options": ["5", "4", "3", "2"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Chemistry",
+      "question": "8.0 g of an element X reacted with an excess of copper (II) tetraoxosulphate (VI) solution to deposit 21.3 g of copper. The correct equation for the reaction is [Cu = 64]",
+      "options": [
+        "X(s) + CuSO₄(aq) → Cu(s) + XSO₄(aq)",
+        "X(s) + 2CuSO₄(aq) → 2Cu(s) + X(SO₄)₂(aq)",
+        "2X(s) + CuSO₄(aq) → Cu(s) + X₂SO₄(aq)",
+        "2X(s) + 3CuSO₄(aq) → 3Cu(s) + X₂(SO₄)₃(aq)"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Chemistry",
+      "question": "In the manufacture of iron in the blast furnace, iron (III) oxide is mixed with coke and limestone, and different reactions occur in the process. Which of the following statements are true with respect to these reactions?",
+      "options": [
+        "The coke is a powerful reducing agent and easily converts the iron oxide to iron",
+        "The calcium carbonate reacts with SiO₂, an earthly impurity in the ore, to form calcium silicate",
+        "The coke will react with the iron produced to form steel",
+        "The calcium carbonate decomposes to give calcium oxide, which then forms calcium silicate with the earthly impurity"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Chemistry",
+      "question": "The electrons of two atoms Y and Z are arranged in shells as shown above. The bond formed between the atoms of Y and Z is",
+      "options": ["ionic", "covalent", "dative", "metallic"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Chemistry",
+      "question": "A gas sample with an initial volume of 3.25 dm³ is heated and allowed to expand to 9.75 dm³ at constant pressure. What is the ratio of the final absolute temperature to the initial absolute temperature?",
+      "options": ["3:1", "5:2", "5:4", "8:3"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Chemistry",
+      "question": "The chemical used for coagulation in water purification is",
+      "options": [
+        "aluminium tetraoxosulphate (VI)",
+        "copper tetraoxosulphate (VI)",
+        "sodium tetraoxosulphate (VI)",
+        "calcium tetraoxosulphate (VI)"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Chemistry",
+      "question": "A liquid that will dissolve fat is",
+      "options": ["hydrochloric acid", "calcium hydroxide", "kerosene", "water"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Chemistry",
+      "question": "When air, which contains the gases: oxygen, nitrogen, carbon dioxide, water vapour and the rare gases, is passed through alkaline pyrogallol and then over quicklime, the only gases left are:",
+      "options": ["nitrogen and carbon dioxide", "the rare gases", "nitrogen and oxygen", "nitrogen and the rare gases"],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Chemistry",
+      "question": "The number of atoms in one mole of a substance is equal to",
+      "options": ["the atomic number", "the Avogadro number", "the gas constant", "the number of electrons"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Chemistry",
+      "question": "Which of the following terms indicates the number of bonds that can be formed by an atom?",
+      "options": ["oxidation number", "valence", "atomic number", "electronegativity"],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Chemistry",
+      "question": "The structural formula of ethanoic acid is",
+      "options": ["CH₃OH", "CH₃CHO", "CH₃COOH", "CH₃COOCH₃"],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Chemistry",
+      "question": "Environmental pollution is worsened by the release from automobile exhausts of",
+      "options": ["water vapour", "steam", "smoke", "heavy metals"],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Chemistry",
+      "question": "What volume of 0.5 mol dm⁻³ H₂SO₄ will exactly neutralize 20 cm³ of 0.1 mol dm⁻³ NaOH solution?",
+      "options": ["2.0 cm³", "5.0 cm³", "6.8 cm³", "8.3 cm³"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Chemistry",
+      "question": "Which of the following is an electrolyte?",
+      "options": ["alcohol", "sodium acetate solution", "solid potassium hydroxide", "mercury"],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Chemistry",
+      "question": "Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + SO₂(g) + S(s). Which of the following would introduce the greatest increase in the rate of the chemical reaction above?",
+      "options": [
+        "an increase in temperature and a decrease in the concentration of the reactants",
+        "a decrease in volume and an increase in the pressure of the reactants",
+        "a decrease in temperature and an increase in the concentration of the reactants",
+        "an increase in temperature and an increase in the concentration of the reactants"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Chemistry",
+      "question": "Which of the following substances has the lowest vapour density? [O = 16, Cl = 35.5, H = 1, C = 12]",
+      "options": ["ethanoic acid", "propanol", "dichloromethane", "ethanal"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Chemistry",
+      "question": "The presence of an impurity in a substance will cause the melting point to",
+      "options": ["be zero", "reduce", "increase", "be stable"],
+      "answer": "B"
+    }
+  ]
+}

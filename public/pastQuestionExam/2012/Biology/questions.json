@@ -1,0 +1,446 @@
+{
+  "quizId": "jamb_biology_2012",
+  "title": "JAMB Biology 2012",
+   "questions": [
+    {
+      "id": 1,
+      "category": "Biology",
+      "question": "Which Question Paper Type of Biology as indicated above is given to you?",
+      "options": ["Type Green", "Type Purple", "Type Red", "Type Yellow"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Biology",
+      "question": "The organelle responsible for heredity is labelled",
+      "image": "diagrams/q2-3.png",
+      "options": ["I", "II", "III", "IV"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Biology",
+      "question": "The part labelled IV is the",
+      "image": "diagrams/q2-3.png",
+      "options": ["mitochondrion", "cell wall", "endoplasmic reticulum", "nucleus"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Biology",
+      "question": "Which of the following is most advanced in the evolutionary trend of animals?",
+      "options": ["Liver fluke", "Earthworm", "Snail", "Cockroach"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Biology",
+      "question": "Which of the following is the lowest category of classification?",
+      "options": ["Class", "Species", "Family", "Genus"],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Biology",
+      "question": "Plants that show secondary growth are usually found among the",
+      "options": ["thallophytes", "pteridophytes", "monocotyledons", "dicotyledons"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Biology",
+      "question": "The fungi are distinct group of eukaryotes mainly because they have",
+      "options": ["spores", "no chlorophyll", "many fruiting bodies", "sexual and asexual reproduction"],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Biology",
+      "question": "An arthropod that is destructive at early stage of its life cycle is",
+      "options": ["butterfly", "mosquito", "bee", "millipede"],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Biology",
+      "question": "An animal body that can be cut along its axis in any plane to give two identical parts is said to be",
+      "options": ["radially symmetrical", "bilaterally symmetrical", "asymmetrical", "symmetrical"],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Biology",
+      "question": "Which of the following possesses mammary gland?",
+      "options": ["Dogfish", "whale", "shark", "catfish"],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Biology",
+      "question": "The feature that links birds to reptiles in evolution is the possession of",
+      "options": ["feathers", "beak", "skeleton", "scales"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Biology",
+      "question": "Countershading is an adaptive feature that enables animals to",
+      "options": ["fight enemies", "remain undetected", "warn enemies", "attract mates"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Biology",
+      "question": "Which of the following plant structures lacks a waterproof cuticle?",
+      "options": ["leaf", "stem", "root", "shoot"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Biology",
+      "question": "In the mammalian male reproductive system, the part that serves as a passage for both urine and semen is the",
+      "options": ["urethra", "ureter", "bladder", "seminal vesicle"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Biology",
+      "question": "In plants which of the following is required in minute quantities for growth?",
+      "options": ["Copper", "Potassium", "Phosphorus", "Sodium"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Biology",
+      "question": "Which of the following organisms is both parasitic and autotrophic?",
+      "options": ["Sundew", "Loranthus", "Rhizopus", "Tapeworm"],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Biology",
+      "question": "A function of the hydrochloric acid produced in the human stomach during digestion is to",
+      "options": [
+        "neutralise the effect of bile",
+        "coagulate milk protein and emulsify fats",
+        "stop the action of ptyalin",
+        "break up food into smaller particles"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Biology",
+      "question": "Which of the following is a polysaccharide?",
+      "options": ["Glucose", "Sucrose", "Maltose", "Cellulose"],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Biology",
+      "question": "Arrows represent directional movement materials. Transportation in the xylem is represented by",
+      "image": "diagrams/q19-20.png",
+      "options": ["I", "II", "III", "IV"],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Biology",
+      "question": "The arrow labelled II represents the",
+      "image": "diagrams/q19-20.png",
+      "options": [
+        "release of oxygen",
+        "intake of carbon (IV) oxide",
+        "movement of photosynthates",
+        "movement of nutrients"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Biology",
+      "question": "In the kidney of mammals, the site of ultrafiltration is the",
+      "options": ["uriniferous tubule", "Bowman's capsule", "loop of Henle", "renal tubule"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Biology",
+      "question": "Which of the following is involved in secondary thickening in plants?",
+      "options": [
+        "Collenchyma and xylem cells",
+        "Vascular cambium",
+        "Vascular cambium and cork cambium",
+        "Cork cambium and sclerenchyma"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Biology",
+      "question": "An example of a fruit that develops from a single carpel is",
+      "options": ["okro", "tomato", "bean", "orange"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Biology",
+      "question": "The developing embryo is usually contained in the part labelled",
+      "image": "diagrams/q24-25.png",
+      "options": ["IV", "III", "II", "I"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Biology",
+      "question": "The function of the part labelled III is to",
+      "image": "diagrams/q24-25.png",
+      "options": [
+        "produce egg cells",
+        "protect sperms during fertilization",
+        "secrete hormones during coitus",
+        "protect the developing embryo"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Biology",
+      "question": "Plant growth can be artificially stimulated by the addition of",
+      "options": ["gibberellin", "kinin", "abscisic acid", "ethylene"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Biology",
+      "question": "The autonomic nervous system consists of neurons that control the",
+      "options": ["voluntary muscles", "heart beat", "tongue", "hands"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Biology",
+      "question": "Plants of temperate origin can be grown in tropical areas in the vegetation zones of the",
+      "options": ["rain forest", "Guinea savanna", "Sudan savanna", "montane forest"],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Biology",
+      "question": "The water cycle is maintained mainly by",
+      "options": [
+        "evaporation of water in the environment",
+        "evaporation and condensation of water in the environment",
+        "condensation of water in the environment",
+        "transpiration and respiration in plants"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Biology",
+      "question": "Organisms living in an estuarine habitat are adapted to",
+      "options": [
+        "withstand wide fluctuations in temperature",
+        "survive only in water with low salinity",
+        "withstand wide fluctuations in salinity",
+        "feed only on phytoplankton and dead organic matter"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Biology",
+      "question": "The presence of stilt roots, pneumatophores, sunken stomata and salt glands are adaptive features of plants found in the",
+      "options": ["tropical rainforest", "mangrove swamps", "grassland", "montane forest"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Biology",
+      "question": "Which of the following animals can exist solely on the water they get from food and metabolic reactions?",
+      "options": ["forest arboreal dweller", "Desert dwellers", "forest-ground dweller", "rainforest dwellers"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Biology",
+      "question": "The most likely first colonizers of a bare rock are",
+      "options": ["mosses", "ferns", "lichen", "fungi"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Biology",
+      "question": "The carrying capacity of a habitat is reached when the population growth begins to",
+      "options": ["increase slowly", "increase exponentially", "slow down", "remain steady"],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Biology",
+      "question": "The abiotic factors that control human population include",
+      "options": [
+        "disease and famine",
+        "space and rainfall",
+        "flooding and earthquake",
+        "temperature and disease"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Biology",
+      "question": "An indigenous method of renewing and maintaining soil fertility is by",
+      "options": [
+        "clearing farms by burning",
+        "planting one crop type",
+        "adding inorganic fertilizers yearly",
+        "crop rotation and shifting cultivation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Biology",
+      "question": "The diseases caused by water-borne pathogens include",
+      "options": [
+        "gonorrhoea and poliomyelitis",
+        "typhoid and syphilis",
+        "tuberculosis and cholera",
+        "typhoid and cholera"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Biology",
+      "question": "The graph illustrates",
+      "image": "diagrams/q38-39.png",
+      "options": [
+        "the highest frequency for height of 2 metres",
+        "a discontinuously varying character",
+        "a continuously varying character",
+        "total yield in a cassava farm"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Biology",
+      "question": "The largest number of cassava plants has an approximate height of",
+      "image": "diagrams/q38-39.png",
+      "options": ["1.4m", "1.6m", "1.8m", "2.0m"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Biology",
+      "question": "Which of the following is true in blood transfusion?",
+      "options": [
+        "person of blood group AB can donate blood only to another person of blood group AB",
+        "persons of blood groups A and B can donate or receive blood from each other",
+        "A person of blood group AB can receive blood only from persons of blood group A or B",
+        "A person of blood group O can donate only to a person of blood group O"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Biology",
+      "question": "A yellow maize is planted and all the fruits obtained are of yellow seeds. When they are cross-bred, yellow seeds and white seeds are obtained in a ratio 3:1. The yellow seed is said to be",
+      "options": ["non-heritable", "sex-linked", "a recessive trait", "a dominant trait"],
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "category": "Biology",
+      "question": "When a colour-blind man marries a carrier woman. What is the probability of their offspring being colour blind?",
+      "options": ["25%", "50%", "75%", "100%"],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Biology",
+      "question": "The correct base pairing for DNA is",
+      "options": [
+        "adenine → thymine and guanine → cytosine",
+        "adenine → guanine and thymine → cytosine",
+        "adenine → cytosine and guanine → thymine",
+        "adenine → adenine and cytosine → cytosine"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Biology",
+      "question": "The type of interaction shown is referred to as",
+      "image": "diagrams/q44-45.png",
+      "options": [
+        "interspecific competition",
+        "intraspecific competition",
+        "mutualism",
+        "cooperation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Biology",
+      "question": "Which of the following statement is true of the interaction?",
+      "image": "diagrams/q44-45.png",
+      "options": [
+        "P aurelia is better adapted for obtaining food than P caudatum",
+        "P caudatum is better adapted for obtaining food than P. aurelia",
+        "both organisms cannot coexist",
+        "both organisms cannot reproduce"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Biology",
+      "question": "The short thick beak in birds is an adaptation for",
+      "options": ["crushing seeds", "sucking nectar", "tearing flesh", "straining mud"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Biology",
+      "question": "The basking of Agama lizards in the sun is to",
+      "options": [
+        "change the colour of their body",
+        "raise their body temperature to become active",
+        "fight to defend their territories",
+        "attract the female for courtship"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Biology",
+      "question": "The significance of a very large number of termites involved in nuptial swarming is to",
+      "options": [
+        "provide birds with plenty of food",
+        "ensure their perpetuation despite predatory pressure",
+        "search for a favourable place to breed",
+        "ensure that every individual gets a mate"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 49,
+      "category": "Biology",
+      "question": "The use and disuse of body parts and the inheritance of acquired traits were used to explain",
+      "options": ["Darwin's theory", "Lamarck's theory", "genetic drift", "gene flow"],
+      "answer": "B"
+    },
+    {
+      "id": 50,
+      "category": "Biology",
+      "question": "From his study of Galapagos finches, Darwin derived his theory of evolution from",
+      "options": ["comparative anatomy", "comparative physiology", "fossil remains", "comparative embryology"],
+      "answer": "B"
+    }
+  ]
+}

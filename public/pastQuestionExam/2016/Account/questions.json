@@ -1,0 +1,347 @@
+{
+  "quizId": "jamb_accounts_2016",
+  "year": 2016,
+  "title": "2016 JAMB Accounts Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Accounts",
+      "question": "Ada and Udo are lawyers who went into partnership as Ado and Co. Ada brought cash of ₦12,000, furnishings worth ₦18,000 and a motor vehicle worth ₦70,000. Udo on the other hand brought in cash ₦10,000, his building valued at ₦105,000 and a personal computer worth ₦35,000. What is the capital of Ado & Co.?",
+      "options": ["₦100,000", "₦22,000", "₦250,000", "₦150,000"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Accounts",
+      "question": "What is the profit-sharing ratio if it is based on capital contributed by Ada and Udo?",
+      "options": ["3:2", "2:3", "1:2", "2:1"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Accounts",
+      "question": "One major advantage of a ledger is that it __.",
+      "options": [
+        "is a book of original entry",
+        "is only accessible to shareholders during liquidation",
+        "can be used by any type of business",
+        "removes the need for preparing a balance sheet after each transaction"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Accounts",
+      "question": "A trial balance is usually prepared by an accountant from account balances in the ledger for the purpose of __.",
+      "options": [
+        "classifying accounts in the ledger",
+        "identifying the balance sheet items",
+        "providing a basis for establishing the accountant's competence",
+        "testing arithmetical accuracies of the ledger account balances"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Accounts",
+      "question": "The total of the creditors at the beginning of the year was ₦4,600 and at the end of the year ₦5,250. During the year, ₦26,500 was paid to suppliers and ₦130 was received in discounts from these suppliers. The purchases for the year would be __?",
+      "options": ["₦27,038", "₦26,630", "₦27,280", "₦27,150"],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Accounts",
+      "question": "Given: Capital at the beginning ₦20,000, Drawings ₦3,000, Capital at end ₦30,000, New capital introduced ₦8,000. What is the profit for the period?",
+      "options": ["₦8,000", "₦4,000", "₦5,000", "₦6,000"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Accounts",
+      "question": "Given: Bank account ₦59,410, Capital account ₦50,000, Purchases account ₦20,000, Rent ₦2,500, Stationery ₦90, Typewriter ₦6,500, Sales ₦38,500. In preparing a trial balance from the list of balances given above, what is the total in debit and credit columns?",
+      "options": ["₦88,500", "₦85,800", "₦147,910", "₦138,500"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Accounts",
+      "question": "The purchase of two generators by Hassan Electronics Enterprises should be recorded as",
+      "options": [
+        "a part of capital in the capital account",
+        "an acquisition of stock",
+        "an expense in its general office expense account",
+        "an acquisition of fixed assets"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Accounts",
+      "question": "Appropriation Account: Kudu: Interest on capital ₦750, Salaries ₦800, Share of profits ₦3,300. Wale: Interest on capital ₦550, Salaries ₦600, Share of profits ₦3,300. Determine the net profits of the partnership.",
+      "options": ["₦6,600", "₦4,850", "₦9,300", "₦4,450"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Accounts",
+      "question": "Dele and Seun who are in partnership have decided to convert their business into a limited liability company where both become directors. To convert the __.",
+      "options": [
+        "they will simply continue since there are no new members",
+        "the partnership is formally ended and new company books opened",
+        "computation of goodwill must be done as it is legally required",
+        "the shares and all other items will be shared equally and not in their former ratios"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Accounts",
+      "question": "The most convenient cash book used by a petty trader operating in an area where there is no banking facility is __.",
+      "options": ["four column", "single column", "two column", "three column"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Accounts",
+      "question": "A general journal contains __.",
+      "options": [
+        "date, narration, folio, debit and credit",
+        "folio, credit, date, debit and sales",
+        "date, narration, folio, debit and purchases",
+        "folio, credit, narration, date and discount"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Accounts",
+      "question": "Given: Fixed assets ₦85,600, Sales ₦197,000, Stock ₦34,300, Salaries and wages ₦37,000, Purchases ₦127,700, Share capital ₦120,000, Creditors ₦16,050, Motor expenses ₦10,500, Debtors ₦25,000. What is the cash balance?",
+      "options": ["₦12,095", "₦12,905", "₦12,590", "₦12,950"],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Accounts",
+      "question": "Determine the total of the trial balance",
+      "options": ["₦335,050", "₦323,050", "₦333,000", "₦230,550"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Accounts",
+      "question": "The value of capital invested by the owners is __.",
+      "options": ["₦101,000", "₦103,000", "₦100,000", "₦110,000"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Accounts",
+      "question": "The liabilities of Udo Co. Ltd is",
+      "options": ["₦177,000", "₦180,000", "₦110,000", "₦181,000"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Accounts",
+      "question": "Given: Capital ₦2000, Bank ₦1200, Purchases ₦2500, Sales ₦6700, Stock ₦1300, Creditors ₦1000, Fixed assets ₦3700, Drawings ?. Drawings are always estimated at 60% of capital. The trial balance total is __.",
+      "options": ["₦8,700", "₦9,700", "₦7,800", "₦7,900"],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Accounts",
+      "question": "Compute the amount withdrawn as drawings",
+      "options": ["₦1,000", "₦2,000", "₦1,500", "₦1,250"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Accounts",
+      "question": "Zakari started a business in January 2000. He bought a shop costing ₦54,000 and stock worth ₦7,600. Profit for the year amounted to ₦22,100. His closing capital was ₦73,800. Zakari's personal drawings amounted to",
+      "options": ["₦9,900", "₦2,300", "₦19,500", "₦17,100"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Accounts",
+      "question": "The balance on the provision for depreciation account is __.",
+      "options": [
+        "deducted from fixed assets on the balance sheet",
+        "added to fixed assets on the balance sheet",
+        "added to the current liabilities of the account",
+        "deducted from the profit and loss account"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Accounts",
+      "question": "What are the appropriate recording procedures for entries in the trial balance?",
+      "options": [
+        "Ledgers, source documents and trial balance",
+        "Ledgers, trial balance and source documents",
+        "Source documents, ledgers and trial balance",
+        "Cash account, ledgers and trial balance"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Accounts",
+      "question": "Mr Bassey purchased a motor vehicle for use in his business and debited the purchases account with the same value. This is an error of __.",
+      "options": ["principle", "omission", "original entry", "commission"],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Accounts",
+      "question": "Accrual accounting differs from cash accounting because it recognizes __.",
+      "options": ["cash and creditors", "cash and debtors", "debtors and creditors", "prepayment and cash"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Accounts",
+      "question": "A private company is different from a public company because __.",
+      "options": [
+        "it cannot invite members of the public to subscribe for its shares",
+        "it does not restrict the right to transfer its shares",
+        "it can only offer its shares to members of the public for subscription",
+        "its shares are owned by one person"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Accounts",
+      "question": "The receipts and payments account of a not-for-profit-making organization plays a similar role in profit-making organization as __.",
+      "options": ["a cash account", "an expenses account", "a balance sheet", "an income account"],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Accounts",
+      "question": "Osei and Yabo were in partnership sharing profits and losses in the ratio of 3:2. On admitting Takwa, the profit and loss sharing ratio was changed to 1:1:1, supposed Takwa paid ₦30,000 for goodwill, this amount would be",
+      "options": [
+        "debited to goodwill account",
+        "credited to Takwa's current account",
+        "credited to the old partners' capital account",
+        "shared to all the partners' capital account"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Accounts",
+      "question": "Commission-on-turnover is charged on",
+      "options": ["savings accounts", "current accounts only", "all bank accounts", "fixed deposit accounts only"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Accounts",
+      "question": "The medium that enables the ATM to read the account details and process transactions directly with the account held in the bank is the __.",
+      "options": ["smart card", "computerized account", "magnetic strip", "communication network"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Accounts",
+      "question": "Adodo Enterprises and Loss Account (Extract): Opening stock ₦5,000, Purchases ?, Less closing stock ₦5,600, Cost of goods sold ?. If the gross profit margin is 10%, what is the value of the cost of goods sold?",
+      "options": ["₦90,000", "₦10,000", "₦110,000", "₦105,600"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Accounts",
+      "question": "If the opening stock is 5% of sales, calculate the purchases.",
+      "options": ["₦95,600", "₦90,600", "₦95,000", "₦85,000"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Accounts",
+      "question": "A major cause of discrepancy between bank statement and the cash book that overstates the bank statement balance is the __.",
+      "options": ["direct payment", "commission paid", "direct withdrawal", "interest received"],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Accounts",
+      "question": "The bank charges levied on a current account holder is the charges on __.",
+      "options": ["transactions", "cash received", "turnover", "transfer"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Accounts",
+      "question": "Given: Light expenses ₦400, Purchases ₦3,000, Sales ₦1,200, Creditors ₦2,250, Debtors ₦50. Calculate the total of the trial balance.",
+      "options": ["₦3,450", "₦4,300", "₦3,500", "₦4,250"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Accounts",
+      "question": "The major feature of a journal is that it has __.",
+      "options": [
+        "six columns, date, particulars, folio, amount, debit and credit",
+        "four columns, date, particulars, folio and amount",
+        "three columns, date, particular and folio",
+        "six columns, date, particulars, folio, debit and credit"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Accounts",
+      "question": "Given: Stock ₦20,000, Net sales ₦370,000, Add purchases ₦250,000, Cost of goods available for sale ₦270,000, Less stock 31/12 ₦40,000, Cost of goods sold ₦230,000, Rent expenses ₦35,000. Find the gross profit.",
+      "options": ["₦370,000", "₦140,000", "₦230,000", "₦150,000"],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Accounts",
+      "question": "Calculate the net profit.",
+      "options": ["₦105,000", "₦35,000", "₦40,000", "₦115,000"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Accounts",
+      "question": "Which of the following items is a capital expenditure?",
+      "options": [
+        "Maintenance of office machine",
+        "Purchase of office machinery",
+        "Purchase of office stationery",
+        "Carriage inwards"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Accounts",
+      "question": "The corresponding entry of personal accounts found in the debit side of the cash book is to __.",
+      "options": ["credit the ledger", "credit real accounts", "debit real accounts", "debit the ledger"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Accounts",
+      "question": "The formula for calculating depreciation using straight line method is",
+      "options": [
+        "(Cost - Scrap Value) / Useful Life",
+        "(Cost + Scrap Value) / Useful Life",
+        "Cost / Useful Life",
+        "Scrap Value / Useful Life"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Accounts",
+      "question": "The major focus of the trading account is to show __.",
+      "options": ["net profit", "total purchases", "gross profit", "total sales"],
+      "answer": "C"
+    }
+  ]
+}

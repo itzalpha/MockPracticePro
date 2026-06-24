@@ -1,0 +1,402 @@
+{
+  "quizId": "jamb_biology_2014",
+  "title": "JAMB Biology 2014",
+    "questions": [
+    {
+      "id": 1,
+      "category": "Biology",
+      "question": "Which Question paper Type of Biology is given to you?",
+      "options": ["Type F", "Type E", "Type L", "Type S"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Biology",
+      "question": "The part labelled II is the",
+      "image": "diagrams/q2-3.png",
+      "options": ["nucleus", "eyespot", "basal granule", "contractile vacuole"],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Biology",
+      "question": "The part responsible for photosynthesis is labelled",
+      "image": "diagrams/q2-3.png",
+      "options": ["III", "IV", "I", "II"],
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "category": "Biology",
+      "question": "The lowest level of organization in living organisms is",
+      "options": ["organ", "cell", "system", "tissue"],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "category": "Biology",
+      "question": "Which of the following is the most complex according to their cellular level of organization?",
+      "options": ["Heart", "Hair", "Euglena", "Hydra"],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Biology",
+      "question": "The organs for attachments to the lining of the host's intestine are labelled",
+      "image": "diagrams/q6-7.png",
+      "options": ["II and III", "III and IV", "I and II", "I and III"],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Biology",
+      "question": "The young proglottid is represented by",
+      "image": "diagrams/q6-7.png",
+      "options": ["III", "IV", "I", "II"],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Biology",
+      "question": "Which of the following organisms is multi-cellular?",
+      "options": ["Chlamydomonas", "Spirogyra", "Amoeba", "Euglena"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Biology",
+      "question": "In bryophytes, sex organs are produced in the",
+      "options": ["protonema", "sporophyte", "gametophyte", "rhizoid"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Biology",
+      "question": "Seed plants are the most dominant vegetation on land because of",
+      "options": [
+        "their motile gametes",
+        "their ability to photosynthesize",
+        "efficient seed dispersal",
+        "availability of water"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Biology",
+      "question": "Which of the following is an arboreal organism?",
+      "options": ["Elephant", "Fish", "Antelope", "Bird"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Biology",
+      "question": "The part labelled I is the",
+      "image": "diagrams/q12-13.png",
+      "options": ["xylem", "phloem", "root hairs", "cortex"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Biology",
+      "question": "The diagram is the transverse section of a",
+      "image": "diagrams/q12-13.png",
+      "options": [
+        "monocotyledonous stem",
+        "dicotyledonous stem",
+        "monocotyledonous root",
+        "dicotyledonous root"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Biology",
+      "question": "I, c, pm, m. The general formula above represents that of",
+      "options": ["an omnivore", "a detritus feeder", "a carnivore", "a herbivore"],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Biology",
+      "question": "A circulatory system is very essential in mammals but not in smaller organisms like Amoeba because",
+      "options": [
+        "amoeba lives in freshwater",
+        "diffusion is sufficient to transport materials in Amoeba",
+        "amoeba lacks blood containing haemoglobin",
+        "amoeba exhibits anaerobic respiration"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Biology",
+      "question": "In vascular plants, the sieve tubes and companion cells are present in the",
+      "options": ["cambium", "cortex", "xylem", "phloem"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Biology",
+      "question": "The stomata of leaves are similar in function to the",
+      "options": ["pharynx of humans", "scales of fish", "spiracle of insects", "trachea of toads"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Biology",
+      "question": "The use of moist skin for respiration in amphibians is known as",
+      "options": ["cellular respiration", "cutaneous respiration", "buccal respiration", "pulmonary respiration"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Biology",
+      "question": "Water in plants is removed as water vapour through the process of",
+      "options": ["diffusion", "osmosis", "evaporation", "transpiration"],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Biology",
+      "question": "An example of an organ of perennation in plants is",
+      "options": ["rhizome", "seed", "petal of a flower", "calyx of flower"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Biology",
+      "question": "Alternation of generation is a feature shown in",
+      "options": ["mosses", "fungi", "grasses", "conifers"],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Biology",
+      "question": "I. Growth is mainly apical II. Growth is specific with definite shape III. Growth is throughout life. Which of the above correctly describes the growth pattern in plants?",
+      "options": ["I, II and III only", "II and III only", "I and II only", "I and III only"],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Biology",
+      "question": "Coordination and regulation of body activities in mammals are achieved by the",
+      "options": ["nerves and muscle", "nerves and hormones", "nerves only", "hormones only"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Biology",
+      "question": "The Cerebellum of the Brain controls",
+      "options": ["reflex action", "muscular activity", "emotional expressions", "the Endocrine system"],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Biology",
+      "question": "The part of the brain responsible for peristalsis is the",
+      "options": ["Olfactory Lobe", "Medulla Oblongata", "Hypothalamus", "Thalamus"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Biology",
+      "question": "Which of the following instruments is used for measuring atmospheric pressure?",
+      "options": ["Hydrometer", "Hygrometer", "Thermometer", "Barometer"],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Biology",
+      "question": "The influence of soil on organisms in a habitat is referred to as",
+      "options": ["edaphic", "physiographic", "biotic", "topographic"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Biology",
+      "question": "The genetic make-up of an organism is described as",
+      "options": ["allele", "chromosome", "phenotype", "genotype"],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Biology",
+      "question": "The major limiting factor of productivity in the aquatic habitat is",
+      "options": ["food", "temperature", "water", "sunlight"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Biology",
+      "question": "Which of the following group of organisms feeds directly on green plants?",
+      "options": ["Primary Consumers", "Secondary Consumers", "Producers", "Decomposers"],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Biology",
+      "question": "A characteristic feature of tropical rainforest is that it",
+      "options": [
+        "Contains trees with narrow leaves",
+        "Contains large number of plant species",
+        "Contains fewer number of plant species",
+        "Has total annual rainfall of less than 50cm"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Biology",
+      "question": "The study of how and why population size change over time is",
+      "options": ["Population estimation", "Population dynamics", "Population ecology", "Population Cycle"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Biology",
+      "question": "A severe and long dry season is a characteristic feature of",
+      "options": ["Sahel Savanna", "Mangrove Swamps", "Sudan Savanna", "Guinea Savanna"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Biology",
+      "question": "Which of the following is a nitrogen fixing blue-green algae of soil?",
+      "options": ["Rhizobium", "Nitrosomonas", "Clostridium", "Anabaena"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Biology",
+      "question": "The soil with highest water-retaining capacity is",
+      "options": ["Clayey Soil", "Stoney soil", "Sandy soil", "Loamy Soil"],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Biology",
+      "question": "The causative agent of Poliomyelitis is",
+      "options": ["Virus", "Fungus", "Protozoan", "Bacterium"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Biology",
+      "question": "One of the ways of controlling noise pollution in urban areas is",
+      "options": [
+        "by siting industries away from residential areas",
+        "that fuel should be completely combusted by engines",
+        "by planting trees on both sides of the road",
+        "by wearing ear devices"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Biology",
+      "question": "A constituent of the exhaust fumes from electricity generating sets which causes serious pollution is",
+      "options": ["Carbon (II) Oxide", "Water Vapour", "Ozone", "Carbon (IV) Oxide"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Biology",
+      "question": "Which of the following is true of small pox?",
+      "options": [
+        "It is transmitted by bacteria",
+        "It can effectively be controlled with antibiotics",
+        "It can effectively be controlled by vaccination",
+        "It is a water-borne infection"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 40,
+      "category": "Biology",
+      "question": "A pollutant that is mostly associated with acid rain is",
+      "options": ["Nitrogen (IV) Oxide", "Ozone", "Fluorine"],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Biology",
+      "question": "When the adults have reach a certain degree of weakness, the process of binary fission is replaced by conjugation in",
+      "options": ["Paramecium", "Euglena", "Amoeba", "Plasmodium"],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "category": "Biology",
+      "question": "Whorls, arches, loops and compounds are types of variation in",
+      "options": ["Colour", "Finger prints", "Hair Colour", "Blood group"],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Biology",
+      "question": "A couple has 10 children, all female. Which of the following best explains the situation?",
+      "options": [
+        "The sex determination was by the man's X chromosome",
+        "The man's sperm count is low",
+        "The woman is not capable of producing male children",
+        "The sex determination was by the man's Y chromosome"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Biology",
+      "question": "A biological agent with antiviral property is",
+      "options": ["Interferon", "enzyme", "antibiotic", "disinfectant"],
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "category": "Biology",
+      "question": "One of the advantages of outbreeding is",
+      "options": ["pests tolerance", "disease resistance", "fast growth", "tall height"],
+      "answer": "B"
+    },
+    {
+      "id": 46,
+      "category": "Biology",
+      "question": "An individual with blood group AB can receive blood from those in blood group(s)",
+      "options": ["A, B, AB, O", "A, AB and O only", "AB only", "A and B only"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Biology",
+      "question": "The stream-lined shape of fishes is an adaptation for",
+      "options": ["Securing mates", "easy movement", "obtaining food", "defence and attack"],
+      "answer": "B"
+    },
+    {
+      "id": 48,
+      "category": "Biology",
+      "question": "An example of a poikilothermic organism is a",
+      "options": ["Lizard", "Cockroach", "rabbit", "bird"],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Biology",
+      "question": "All living organisms are constantly involved in a struggle for existence. This was proposed by",
+      "options": ["Morgan", "Darwin", "Lamarck", "Wallace"],
+      "answer": "B"
+    },
+    {
+      "id": 50,
+      "category": "Biology",
+      "question": "Adaptive radiation is illustrated in",
+      "options": [
+        "modified insect mouthparts",
+        "dentition in mammals",
+        "wings in birds and bats",
+        "appendages in insects"
+      ],
+      "answer": "C"
+    }
+  ]
+}

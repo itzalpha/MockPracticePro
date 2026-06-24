@@ -1,0 +1,407 @@
+{
+  "quizId": "jamb_physics_2011",
+  "year": 2011,
+  "title": "2011 JAMB Physics Questions - Paper Type C",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Physics",
+      "question": "Which Question Paper Type of Physics is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Physics",
+      "question": "A carpenter on top of a roof 20 m high dropped a hammer of mass 1.5 kg and it fell freely to the ground. The kinetic energy of the hammer just before hitting the ground is [g = 10 ms⁻²]",
+      "options": ["450 J", "600 J", "150 J", "300 J"],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Physics",
+      "question": "Two balls X and Y weighing 5 g and 50 kg respectively were thrown up vertically at the same time with a velocity of 100 ms⁻¹. How will their positions be one second later?",
+      "options": [
+        "X and Y will both be 500 m from the point of throw",
+        "X and Y will be 500 m from each other",
+        "Y will be 500 m ahead of X",
+        "X will be 500 m ahead of Y"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "category": "Physics",
+      "question": "A man standing on a lift that is descending does not feel any weight because",
+      "options": [
+        "there is no gravitational pull on the man in the lift",
+        "the inside of the lift is air tight",
+        "the lift is in vacuum",
+        "there is no reaction from the floor of the lift"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Physics",
+      "question": "The diagram above shows two vectors at right angles to each other. The value of the resultant vector is",
+      "options": ["13.0 N", "14.0 N", "10.0 N", "12.0 N"],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Physics",
+      "question": "An object of mass 2 kg moves with a velocity of 10 ms⁻¹ round a circle of radius 4 m. Calculate the centripetal force on the object.",
+      "options": ["40 N", "25 N", "100 N", "50 N"],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Physics",
+      "question": "If it takes an object 3 s to fall freely to the ground from a certain height, what is the distance covered by the object? [g = 10 ms⁻²]",
+      "options": ["60 m", "90 m", "30 m", "45 m"],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Physics",
+      "question": "The diagrams above show the positions of a cone. The position which can be described as neutral equilibrium is represented as",
+      "options": ["Y and X", "Z only", "X only", "Y and Z"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Physics",
+      "question": "If a tube of small radius opened at both ends is placed in a liquid, the liquid will",
+      "options": [
+        "rise above the liquid level if the liquid does not wet the glass",
+        "remain at the same level irrespective of whether the liquid wets the glass or not",
+        "fall below the liquid level if the liquid wets the glass",
+        "fall below the liquid level if the liquid does not wet the glass"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Physics",
+      "question": "I. Density of the liquid II. Depth below the surface of the liquid. III. Surface area of the liquid. In which of the statements above will pressure be dependent?",
+      "options": ["I and III only", "I and II only", "II and III only", "I, II and III"],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Physics",
+      "question": "I. High thermal capacity II. High sensitivity III. Easy readability IV. Accuracy over a wide range of temperatures. From the statements above, the qualities of a good thermometer are",
+      "options": ["II, III and IV", "I and II", "I, II, III and IV", "I, III and IV"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Physics",
+      "question": "A machine is used to lift a load of 20 N through a height of 10 m. If the efficiency of the machine is 40%, how much work is done?",
+      "options": ["120 J", "80 J", "500 J", "300 J"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Physics",
+      "question": "Which of the following could be effectively used to reduce friction?",
+      "options": ["Petrol", "Kerosene", "Grease", "Water"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Physics",
+      "question": "A copper wire was subjected to a tensile stress of 7.7 × 10⁷ Nm⁻². Calculate the tensile strain of the wire. [Young modulus = 1.1 × 10¹¹ Nm⁻²]",
+      "options": ["2.2 × 10⁻⁴", "2.0 × 10⁻⁵", "7.0 × 10⁻³", "7.0 × 10⁻⁴"],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Physics",
+      "question": "An object weighs 22 kg in water and 30 kg in air. What is the upthrust exerted by the liquid on the object? [g = 10 ms⁻²]",
+      "options": ["80 N", "50 N", "520 N", "220 N"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Physics",
+      "question": "A block of aluminium is heated electrically by a 30 W heater. If the temperature rises by 100°C in 5 minutes, the heat capacity of the aluminium is",
+      "options": ["200 JK⁻¹", "900 JK⁻¹", "90 JK⁻¹", "100 JK⁻¹"],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Physics",
+      "question": "A perfect emitter or absorber of radiant energy is a",
+      "options": ["red body", "conductor", "black body", "white body"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Physics",
+      "question": "The phenomenon that shows that increase in pressure lowers the melting point can be observed in",
+      "options": ["regelation", "sublimation", "condensation", "coagulation"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Physics",
+      "question": "If the volume of a gas increases steadily as the temperature decreases at constant pressure, the gas obeys",
+      "options": ["Charles' law", "Graham's law", "Boyle's law", "pressure law"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Physics",
+      "question": "Steam burn is more severe than that of boiling water because",
+      "options": [
+        "steam burn is dependent on relative humidity",
+        "steam burn is independent of relative humidity",
+        "steam possesses greater heat energy per unit mass",
+        "water boils at a higher temperature"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Physics",
+      "question": "Which of the following types of waves needs a medium for propagation?",
+      "options": ["X-rays", "Sound waves", "Light waves", "Radio waves"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Physics",
+      "question": "The ground is always cold at night because the",
+      "options": [
+        "atmosphere reflects the sun's energy at night",
+        "atmosphere absorbs the sun's energy at night",
+        "earth radiates heat to the atmosphere at night",
+        "sun no longer shines at night"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Physics",
+      "question": "A metal of volume 40 cm³ is heated from 30°C to 90°C, the increase in volume is [Linear expansivity of the metal = 2.0 × 10⁻⁵ K⁻¹]",
+      "options": ["0.40 cm³", "0.14 cm³", "0.12 cm³", "1.20 cm³"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Physics",
+      "question": "I. Change of state II. Diffusion III. Radiation IV. Osmosis. Which of the processes above can be explained using the kinetic theory?",
+      "options": ["I, II and IV", "I, II, III and IV", "I, II and III", "I, III and IV"],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Physics",
+      "question": "When the human eye loses its power of accommodation, the defect is known as",
+      "options": ["long-sightedness", "short-sightedness", "presbyopia", "astigmatism"],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "category": "Physics",
+      "question": "A length of wire has a frequency of 255 Hz when stretched by a force of 225 N. If the force increases to 324 N, what is the new frequency of vibration?",
+      "options": ["356 Hz", "306 Hz", "512 Hz", "488 Hz"],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Physics",
+      "question": "A certain far-sighted person cannot see objects that are closer to the eye than 50 cm clearly. Determine the power of the converging lens which will enable him to see at 25 cm.",
+      "options": ["0.04 D", "0.06 D", "0.02 D", "0.03 D"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Physics",
+      "question": "Which of the following electromagnetic waves has the highest frequency?",
+      "options": ["X-rays", "Ultra-violet rays", "Radio waves", "Infrared rays"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Physics",
+      "question": "When a red rose flower is observed in blue light, what colour does the observer see?",
+      "options": ["Yellow", "Red", "Blue", "Magenta"],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Physics",
+      "question": "The eclipse of the sun occurs when the",
+      "options": [
+        "moon's umbra falls on some part of the earth",
+        "moon is between the sun and the earth",
+        "earth is between the sun and the moon",
+        "moon is not completely hidden in the earth's shadow"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Physics",
+      "question": "A cannon is fired from town X. After how long is the sound heard at a town Y 4.95 km away? [velocity of sound in air = 330 ms⁻¹]",
+      "options": ["15 s", "0 s", "10 s", "12 s"],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Physics",
+      "question": "An image in a convex lens is upright and magnified 3 times. If the focal length of the lens is 15 cm, what is the object distance?",
+      "options": ["14 cm", "10 cm", "25 cm", "26 cm"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Physics",
+      "question": "The capacitance of a parallel plate capacitor is 20 μF in air and 60 μF in the presence of a dielectric. What is the dielectric constant?",
+      "options": ["2.0", "0.3", "6.0", "3.0"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Physics",
+      "question": "In the circuit below, three resistors, 2 Ω, 4 Ω and 12 Ω are connected in parallel and a 12 V battery is connected across the combination. The current flowing through the 12 Ω resistor is",
+      "options": ["9.6 A", "14.4 A", "1.0 A", "3.2 A"],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Physics",
+      "question": "If the charge of electricity per kWh is ₦4, what is the cost of operating an electrical appliance rated 2.50 V, 2 A for 6 hours?",
+      "options": ["₦24", "₦0.12", "₦12", "₦16"],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Physics",
+      "question": "The correct expression for the potential at a point, distance r from a charge q, in an electric field is",
+      "options": ["V = q/(4πε₀r)", "V = q/(4πε₀r²)", "V = q²/(4πε₀r)", "V = 4πε₀q/r"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Physics",
+      "question": "Three similar cells each of e.m.f 2 V and internal resistance 2 Ω are connected in parallel. The total e.m.f and total internal resistance are respectively",
+      "options": ["6 V, 0.7 Ω", "6 V, 6.0 Ω", "2 V, 0.7 Ω", "2 V, 6.0 Ω"],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Physics",
+      "question": "In homes, electrical appliances and lamps are connected in parallel because",
+      "options": [
+        "less voltage will be used",
+        "parallel connection does not heat up the wires",
+        "series connection uses high voltage",
+        "less current will be used"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Physics",
+      "question": "Two resistors 5 Ω and 10 Ω are arranged first in series and later in parallel to a 24 V source. The ratio of total power dissipated in the series and parallel arrangement respectively is",
+      "options": ["3:5", "5:3", "1:50", "50:1"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Physics",
+      "question": "Which of the following will be applied when a metal X is to be coated with another metal Y by electrolysis?",
+      "options": [
+        "Y is the anode and very high current is used",
+        "X is the anode and very high current is used",
+        "X is the cathode and Y is the anode",
+        "Y is the cathode and X is the anode"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 41,
+      "category": "Physics",
+      "question": "A radioactive isotope has a decay constant of 10⁻⁵ s⁻¹. Calculate its half-life.",
+      "options": ["6.93 × 10⁴ s", "6.93 × 10⁻⁶ s", "6.93 × 10⁻⁵ s", "6.93 × 10⁵ s"],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "category": "Physics",
+      "question": "Which of the following is a property of steel?",
+      "options": [
+        "It can easily be magnetized and demagnetized",
+        "It cannot retain its magnetism longer than iron",
+        "It can be used for making temporary magnets",
+        "It can be used for making permanent magnets"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Physics",
+      "question": "If the threshold frequency for tungsten is 1.3 × 10¹⁵ Hz, what is its work function? [h = 6.6 × 10⁻³⁴ Js]",
+      "options": ["8.85 × 10⁻¹⁸ J", "8.58 × 10⁻¹⁹ J", "8.58 × 10⁻¹⁵ J", "8.58 × 10⁻¹⁷ J"],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Physics",
+      "question": "In an a.c. circuit, the ratio of r.m.s value to peak value of current is",
+      "options": ["1/√2", "√2", "2", "1/2"],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Physics",
+      "question": "Two inductors of inductances 4 H and 8 H are arranged in series and a current of 10 A is passed through them. What is the energy stored in them?",
+      "options": ["600 J", "500 J", "50 J", "133 J"],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "category": "Physics",
+      "question": "Under which of the following conditions do gases conduct electricity?",
+      "options": [
+        "High pressure and high p.d.",
+        "Low pressure and low p.d.",
+        "Low pressure and high p.d.",
+        "High pressure and low p.d."
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Physics",
+      "question": "In measuring high frequency a.c., the instrument used is the",
+      "options": ["hot wire ammeter", "d.c. ammeter", "moving coil ammeter", "moving iron ammeter"],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Physics",
+      "question": "The bond between silicon and germanium is",
+      "options": ["electrovalent", "covalent", "ionic", "dative"],
+      "answer": "B"
+    },
+    {
+      "id": 49,
+      "category": "Physics",
+      "question": "Which of the following materials has an increase in resistance with temperature?",
+      "options": ["Electrolyte", "Water", "Metals", "Wood"],
+      "answer": "C"
+    },
+    {
+      "id": 50,
+      "category": "Physics",
+      "question": "The electrical properties of germanium can be altered drastically by the addition of impurities. The process is referred to as",
+      "options": ["doping", "saturation", "bonding", "amplification"],
+      "answer": "A"
+    }
+  ]
+}

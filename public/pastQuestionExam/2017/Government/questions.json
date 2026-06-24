@@ -1,0 +1,357 @@
+{
+  "quizId": "jamb_government_2017",
+  "year": 2017,
+  "title": "2017 JAMB Government Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Government",
+      "question": "Which of the following is a foremost right of a citizen?",
+      "options": ["Religious right", "Academic right", "Right to life", "Private life"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Government",
+      "question": "Which of the following is a merit of aristocracy?",
+      "options": [
+        "Leaders must have military experience",
+        "The best citizen is in control of government",
+        "Organised few control the government",
+        "Majority control the government"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Government",
+      "question": "Which of the following is a strategy of foreign policy implementation?",
+      "options": ["Cultural integration", "Democratic elections", "Political representation", "Propaganda"],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Government",
+      "question": "The Structural Adjustment Programme was introduced under the",
+      "options": ["Babangida Regime", "Obasanjo Regime", "Buhari Regime", "Abacha Regime"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Government",
+      "question": "To facilitate the effective achievement of its objectives, ECOWAS is operationally structured with",
+      "options": ["councils", "panels", "committees", "commissions"],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Government",
+      "question": "Shortage of trained personnel is a major problem of the",
+      "options": ["Federal Government", "State Governments", "Regional Governments", "Local Governments"],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Government",
+      "question": "The right of a state is known as",
+      "options": ["authority", "power", "sovereignty", "legitimacy"],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Government",
+      "question": "The popularity of a political party in a given democracy rests on its",
+      "options": ["constitution", "manifesto", "ideology", "number of branches"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Government",
+      "question": "A system of local council that allows for rotational leadership is known as",
+      "options": ["single executive", "dual executive", "multi executive", "collegiate executive"],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Government",
+      "question": "A type of constitution that is difficult to amend is described as",
+      "options": ["written and flexible", "rigid and written", "unwritten and rigid", "flexible and rigid"],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Government",
+      "question": "The political achievement of UN is the promotion of",
+      "options": [
+        "economic development",
+        "educational development",
+        "international peace and security",
+        "democratic institution"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Government",
+      "question": "Elective principle in Nigeria was first introduced by",
+      "options": [
+        "Richards Constitution",
+        "Macpherson Constitution",
+        "Littleton Constitution",
+        "Clifford Constitution"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Government",
+      "question": "The three major political parties of the First Republic can be said to have had",
+      "options": [
+        "national outlook",
+        "regional and ethnic undertone",
+        "governmental funding",
+        "religious and sectional appeals"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Government",
+      "question": "Development of the Civil Service in Nigeria relies on",
+      "options": ["impartiality", "anonymity", "pronotability", "neutrality"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Government",
+      "question": "The chief executive system is associated with",
+      "options": ["federalism", "presidentialism", "parliamentary", "unitarism"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Government",
+      "question": "Public Corporations are mainly funded through",
+      "options": [
+        "foreign aid",
+        "shareholders fund",
+        "internally generated funds",
+        "government subvention"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Government",
+      "question": "Which of the following is the oldest Public Corporation in Nigeria?",
+      "options": [
+        "Power Distribution Company of Nigeria",
+        "Nigeria Mining Corporation",
+        "Nigerian Railway Corporation",
+        "Nigerian Postal Services"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Government",
+      "question": "In 1987, Nigeria attained a federation of",
+      "options": ["19 states", "12 states", "21 states", "30 states"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Government",
+      "question": "The Ombudsman aims at",
+      "options": [
+        "offering qualitative educational services",
+        "rendering alternative dispute resolution services",
+        "providing qualitative job opportunities",
+        "entertaining complaints on abuse of public office"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Government",
+      "question": "The apex body under the military regime of Yakubu Gowon was",
+      "options": [
+        "Supreme Military Council",
+        "Federal Executive Council",
+        "The Armed Forces Ruling Council",
+        "The National Council of State"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Government",
+      "question": "One of the problems of the Commonwealth of Nations is lack of",
+      "options": [
+        "finance",
+        "administrative structures",
+        "cultural heterogeneity",
+        "capacity to enforce decisions"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Government",
+      "question": "A major objective of Public Complaints Commission is",
+      "options": [
+        "creating fair opportunities for all government employees",
+        "training and promoting public servants",
+        "addressing grievances of individuals and groups",
+        "creating an efficient work environment"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Government",
+      "question": "Activities of pressure groups that influence governmental decisions are hampered by",
+      "options": ["its size", "its leadership", "its affiliation", "the economy"],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Government",
+      "question": "Which of the following is a major feature of democracy?",
+      "options": [
+        "Capacity to influence people",
+        "Existence of political office holders",
+        "Decision making",
+        "Consent of the people"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Government",
+      "question": "The struggle for self-government from foreign rule is known as",
+      "options": ["imperialism", "nationalism", "patriotism", "neo-colonialism"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Government",
+      "question": "Territorial defence in the Yoruba precolonial system was the responsibility of the",
+      "options": ["Bashorun", "Oyomesi", "Aremo", "Are-Ona-Kakanfo"],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Government",
+      "question": "An effective means of measuring public opinion is",
+      "options": ["referendum", "radio interview", "letters to government", "telephone calls"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Government",
+      "question": "Universal Adult Suffrage permits all",
+      "options": ["citizens to vote", "qualified male to vote", "qualified citizens to vote", "female to vote"],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Government",
+      "question": "In the pre-colonial Emirate system, the emir of Gwandu controlled the",
+      "options": ["Central section", "Southern section", "Eastern section", "Western section"],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Government",
+      "question": "Both federal and state governments derive power from the",
+      "options": ["residual list", "concurrent list", "exclusive list", "regional list"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Government",
+      "question": "A social group consisting of two or more people who interact and identify with one another is",
+      "options": ["nation", "society", "government", "state"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Government",
+      "question": "Which of the following Nigerian presidents initiated and facilitated the creation of NEPAD?",
+      "options": [
+        "Goodluck Jonathan",
+        "Olusegun Obasanjo",
+        "Umaru Musa Yar'adua",
+        "Muhammadu Buhari"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Government",
+      "question": "Nigeria became a republic with the",
+      "options": ["1979 Constitution", "1989 Constitution", "1960 Constitution", "1963 Constitution"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Government",
+      "question": "Which of the following is a function of the civil service commission?",
+      "options": [
+        "Enforcement of law and order",
+        "Payment of civil servants' salaries",
+        "Discipline of erring civil servants",
+        "Protection of lives and properties"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Government",
+      "question": "The concentration of power on the units is a merit of",
+      "options": ["quasi-federal system", "confederal system", "federal system", "unitary system"],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Government",
+      "question": "In fascism, the leader is",
+      "options": ["supreme", "democratic", "rich", "religious"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Government",
+      "question": "Delegated legislation is the",
+      "options": [
+        "limitation of responsibilities to agencies",
+        "transfer of responsibilities to agencies",
+        "deterring of responsibilities of agencies",
+        "facilitation of responsibilities of agencies"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Government",
+      "question": "Which of the following countries significantly contributed to the formation of ECOMOG?",
+      "options": ["Ghana", "Gambia", "Liberia", "Nigeria"],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Government",
+      "question": "An important element of the doctrine of separation of powers is",
+      "options": ["Delegation of power", "Checks and Balances", "Rule of Law", "Concentration of powers"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Government",
+      "question": "Nigeria's action towards the external environment is embedded in her",
+      "options": ["state policy", "party policy", "government policy", "foreign policy"],
+      "answer": "D"
+    }
+  ]
+}

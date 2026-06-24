@@ -1,0 +1,437 @@
+{
+  "quizId": "jamb_accounts_2013",
+  "year": 2013,
+  "title": "2013 JAMB Accounts Questions - Paper Type U",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Accounts",
+      "question": "Which Question Paper Type of Principles of Account is given to you?",
+      "options": ["Type D", "Type I", "Type B", "Type U"],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Accounts",
+      "question": "Accounting information seeks to provide ___.",
+      "options": [
+        "permanent records for all transactions",
+        "analysis of accounts to trade debtors",
+        "audited reports on the accounts of a company",
+        "data about the employees of a company"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Accounts",
+      "question": "When the debit side total of an account, it means that the account has",
+      "options": ["been overdrawn", "been understated", "debit balance", "credit balance"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Accounts",
+      "question": "July 1 - Started business with ₦10,500. The double entry for July 1 would be",
+      "options": [
+        "debit capital and credit cash",
+        "credit cash and debit bank",
+        "debit cash and credit capital",
+        "debit purchases and credit cash"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Accounts",
+      "question": "July 31- Paid Agromachinex ₦6,000 owing them. The double entry for July 31 would be",
+      "options": [
+        "debit Agromachinex and credit cash",
+        "debit equipment and credit Agromachinex",
+        "credit capital and debit cash",
+        "credit cash and debit purchases"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Accounts",
+      "question": "The total credit sales for a period can be extracted from the __.",
+      "options": ["cash book", "sales day book", "petty cash book", "returns inwards journal"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Accounts",
+      "question": "The major source document which enables an employer to calculate the employee wages is the __.",
+      "options": [
+        "nominal roll of employees",
+        "record of number of hours worked",
+        "effort of the employee",
+        "record of number of dependants per employee"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Accounts",
+      "question": "Which of the following items is a capital expenditure?",
+      "options": [
+        "Maintenance of office machine",
+        "Purchase of office stationery",
+        "Carriage inwards",
+        "Purchase of office machinery"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Accounts",
+      "question": "The corresponding entry of personal accounts found in the debit side of the cash is to __.",
+      "options": ["credit real accounts", "debit real accounts", "credit the ledger", "debit the ledger"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Accounts",
+      "question": "Alaka who owed Saka ₦15,000, settled his debt after deducting cash discount of 10%. To record the discount in the book of Saka, debit",
+      "options": [
+        "discount received account and credit Alaka's account",
+        "Alaka's account and credit discount received account",
+        "Saka's account and credit discount received account",
+        "discount allowed account and credit Alaka's account"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Accounts",
+      "question": "I. The amount of the imprest is the same from one organization to another II. At the end of a fixed period, the petty cashier received a fixed sum of money. III. At the end of a period, the petty cashier is reimbursed with the amount spent in that period. IV. The system is a method by which a measure of control is kept on petty cash expenses. Which of the above is correct about the imprest system?",
+      "options": ["I, II and III", "I, III and IV", "II and IV", "III and IV"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Accounts",
+      "question": "A machine bought for ₦35,000 was estimated to have a life span of 5 years with a scrap value of ₦9,000. The yearly depreciation using the straight line method would be",
+      "options": ["₦8,800", "₦6,500", "₦5,200", "₦4,400"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Accounts",
+      "question": "If the scrap value is presently ₦15,000 what will be the yearly depreciation using straight line method?",
+      "options": ["₦4,000", "₦7,000", "₦11,000", "₦24,000"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Accounts",
+      "question": "The purchase of mattresses from Freehold enterprises by cheque amounted to ₦305,150. The correct entries for this transaction in the book of the buyer is to debit",
+      "options": [
+        "sales account and credit bank account",
+        "purchases and credit bank account",
+        "cash and credit freehold",
+        "bank and credit freehold"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Accounts",
+      "question": "Use the information: Sales ₦232,000, Opening stock ₦28,000, Purchases ₦128,000, Carriage inwards ₦4,000, Carriage outwards ₦6,000, Closing stock ₦10,000, Discount received ₦18,000, Expenses ₦20,000. Calculate the gross profit",
+      "options": ["₦100,000", "₦86,000", "₦82,000", "₦76,000"],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Accounts",
+      "question": "Calculate the expenses debited to the profit and loss account",
+      "options": ["₦17,000", "₦23,000", "₦26,000", "₦30,000"],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Accounts",
+      "question": "Given: Opening capital ₦1,500, Capital introduced ₦500, Profit for the year ₦800, Cash drawings ₦250. Calculate the closing capital",
+      "options": ["₦2,550", "₦2,500", "₦2,350", "₦2,250"],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Accounts",
+      "question": "What type of stock valuation would a vegetable seller adopt in valuing its product?",
+      "options": ["LIFO", "FIFO", "Simple average", "Weighted average"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Accounts",
+      "question": "The total cash and cheques received from customers in a control account is derived from the",
+      "options": ["purchases day book", "cash book", "income and expenditure account", "sales journal"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Accounts",
+      "question": "Use the information: 1/1/2010: Creditors ₦9,000, Rent owing ₦3,800, Rates prepaid ₦2,000, Motor van ₦8,000, Premises ₦10,500. 31/12/2010: Creditors ₦9,800, Rent owing ₦2,500, Rates prepaid ₦3,500, Motor van ₦8,000, Premises ₦10,500. Find the opening capital",
+      "options": ["₦5,700", "₦7,700", "₦9,800", "₦14,900"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Accounts",
+      "question": "Calculate the value of closing capital",
+      "options": ["₦8,700", "₦9,500", "₦9,700", "₦10,700"],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Accounts",
+      "question": "Given: Opening capital ₦50,000, Closing capital ₦64,000, Drawings ₦16,000. Determine the net profit",
+      "options": ["₦2,000", "₦14,000", "₦20,000", "₦30,000"],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Accounts",
+      "question": "The estimated profit or loss for a period is calculated by",
+      "options": [
+        "closing capital less opening capital add drawings",
+        "opening capital less closing capital add drawings",
+        "opening capital less drawings add closing capital",
+        "opening capital add closing add drawings"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Accounts",
+      "question": "Given: Drawings ₦3,500, Net loss ₦2,500, Capital 1/1/2007 ₦35,000, Additional Capital ₦10,000. The adjusted capital as at 31/1/2007 is",
+      "options": ["₦35,000", "₦39,000", "₦45,000", "₦46,000"],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Accounts",
+      "question": "When goods produced are transferred at cost plus mark-up for sale, the difference between the cost and the transferred price is a",
+      "options": ["discount", "sales commission", "manufacturing profit", "factory reserves"],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "category": "Accounts",
+      "question": "The addition of prime cost, indirect cost and opening work-in-progress less the closing work-in-progress will result in cost of__.",
+      "options": ["goods available for sale", "goods sold", "goods manufactured", "materials put into production"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Accounts",
+      "question": "Opening stock of raw materials ₦75,000, Purchase of raw materials ₦330,000, Closing stock of raw materials ₦80,000, Direct wages ₦30,000, Carriage of raw materials ₦10,000. Calculate the cost of raw materials used",
+      "options": ["₦495,000", "₦415,000", "₦335,000", "₦305,000"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Accounts",
+      "question": "Determine the prime cost",
+      "options": ["₦525,000", "₦515,000", "₦465,000", "₦365,000"],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Accounts",
+      "question": "In manufacturing account, the work-in-progress at the end of the year is __.",
+      "options": [
+        "deducted from the cost of goods completed during this year",
+        "added to the cost of goods completed",
+        "stated in the profit and loss account",
+        "stated in the prime cost section"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Accounts",
+      "question": "Which of the following is accounted for in receipts and payment account?",
+      "options": [
+        "Subscriptions received in advance",
+        "Subscriptions due not yet received",
+        "Accrued expenses on annual dances",
+        "Depreciation of the club house"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Accounts",
+      "question": "Which of the following expenses relates to the profit and loss account of a manufacturing firm",
+      "options": ["Direct materials", "Direct labour", "Administrative overhead", "Work-in-progress"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Accounts",
+      "question": "I. Direct materials II. Direct labour III. Direct expenses IV. Factory expenses. Prime cost consists of",
+      "options": ["I, II and III", "I, II and IV", "I, III and IV", "II, III and IV"],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Accounts",
+      "question": "The amount paid by a new partner on admission as a compensation for the reputation built up by old partners is a",
+      "options": ["bonus", "commission", "premium", "goodwill"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Accounts",
+      "question": "A partnership's internal regulations are set out by",
+      "options": ["a deed", "a law", "a constitution", "an article"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Accounts",
+      "question": "In a partnership account, interest on drawings is",
+      "options": [
+        "debited to appropriation account",
+        "credited to appropriation account",
+        "treated as an expense in profit and loss account",
+        "recorded in the balance sheet as current assets"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Accounts",
+      "question": "When a share valued at 50k is issued at ₦1.59, it is said to be issued at",
+      "options": ["par", "premium", "discount", "interest"],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Accounts",
+      "question": "The purchase consideration that is lower than the net asset implies that, the buyer has gained the advantage of",
+      "options": ["net income", "revenue reserve", "capital reserve", "net loss"],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Accounts",
+      "question": "When shares are issued at a discount, entries are to debit __.",
+      "options": [
+        "application allotment account and credit discount account",
+        "discount account and credit application allotment account",
+        "cash account and credit discount account",
+        "discount account and credit bank account"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Accounts",
+      "question": "When there is no basis of apportionment in an organization, the expenses should be apportioned based on",
+      "options": ["sales", "purchases", "equality", "floor space"],
+      "answer": "C"
+    },
+    {
+      "id": 40,
+      "category": "Accounts",
+      "question": "Department K: Opening stock ₦2,500, Purchases ₦120,000, Sales ₦180,000, Salaries ₦8,000, Closing Stock ₦3,000. Department Y: Opening stock ₦800, Purchases ₦100,000, Sales ₦200,000, Salaries ₦30,000, Closing Stock ₦1,500. Rate expenses of ₦1,500 are apportioned in the ratio 1:2. The gross profit for K is",
+      "options": ["₦23,500", "₦60,500", "₦60,700", "₦82,500"],
+      "answer": "B"
+    },
+    {
+      "id": 41,
+      "category": "Accounts",
+      "question": "What is the net profit of Y?",
+      "options": ["₦52,000", "₦68,300", "₦68,800", "₦69,700"],
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "category": "Accounts",
+      "question": "The objective of departmental account is to",
+      "options": [
+        "ascertain the cost of running the organization",
+        "ascertain the amount of profit or loss for each department",
+        "ascertain the amount of profits for losses for the enterprises",
+        "offset the loss of each treatment"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Accounts",
+      "question": "Which of the following is the capital reserve of a company?",
+      "options": ["Share premium", "Retained profit", "Accumulated depreciation", "Loss on forfeited shares"],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Accounts",
+      "question": "Applications were invited by the directors of Abiodun PLC for 500,000 ordinary shares of ₦1.00 each at ₦1.10 per share payable as follows; On application 46k, On allotment 20k, 1st Call 15k, 2nd Call 19k. How much is to be paid for application?",
+      "options": ["₦230,000", "₦280,000", "₦500,000", "₦550,000"],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Accounts",
+      "question": "The issued share capital is the number of shares that are __",
+      "options": [
+        "authorized by share holders",
+        "shared among the directors",
+        "fully subscribed",
+        "in the share certificate"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "category": "Accounts",
+      "question": "The distributable profit available to shareholders at the end of each year is the __.",
+      "options": [
+        "total profit and debtors balance",
+        "general reserve and retained profit",
+        "retained profit and fictitious assets",
+        "total profit less creditors balance"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "category": "Accounts",
+      "question": "The debenture issued at par above the nominal value is said to be issued at a",
+      "options": ["cost price", "mark-up", "premium", "margin"],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Accounts",
+      "question": "Accountant-general of the federation is responsible for",
+      "options": [
+        "the general supervision of all auditing personnel in all the ministries",
+        "the compilation of annual financial statement",
+        "the interpretation of rules and regulations affecting the private sectors",
+        "ensuring the efficient operation of the ministries"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 49,
+      "category": "Accounts",
+      "question": "Given: Assets and Liabilities of a Local Government: Bank balance ₦6,484,000, Cash ₦900, General revenue balances ₦9,774,500, Accrued salaries ₦1,220,000, Investment in shares ₦1,480,000, Vehicles ₦7,620,000. Calculate the liabilities of the local government",
+      "options": ["₦10,994,500", "₦17,394,500", "₦18,774,500", "₦18,874,500"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Accounts",
+      "question": "An instrument which allows public officers to increase expenditure within a year is __ .",
+      "options": ["statutory allocation", "supplementary budget", "virement", "warrant"],
+      "answer": "B"
+    }
+  ]
+}

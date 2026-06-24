@@ -1,0 +1,421 @@
+{
+  "quizId": "jamb_commerce_2010",
+  "title": "JAMB Commerce 2010",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Commerce",
+      "question": "Which Commerce Question Paper is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Commerce",
+      "question": "The wealth of a nation depends on the volume of its?",
+      "options": ["bilateral trade activities", "commercial activities", "multilateral trade activities", "stock market"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Commerce",
+      "question": "Which of the following can be used to differentiate skilled and unskilled labour?",
+      "options": ["Education and training", "Available resources", "Level of commitment", "Salaries and wages"],
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "category": "Commerce",
+      "question": "A doctor who attends to patients at home after his official duty is?",
+      "options": ["a community development worker", "a direct service worker", "an indirect service worker", "a direct and an indirect service worker"],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "category": "Commerce",
+      "question": "Manufacturing and constructive activities are classified under?",
+      "options": ["primary production", "tertiary production", "secondary production", "direct service"],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Commerce",
+      "question": "The rewards of rents, wages, interests and profits accrue from?",
+      "options": [
+        "capital, labour, land and entrepreneur respectively",
+        "land, entrepreneur, labour and capital respectively",
+        "land, labour, capital and entrepreneur respectively",
+        "labour, entrepreneur, land and capital respectively"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Commerce",
+      "question": "The factor of production that is subject to depreciation is?",
+      "options": ["capital", "land", "labour", "entrepreneur"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Commerce",
+      "question": "Division of labour ultimately leads to?",
+      "options": ["conservation", "integration", "specialization", "repetition"],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Commerce",
+      "question": "A worker who processes rice is engaged in?",
+      "options": ["constructive activity", "commercial activity", "extractive activity", "manufactural activity"],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Commerce",
+      "question": "After-sales service is a function usually rendered by?",
+      "options": ["a retailer", "a wholesaler", "an agent", "an entrepreneur"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Commerce",
+      "question": "A trend in retailing which enables consumers to have free access to different products is?",
+      "options": ["after-sales services", "branding", "self-services", "vending machine"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Commerce",
+      "question": "The activity which entails buying of goods in bulk and selling in small quantities to retailers is?",
+      "options": ["assembling", "wholesaling", "retailing", "merchandising"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Commerce",
+      "question": "The comparison of a country's visible and invisible exports and imports expressed in monetary term is?",
+      "options": ["balance of payment", "terms of trade", "balance of trade", "terms of payment"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Commerce",
+      "question": "The document that gives an importer a freehand to obtain goods from any manufacturer is?",
+      "options": ["a consular invoice", "a closed indent", "an open indent", "a freight note"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Commerce",
+      "question": "Entrepot trade usually occurs in?",
+      "options": [
+        "exchanging goods within a nation",
+        "exchanging goods among countries",
+        "importing goods to be re-exported",
+        "exporting goods to be re-imported"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Commerce",
+      "question": "The document issued to a port authority when goods are deposited is a?",
+      "options": ["dock landing account", "bill of sight", "bill of lading", "dock warrant"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Commerce",
+      "question": "The details of the goods required by the purchaser is outlined in?",
+      "options": ["a consular invoice", "an indent", "an invoice", "a certificate of origin"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Commerce",
+      "question": "Selling goods in foreign countries at price below their marginal cost is?",
+      "options": ["dumping", "depreciation", "devaluation", "discounting"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Commerce",
+      "question": "A process of creating more market for a product is through?",
+      "options": ["consumerism", "marketing", "advertising", "repositioning"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Commerce",
+      "question": "One of the merits of television as a medium of advertising is that it?",
+      "options": [
+        "is prone to censorship",
+        "is relatively cheap",
+        "has more sensory stimulation",
+        "has more network coverage"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Commerce",
+      "question": "The best mode of ensuring that items posted got to the named address through?",
+      "options": ["recorded delivery", "registered mail", "certificate of posting", "express mail"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Commerce",
+      "question": "A businessman who undertakes the hull insurance policy is aiming at?",
+      "options": [
+        "covering losses on damages to the cargo",
+        "protecting injured crew in the ship",
+        "averting payment of the freight",
+        "covering damages to the body of the ship"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Commerce",
+      "question": "An agent who brings a customer into business contact with his principal is known as?",
+      "options": ["a del credere agent", "an auctioneer", "a factor", "a broker"],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Commerce",
+      "question": "A major hindrance to tourism growth in Nigeria is?",
+      "options": [
+        "absence of genuine tour operators",
+        "lack of tourism master plan",
+        "inadequate tourist centres",
+        "non-compliance to immigration laws"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Commerce",
+      "question": "The warehouse that is owned and controlled by the government is a?",
+      "options": ["wholesalers' warehouse", "public warehouse", "state warehouse", "manufacturers' warehouse"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Commerce",
+      "question": "One of the main features of a partnership is?",
+      "options": ["limited liability", "lack of corporate existence", "unlimited membership", "lack of mutual confidence"],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Commerce",
+      "question": "An arrangement by independent firms to share the market of their products on quota basis is referred to as?",
+      "options": ["trust", "integration", "syndicate", "cartel"],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Commerce",
+      "question": "An illegal arrangement by manufacturers to control the price or condition of sale in a product is?",
+      "options": ["Ring", "factoring", "consortium", "merger"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Commerce",
+      "question": "A public company with an authorized capital of N60,000, issued N36,000 shares at 150k each. What is its paid-up capital?",
+      "options": ["₦60,000", "₦36,000", "₦54,000", "₦90,000"],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Commerce",
+      "question": "One of the functions of NACCIMA is?",
+      "options": [
+        "negotiating with labour unions in matters of wages and conditions of service",
+        "pooling of members' resources for longterm investment",
+        "disseminating information to members on matters relating to tariffs",
+        "ensuring uniformity in labour matters and industrial relations"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Commerce",
+      "question": "A characteristic of money which ensures that its value is not lost is?",
+      "options": ["homogeneity", "easy portability", "divisibility", "relative scarcity"],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Commerce",
+      "question": "The instrument used in the capital market is?",
+      "options": ["treasury bills", "bill of exchange", "stock", "debenture"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Commerce",
+      "question": "A pre-requisite for admission into the Second Tier Securities Market is for a company to?",
+      "options": [
+        "make 20% of its equity share available for subscription to the public",
+        "have a minimum of 100 shareholders",
+        "have a maximum of 100 shareholders",
+        "make 10% of its equity share available for subscription to the public"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Commerce",
+      "question": "The three components of staffing are?",
+      "options": [
+        "recruitment, interview and appointment",
+        "recruitment, test and placement",
+        "recruitment, selection and appointment",
+        "recruitment, selection and placement"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Commerce",
+      "question": "Which of the following is a matter of personal preference on the part of a superior officer?",
+      "options": ["Unity of command", "Span of control", "Delegation of authority", "Unity of direction"],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Commerce",
+      "question": "The conversion of raw materials into finished goods leads to the creation of?",
+      "options": ["form utility", "product utility", "possession utility", "place utility"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Commerce",
+      "question": "The main concern of marketing concept is to?",
+      "options": [
+        "reduce the number of retail outlets",
+        "identify consumer needs and satisfy them",
+        "increase sales to meet consumer needs",
+        "encourage division of labour"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Commerce",
+      "question": "The best pricing strategy for a company that produces warm clothing is?",
+      "options": ["target return pricing", "bid pricing", "variable pricing", "product line pricing"],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Commerce",
+      "question": "The deliberate and sustained efforts of an organization towards the creation of goodwill for its products and services is through?",
+      "options": ["public relations", "advertising", "sales promotion", "rebranding"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Commerce",
+      "question": "The label on a product such as 'pampers' is a type of?",
+      "options": ["trademark", "branding", "packaging", "patent right"],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Commerce",
+      "question": "An opportunity to reject a binding contract at will by a third party is said to be a?",
+      "options": ["valid contract", "quasi contract", "voidable contract", "conditional contract"],
+      "answer": "C"
+    },
+    {
+      "id": 42,
+      "category": "Commerce",
+      "question": "An agency contract must involve?",
+      "options": ["a principal and a consumer", "a principal and a producer", "a principal and a third party", "a principal and an agent"],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Commerce",
+      "question": "The difference between trademark and patent right is that the latter?",
+      "options": [
+        "gives exclusive right to import a particular good",
+        "is conferred by the government",
+        "confers monopoly on a product",
+        "confers exclusive right to publish literary works"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Commerce",
+      "question": "Which of the following is a function of consumerism?",
+      "options": [
+        "Protecting consumers' rights",
+        "providing consumers' choice",
+        "providing consumers' needs",
+        "Making profiteering impossible"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Commerce",
+      "question": "A printed copy of processed information from the computer is the?",
+      "options": ["soft copy", "file copy", "scanned copy", "hard copy"],
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "category": "Commerce",
+      "question": "The central working system of a computer used for data processing is the?",
+      "options": ["memory unit", "monitor", "floppy disk drive", "hard drive"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Commerce",
+      "question": "The major problem confronting Cyber Cafe operators is?",
+      "options": [
+        "advance fee fraud by clientele",
+        "poor network coverage",
+        "high operating costs",
+        "copyright violations by clients"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Commerce",
+      "question": "A device that enables the downloading of information from the internet is the?",
+      "options": ["floppy drive", "compact disk", "modem", "Bluetooth"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Commerce",
+      "question": "In e-banking, ATM means?",
+      "options": ["Authentic Teller Machine", "Automatic Teller Machine", "All-purpose Teller Machine", "Automated Teller Machine"],
+      "answer": "D"
+    },
+    {
+      "id": 50,
+      "category": "Commerce",
+      "question": "One way by which a business can discharge its social responsibility to its community is to?",
+      "options": [
+        "hold monthly meetings of its customers",
+        "building houses for its executives",
+        "award scholarship to staff children",
+        "build public health centres"
+      ],
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "quizId": "jamb_chemistry_2011",
+  "year": 2011,
+  "title": "2011 JAMB Chemistry Questions - Paper Type B",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Chemistry",
+      "question": "Which question Paper Type of Chemistry is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Chemistry",
+      "question": "What is the concentration of a solution containing 2g of NaOH in 100cm³ of solution? [Na = 23, O = 16, H = 1]",
+      "options": ["0.40 mol dm⁻³", "0.50 mol dm⁻³", "0.05 mol dm⁻³", "0.30 mol dm⁻³"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Chemistry",
+      "question": "Which of the following properties is NOT peculiar to matter?",
+      "options": [
+        "kinetic energy of particles increases from solid to gas",
+        "random motion of particles increases from liquid to gas",
+        "orderliness of particles increases from gas to liquid",
+        "random motion of particles increases from gas to solid"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Chemistry",
+      "question": "The principle of column chromatography is based on the ability of the constituents to",
+      "options": [
+        "move at different speeds in the column",
+        "dissolve in each other in the column",
+        "react with the solvent in the column",
+        "react with each other in the column"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Chemistry",
+      "question": "From the diagram above, an ideal gas can be represented by",
+      "options": ["M", "N", "K", "L"],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Chemistry",
+      "question": "Which of the following statements is correct about the periodic table?",
+      "options": [
+        "The non-metallic properties of the elements tend to decrease across each period",
+        "The valence electrons of the elements increase progressively across the period",
+        "Elements in the same group have the same number of electron shells",
+        "Elements in the same period have the same number of valence electrons"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Chemistry",
+      "question": "The relative atomic mass of a naturally occurring lithium consisting of 90% Li and 10% Li is",
+      "options": ["6.9", "7.1", "6.2", "6.8"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Chemistry",
+      "question": "An isotope has an atomic number of 15 and a mass number of 31. The number of protons it contains is",
+      "options": ["16", "15", "46", "31"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Chemistry",
+      "question": "The molecular lattice of iodine is held together by",
+      "options": ["dative bond", "metallic bond", "hydrogen bond", "van der Waals forces"],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Chemistry",
+      "question": "The arrangement of particles in crystal lattices can be studied using",
+      "options": ["X-rays", "γ-rays", "α-rays", "β-rays"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Chemistry",
+      "question": "From the diagram above, find the amount of solute deposited when 200 cm³ of the solution is cooled from 55°C to 40°C",
+      "options": ["0.10 mole", "0.20 mole", "0.01 mole", "0.02 mole"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Chemistry",
+      "question": "The importance of sodium aluminate (III) in the treatment of water is to",
+      "options": ["cause coagulation", "neutralize acidity", "prevent goitre and tooth decay", "kill germs"],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Chemistry",
+      "question": "What type of bond exists between an element X with atomic number 12 and Y with atomic number 17?",
+      "options": ["Electrovalent", "Metallic", "Covalent", "Dative"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Chemistry",
+      "question": "Hardness of water is mainly due to the presence of",
+      "options": [
+        "calcium hydroxide or magnesium hydroxide",
+        "calcium trioxocarbonate (IV) or calcium tetraoxosulphate (VI)",
+        "sodium hydroxide or magnesium hydroxide",
+        "calcium chloride or sodium chloride salts"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Chemistry",
+      "question": "A suitable solvent for iodine and naphthalene is",
+      "options": ["carbon (IV) sulphide", "ethanol", "water", "benzene"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Chemistry",
+      "question": "Which of the following noble gases is commonly found in the atmosphere?",
+      "options": ["Xenon", "Neon", "Helium", "Argon"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Chemistry",
+      "question": "N₂O₄(g) ⇌ 2NO₂(g) ΔH = +ve. In the reaction above, an increase in temperature will",
+      "options": [
+        "increase the value of the equilibrium constant",
+        "decrease the value of the equilibrium constant",
+        "increase the reactant production",
+        "shift the equilibrium to the left"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Chemistry",
+      "question": "CH₃COOH(aq) + OH⁻(aq) ⇌ CH₃COO⁻(aq) + H₂O(l). In the reaction above, CH₃COO⁻(aq) is",
+      "options": ["conjugate base", "acid", "base", "conjugate acid"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Chemistry",
+      "question": "How many cations will be produced from a solution of tetraoxosulphate (VI)?",
+      "options": ["3", "4", "1", "2"],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Chemistry",
+      "question": "Which of the following is NOT an alkali?",
+      "options": ["NH₃", "Mg(OH)₂", "Ca(OH)₂", "NaOH"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Chemistry",
+      "question": "An effect of thermal pollution on water bodies is that the",
+      "options": [
+        "volume of water reduces",
+        "volume of chemical waste increases",
+        "level of oxides of nitrogen increases",
+        "level of oxygen reduces"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Chemistry",
+      "question": "Which of the following is a deliquescent compound?",
+      "options": ["Na₂CO₃", "CaCl₂", "CuO", "Na₂CO₃·10H₂O"],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Chemistry",
+      "question": "A chemical reaction in which the hydration energy is greater than the lattice energy is referred to as",
+      "options": [
+        "a spontaneous reaction",
+        "an endothermic reaction",
+        "an exothermic reaction",
+        "a reversible reaction"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Chemistry",
+      "question": "The function of zinc electrode in a galvanic cell is that it",
+      "options": ["undergoes reduction", "serves as the positive electrode", "produces electrons", "uses up electrons"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Chemistry",
+      "question": "CH₄(g) + Cl₂(g) → CH₃Cl(s) + HCl(g). The major factor that influences the rate of the reaction above is",
+      "options": ["catalyst", "temperature", "concentration", "light"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Chemistry",
+      "question": "The condition required for corrosion to take place is the presence of",
+      "options": [
+        "water and carbon (IV) oxide",
+        "water, carbon (IV) oxide and oxygen",
+        "oxygen and carbon (IV) oxide",
+        "water and oxygen"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Chemistry",
+      "question": "In the diagram above, X is the",
+      "options": ["enthalpy", "enthalpy change", "activation energy", "activated complex"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Chemistry",
+      "question": "The diagram above best illustrates the effect of decrease in",
+      "options": ["concentration", "temperature", "surface area", "pressure"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Chemistry",
+      "question": "MnO₄⁻(aq) + Y + 5Fe²⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l). In the equation above, Y is",
+      "options": ["5H⁺(aq)", "4H⁺(aq)", "10H⁺(aq)", "8H⁺(aq)"],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Chemistry",
+      "question": "Given that M is the mass of a substance deposited during electrolysis and Q is the quantity of electricity consumed, then Faraday's first law can be written as [Electrochemical equivalent]",
+      "options": [
+        "M = ZQ",
+        "M = EQ",
+        "M = Q/Z",
+        "M = Z/Q"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Chemistry",
+      "question": "The impurities formed during the laboratory preparation of chlorine gas are removed by",
+      "options": ["H₂O", "NH₃", "H₂SO₄", "HCl"],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Chemistry",
+      "question": "The effect of the presence of impurities such as carbon and sulphur on iron is that they",
+      "options": [
+        "give it high tensile strength",
+        "make it malleable and ductile",
+        "increase its melting point",
+        "lower its melting point"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Chemistry",
+      "question": "A few drops of concentrated HNO₃ is added to an unknown solution and boiled for a while. If this produces a brown solution, the cation present is likely to be",
+      "options": ["Pb²⁺", "Cu²⁺", "Fe³⁺", "Fe²⁺"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Chemistry",
+      "question": "The bleaching action of chlorine gas is effective due to the presence of",
+      "options": ["hydrogen chloride", "water", "air", "oxygen"],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Chemistry",
+      "question": "In the laboratory preparation of oxygen, dried oxygen is usually collected over",
+      "options": ["hydrochloric acid", "mercury", "calcium chloride", "tetraoxosulphate (VI) acid"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Chemistry",
+      "question": "The property of concentrated H₂SO₄ that makes it suitable for preparing HNO₃ is its",
+      "options": ["boiling point", "density", "oxidizing properties", "dehydrating properties"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Chemistry",
+      "question": "Bronze is preferred to copper in the making of medals because it",
+      "options": ["is stronger", "can withstand low temperature", "is lighter", "has low tensile strength"],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Chemistry",
+      "question": "The constituent of baking powder that makes the dough to rise is",
+      "options": ["NaHCO₃", "NaOH", "Na₂CO₃", "NaCl"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Chemistry",
+      "question": "Which of the following compounds is used as a gaseous fuel?",
+      "options": ["CH₃C≡CH", "CH₃-CH₂-CH₃", "CH₃-CH₂-CH₂-COOH", "CH₃-CH₂-CH₂-CH₃"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Chemistry",
+      "question": "The ability of carbon to form long chains is referred to as",
+      "options": ["alkylation", "acylation", "catenation", "carbonation"],
+      "answer": "C"
+    },
+    {
+      "id": 41,
+      "category": "Chemistry",
+      "question": "Which of the following compounds will undergo polymerization reaction?",
+      "options": ["C₂H₄", "C₂H₅COOH", "C₂H₆", "C₂H₅OH"],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "category": "Chemistry",
+      "question": "The compound above exhibits",
+      "options": ["geometric isomerism", "optical isomerism", "structural isomerism", "positional isomerism"],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Chemistry",
+      "question": "An organic compound has an empirical formula CH₂O and vapour density of 45. What is the molecular formula? [C = 12, H = 1, O = 16]",
+      "options": ["C₃H₇OH", "C₂H₅OH", "C₃H₆O₃", "C₂H₄O₂"],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Chemistry",
+      "question": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + energy. The reaction represented by the equation above is useful in the production of",
+      "options": ["propanol", "butanol", "methanol", "ethanol"],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Chemistry",
+      "question": "The number of isomers that can be obtained from C₄H₁₀ is",
+      "options": ["3", "4", "1", "2"],
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "category": "Chemistry",
+      "question": "The functional groups present in the compound above are",
+      "options": [
+        "alkene and halo-group",
+        "hydroxyl and chloro-group",
+        "alkene and chloro-group",
+        "hydroxyl and halo-group"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "category": "Chemistry",
+      "question": "Which of the following is a primary amine?",
+      "options": ["A", "B", "C", "D"],
+      "answer": "B"
+    },
+    {
+      "id": 48,
+      "category": "Chemistry",
+      "question": "Two organic compounds K and L were treated with a few drops of Fehling's solution respectively. K formed a brick red precipitate while L remained unaffected. The compound K is an",
+      "options": ["alkanol", "alkane", "alkanal", "alkanone"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Chemistry",
+      "question": "Which of the following statements is true about 2-methylpropane and butane?",
+      "options": [
+        "They are members of the same homologous series",
+        "They have the same boiling point",
+        "They have different number of carbon atoms",
+        "They have the same chemical properties"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Chemistry",
+      "question": "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O (H₂SO₄). The reaction above is best described as",
+      "options": ["esterification", "condensation", "saponification", "neutralization"],
+      "answer": "A"
+    }
+  ]
+}

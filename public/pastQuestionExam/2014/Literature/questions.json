@@ -1,0 +1,447 @@
+{
+  "quizId": "jamb_literature_2014",
+  "year": 2014,
+  "title": "2014 JAMB Literature Questions - Paper Type L",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Literature",
+      "question": "Which Question Paper Type of Literature-in-English is given to you?",
+      "options": ["Type F", "Type S", "Type L", "Type S"],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Literature",
+      "question": "Based on Femi Osofisan's Women of Owu: In the play, the gods are portrayed as",
+      "options": ["helpless", "architects of man's destiny", "amorous", "saviours of mankind"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Literature",
+      "question": "Based on Femi Osofisan's Women of Owu: Orisaye describes Balogun Kusa as",
+      "options": ["a great warrior", "an enemy and a butcher", "a friend in need", "a good leader"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Literature",
+      "question": "Based on Femi Osofisan's Women of Owu: Erelu is",
+      "options": [
+        "the oldest wife of the Oba Akinjobi",
+        "a courtier to the Alaafin of Oyo",
+        "the most brilliant woman in Owu",
+        "the first wife of the Oba"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Literature",
+      "question": "Based on Femi Osofisan's Women of Owu: Balogun Kusa is killed by a",
+      "options": ["god", "herbalist", "lunatic", "soldier"],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's The Tempest: In the play, Ariel is identified as",
+      "options": [
+        "leader of the spirits",
+        "Prospero's daughter",
+        "Alonso's wife",
+        "assistant to Sycorax"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's The Tempest: Before the shipwreck that occurs at the beginning of the play, Prospero and his daughter have lived in the Island for",
+      "options": ["two decades", "twelve years", "forty days", "eighteen months"],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's The Tempest: Caliban's intention to rape Miranda is born out of the desire to",
+      "options": [
+        "destroy the Island",
+        "compete with Ferdinand",
+        "populate the Island with Calibans",
+        "marry her"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's The Tempest: The character associated with savagery in the play is",
+      "options": ["Ariel", "Stephano", "Caliban", "Ferdinand"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's The Tempest: Prospero is portrayed as a man who is",
+      "options": [
+        "full of mistrust for everybody",
+        "more interested in studying than in governance",
+        "dependent on the spirits for his survival",
+        "eager to conquer the world"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Literature",
+      "question": "Based on Asare Konadu's A Woman in Her Prime: The novel explores the theme of",
+      "options": [
+        "exploitation of the African woman",
+        "sex discrimination in Ghana",
+        "women liberation in Nigeria",
+        "child quest of an African woman"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Literature",
+      "question": "Based on Asare Konadu's A Woman in Her Prime: According to the novel, the worst calamity that can befall a woman is",
+      "options": [
+        "inability to bear male children",
+        "inability to marry",
+        "divorce",
+        "barrenness"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Literature",
+      "question": "Based on Asare Konadu's A Woman in Her Prime: In the novel, Asogo is a game in which",
+      "options": [
+        "fathers narrate animal stories",
+        "boys abuse girls with music",
+        "girls sing songs of praise",
+        "mothers lure their babies to sleep"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Literature",
+      "question": "Based on Chimamanda Adichie's Purple Hibiscus: In the novel, one of the changes introduced into St. Agnes' church by Father is that",
+      "options": [
+        "there must be fasting every month",
+        "the Credo must be recited in Igbo",
+        "the Kyrie must be rendered only in Latin",
+        "everyone must take holy communion"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Literature",
+      "question": "Based on Chimamanda Adichie's Purple Hibiscus: Eugene Achike in the novel is portrayed as",
+      "options": [
+        "a soft and gentle husband",
+        "an uncompromising traditionalist",
+        "a fanatical Catholic adherent",
+        "a tough retired soldier"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Literature",
+      "question": "Based on Chimamanda Adichie's Purple Hibiscus: In the Achike family, the character who is central to the theme is",
+      "options": ["Kambili", "Mama", "Sisi", "Jaja"],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Literature",
+      "question": "Based on Ernest Hemingway's The Old Man and the Sea: In the novel, the type of fish caught by Santiago after days of effort is",
+      "options": ["shark", "tuna", "marlin", "geisha"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Literature",
+      "question": "Based on Ernest Hemingway's The Old Man and the Sea: The novel demonstrates the",
+      "options": [
+        "attempt to catch fish",
+        "desire to understand life",
+        "influence of the sea on man",
+        "struggle of man against defeat"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Literature",
+      "question": "Based on Ernest Hemingway's The Old Man and the Sea: In the novel, the attitude of the old man toward nature is quite",
+      "options": [
+        "cautious and sceptical",
+        "hostile and callous",
+        "careless and indifferent",
+        "warm and friendly"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Literature",
+      "question": "Based on Ernest Hemingway's The Old Man and the Sea: Santiago's second dream occurs",
+      "options": [
+        "the night before his fishing expedition",
+        "in his house",
+        "at the end of the book",
+        "when he sleeps on the boat for a few hours"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Literature",
+      "question": "Based on selected poems: The dominant image in Adeoti's Hard Lines is",
+      "options": ["auditory", "gustatory", "visual", "tactile"],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Literature",
+      "question": "Based on selected poems: The tone of Umeh's Ambassadors of Poverty can be described as",
+      "options": ["metaphorical", "sarcastic", "admonitory", "panegyrical"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Literature",
+      "question": "Based on selected poems: Owonibi's Homeless, not Hopeless, the persona explains that street beggars",
+      "options": [
+        "always worry about heaven",
+        "rarely sleep and dream",
+        "attend conferences in towns",
+        "are concerned with their daily needs"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Literature",
+      "question": "Based on selected poems: Cheney-Coker's Myopia is a",
+      "options": ["dirge", "lament", "sonnet", "ballad"],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Literature",
+      "question": "Based on selected poems: Jared Angira is an African poet from",
+      "options": ["Sierra Leone", "Kenya", "South Africa", "Ghana"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Literature",
+      "question": "Based on selected poems: The dominant technique used in Serenade is",
+      "options": ["metaphor", "simile", "oxymoron", "apostrophe"],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Literature",
+      "question": "Based on selected poems: The sun in Donne's The Sun Rising is depicted through the use of",
+      "options": ["invocation", "ellipsis", "enjambment", "apostrophe"],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Literature",
+      "question": "Based on selected poems: In Raleigh's The Soul's Errand, the soul is portrayed as a",
+      "options": [
+        "friend of suffering masses",
+        "fearless message-bearer",
+        "restorer of lost glory",
+        "messenger of hope and peace"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Literature",
+      "question": "Based on selected poems: The allusion in Hughes's The Negro Speaks of Rivers is mainly",
+      "options": ["biblical", "historical", "classical", "literary"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Literature",
+      "question": "Based on selected poems: Fletcher's Upon An Honest Man's Fortune encourages people to",
+      "options": [
+        "condemn soothsaying",
+        "move in the direction of God",
+        "accept soothsaying",
+        "accept life as it is"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: An action in a play that stimulates the audience to pity a character is",
+      "options": ["pathos", "parody", "pyrrhic", "props"],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Purgation of emotion, pity and fear is",
+      "options": ["epilogue", "exposition", "catharsis", "catastrophe"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A device in drama where a character speaks alone is",
+      "options": ["apostrophe", "dialogue", "soliloquy", "aside"],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A plot in a literary work is about",
+      "options": [
+        "resolution of conflicts",
+        "law of poetic justice",
+        "character delineation",
+        "causal arrangement of events"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Tone and mood of a poem refer to",
+      "options": ["setting", "space", "locale", "atmosphere"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A funny incident within a serious situation is",
+      "options": ["tragicomedy", "tragic hero", "comedy", "comic relief"],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: In literature, a flat character can be described as one who",
+      "options": [
+        "dies abruptly",
+        "achieves greatness",
+        "is undeveloped",
+        "undergoes changes"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Dramatis personae in a play refers to",
+      "options": ["cast list", "protagonist and antagonist", "list of characters", "order of appearance"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: The speech made at the end of a dramatic performance is generally called",
+      "options": ["a dirge", "a monologue", "a prologue", "an epilogue"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Which of the following is central to narrative fiction?",
+      "options": ["Objectivity", "Subjectivity", "Verisimilitude", "Dialogue"],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'He put himself in uniform, made one for his five year-old son, and marched with the infant from dawn till noon every market day, on the main road singing 'Kayiwawa beturi...' The persona in the excerpt above is portrayed as",
+      "options": ["energetic", "a policeman", "a soldier", "abnormal"],
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'He is a faithful liar.' The above is an example of",
+      "options": ["epigram", "oxymoron", "euphemism", "antithesis"],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Fights by the book of arithmetic.' The figure of speech in the line above is",
+      "options": ["hyperbole", "euphemism", "litotes", "innuendo"],
+      "answer": "D"
+    },
+    {
+      "id": 44,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'And when you trudge on one horny pads Gullied like the soles of modern shoes Pads that even jiggers cannot conquer.' Horny pads in the lines above is a reference to a",
+      "options": ["policeman", "madman", "pauper", "soldier"],
+      "answer": "C"
+    },
+    {
+      "id": 45,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Lift not the painted veil which those who live call life: though unreal shapes be pictured there, And it but mimic all we would believe With colours idly spread behind, lurk fear.' P.B Shelley: Sonnet. The stanza above is an example of a",
+      "options": ["quatrain", "sonnet", "couplet", "sestet"],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'I wonder how long, you awful parasites, shall share with me this little bed, And awake me, from my sweet dreams be lost, sucking blood from my poor head...' By Mbure: To a Bed-Bug. The lines are an example of a",
+      "options": ["limerick", "lampoon", "light verse", "light opera"],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: The poet persona expresses dismay about",
+      "options": ["bat", "cockroaches", "grasshoppers", "bed-bugs"],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: The most dominant figure of speech in the excerpt is",
+      "options": ["metaphor", "simile", "personification", "hyperbole"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'You Your head is like a drum that is beaten for spirits. You Your ears are like the fans used for blowing fire.' The lines above are a good example of",
+      "options": ["caricature", "ridicule", "satire", "lampoon"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'This thing you are doing is too heavy for you, he said. I went to school only a little but I have killed many many more years in this world than you have.' G. Okara: The Voice. It can be inferred from the passage above that the",
+      "options": [
+        "listener is wise",
+        "speaker is a porter",
+        "listener is more experienced",
+        "speaker is more experienced"
+      ],
+      "answer": "D"
+    }
+  ]
+}

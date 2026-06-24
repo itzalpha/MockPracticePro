@@ -1,0 +1,512 @@
+{
+  "quizId": "jamb_economics_2016",
+  "year": 2016,
+  "title": "2016 JAMB Economics Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Economics",
+      "question": "A country embarks on deficit financing in order to",
+      "options": [
+        "reduce aggregate demand",
+        "increase revenue",
+        "stimulate investment",
+        "curb inflation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Economics",
+      "question": "The money market provides business firms with the avenue to",
+      "options": [
+        "purchase goods and services",
+        "purchase capital equipment's",
+        "obtain short-term funds",
+        "obtain long-term funds"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Economics",
+      "question": "The optimum level of output for pure monopolist occurs where",
+      "options": ["P is highest", "P = AC", "P = MC", "MR = MC"],
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "category": "Economics",
+      "question": "According to the demographic transition theory, Africa can be said to be at stage",
+      "options": ["2 and 3", "3 only", "2 only", "1 and 3"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Economics",
+      "question": "The Economic Community of West African States (ECOWAS) is an example of",
+      "options": [
+        "globalization",
+        "regional marketing board",
+        "economic integration",
+        "economic union"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Economics",
+      "question": "Given: 32, 18, 24, 17, 16, 32, 28, 68, 71 and 15, the mode of the distribution is",
+      "options": ["71", "56", "32", "15"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Economics",
+      "question": "The major determinant of income elasticity of demand is",
+      "options": [
+        "government policy",
+        "the availability of substitutes",
+        "the price of the good",
+        "the level of consumer's income"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Economics",
+      "question": "Given: 2, 4, 6, 8, 4 and 6, the absolute mean deviation is",
+      "options": ["6.00", "1.67", "30.00", "0.60"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Economics",
+      "question": "The precautionary demand for money is determined by",
+      "options": [
+        "the level of savings",
+        "the rate of interest",
+        "general price level",
+        "the level of income"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Economics",
+      "question": "If the output of a firm experiencing economies of scale increases, the average cost would",
+      "options": ["be at minimum", "rise", "be at maximum", "fall"],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Economics",
+      "question": "The demand curve for a normal good is negatively sloped because",
+      "options": [
+        "price is an incentive to producers",
+        "price is an incentive to consumers",
+        "demand always exceeds supply",
+        "price and quantity move in the same direction"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Economics",
+      "question": "The average total cost when 20 units are produced is",
+      "options": ["₦45.30kg", "₦50.00kg", "₦47.50kg", "₦5.00kg"],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Economics",
+      "question": "The major role of multinational companies in the Nigerian petroleum industry is",
+      "options": [
+        "oil marketing only",
+        "oil marketing and prospecting",
+        "establishment of refineries",
+        "oil prospecting only"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Economics",
+      "question": "Life insurance companies contribute to economic development by holding a part of their assets in",
+      "options": [
+        "long-term financial instruments",
+        "equipment",
+        "cash and near money",
+        "money-market instruments"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Economics",
+      "question": "The wage rate is mostly related to",
+      "options": [
+        "marginal productivity of labour",
+        "average productivity of labour",
+        "marginal efficiency of investment",
+        "total productivity of Labour"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Economics",
+      "question": "The choice of how to produce in a command economy is determined by",
+      "options": ["consumers", "government", "industries", "labour unions"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Economics",
+      "question": "The co-efficient of price elasticity of supply is",
+      "options": [
+        "% change in supply / % change in price",
+        "% change in quantity supplied / % change in price",
+        "% change in quantity supplied / % change in income",
+        "% change in quantity demanded / % change in income"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Economics",
+      "question": "A change in supply of a commodity is due to a change in the",
+      "options": [
+        "price of the commodity",
+        "cost of production",
+        "price of substitute",
+        "population growth rate"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Economics",
+      "question": "In a limited liability company, the greatest risk is borne by the",
+      "options": [
+        "preference shareholders",
+        "debentures shareholders",
+        "ordinary shareholders",
+        "board of directors"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Economics",
+      "question": "A market characterized by absence of close substitutes of goods and services is an example of",
+      "options": ["a monopoly", "an oligopoly", "a perfect competition", "a monopolistic competition"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Economics",
+      "question": "An inflation that co-exists with high rate of unemployment is",
+      "options": ["hyperinflation", "cost-push inflation", "stagflation", "demand-pull inflation"],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Economics",
+      "question": "The growth and development of small and medium scale enterprises in Nigeria is hampered by",
+      "options": [
+        "poor regulatory framework",
+        "poor access to credit facilities",
+        "poor management",
+        "the small size of the market"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Economics",
+      "question": "A major determinant of demand is",
+      "options": [
+        "incentives to workers",
+        "level of technology",
+        "population",
+        "cost of production"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Economics",
+      "question": "Which of the following can be used to measure the Gross National Product",
+      "options": [
+        "C+I+G-F(X+M)",
+        "C+I+G+(X-M)",
+        "C+I+G+X",
+        "C+I+G"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Economics",
+      "question": "Find the median of the following set of data 35, 10, 14, 38, 15, 18, 22, 30 and 28.",
+      "options": ["10", "22", "38", "35"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Economics",
+      "question": "Table: Unit of output 1(13), 2(43), 3(123), 4(243), 5(353), 6(483), 7(563), 8(663). Total output in Kg. From the table above, determine the average product of the 5th unit of capital",
+      "options": ["310.5", "176.5", "70.6", "62.0"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Economics",
+      "question": "The problem of what to produce is determined by",
+      "options": [
+        "consumption pattern",
+        "the distribution pattern",
+        "the state of technology",
+        "the volume of production"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Economics",
+      "question": "The main function NNPC is to",
+      "options": [
+        "develop the oil producing areas",
+        "oversee the development of the oil sector",
+        "ensure regular supply of products",
+        "fix the prices of petroleum products"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Economics",
+      "question": "A major feature of an underdeveloped economy is",
+      "options": [
+        "low rate of population growth",
+        "excess capacity utilization",
+        "low level of unemployment",
+        "low level of standard living"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Economics",
+      "question": "A tax on land will ultimately fall",
+      "options": [
+        "partly on agents and users",
+        "partly on users and owners",
+        "entirely on owners",
+        "entirely on users"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Economics",
+      "question": "The deregulation on the petroleum sector in Nigeria will bring about",
+      "options": [
+        "efficiency in pricing and distribution of the products",
+        "fixing appropriate production quotas",
+        "an end to the importation of fuel",
+        "an end to foreign firms' dominance"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Economics",
+      "question": "One of the ways of correcting a deficit balance of payments is to",
+      "options": [
+        "devalue a country's currency",
+        "predenominate a country's currency",
+        "reduce imports",
+        "reduce exports"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Economics",
+      "question": "A nation's net export is negative when her",
+      "options": [
+        "export is adjusted upwards",
+        "external reserves deplete",
+        "depreciation exceeds investments",
+        "imports exceeds exports"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Economics",
+      "question": "Given: Qd = 30 — 3P and Qs = 9P — 15, determine the equilibrium price",
+      "options": ["₦12.00", "₦3.75", "₦2.80", "₦3.00"],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Economics",
+      "question": "The problem of economic development in Nigeria is that of",
+      "options": [
+        "poor weather conditions",
+        "overpopulation",
+        "surplus skilled manpower",
+        "inadequate infrastructure"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Economics",
+      "question": "The combination of two commodities that yield the same level of satisfaction is illustrated by",
+      "options": [
+        "a budget line",
+        "an isocost curve",
+        "a production possibility curve",
+        "an indifference curve"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Economics",
+      "question": "The demand for inferior goods is inversely related to change in",
+      "options": ["income", "price", "supply", "taste"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Economics",
+      "question": "The minimum number of shareholders for partnership is",
+      "options": ["7", "4", "2", "3"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Economics",
+      "question": "When diminishing returns sets in, the total variable cost begins to",
+      "options": [
+        "rise at an increasing rate",
+        "fall at a decreasing rate",
+        "rise at a decreasing rate",
+        "fall at an increasing rate"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Economics",
+      "question": "Table: Unit of output 1(13), 2(43), 3(123), 4(243), 5(353), 6(483), 7(563), 8(663). Total output in Kg. From the table above, the marginal product of the 7th Unit of Capital is",
+      "options": ["80kg", "100kg", "310kg", "173kg"],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Economics",
+      "question": "Given: 32, 18, 24, 17, 16, 32, 28, 68, 71 and 15, what is the range?",
+      "options": ["26", "32", "56", "68"],
+      "answer": "C"
+    },
+    {
+      "id": 42,
+      "category": "Economics",
+      "question": "From the diagram above, the consumer is at equilibrium at point",
+      "options": ["G", "F", "K", "M"],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Economics",
+      "question": "If P = 1/4 (Qs + 30), what is the quantity supplied at ₦18?",
+      "options": ["64.5", "42.0", "2.4", "30.0"],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Economics",
+      "question": "When a consumer is at equilibrium, The MRS x is equal to the",
+      "options": [
+        "product of the two prices",
+        "sum of the two prices",
+        "ratio of the two prices",
+        "difference of the two prices"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 45,
+      "category": "Economics",
+      "question": "One of the major factors militating against industrialization in Nigeria is",
+      "options": [
+        "low level of foreign investment",
+        "frequent break-down of equipment",
+        "inadequacy of infrastructural facilities",
+        "government participation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Economics",
+      "question": "One of the factors that is considered in the location of a cement industry is nearness to",
+      "options": ["market", "raw materials", "infrastructural facilitates", "skilled manpower"],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "category": "Economics",
+      "question": "A problem facing the development of the Nigerian Petroleum industry in Nigeria is",
+      "options": [
+        "persistent gas flaring",
+        "instability in demand for the products",
+        "dominance of multinationals",
+        "declining oil reserves"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Economics",
+      "question": "At full employment level, a contractionary monetary policy will Lead to a",
+      "options": [
+        "rise in aggregate supply",
+        "rise in aggregate demand",
+        "rise in level of inflation rate",
+        "fall in the level of inflation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 49,
+      "category": "Economics",
+      "question": "A country where the available population is unable to guarantee efficient utilization of available resources is experiencing",
+      "options": [
+        "under population",
+        "over-population",
+        "high population density",
+        "optimum population"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Economics",
+      "question": "One of the causes of instability in farmers' income is",
+      "options": [
+        "high level of illiteracy",
+        "unfriendly land tenure",
+        "unfavourable weather condition",
+        "poor management of extension services"
+      ],
+      "answer": "C"
+    }
+  ]
+}

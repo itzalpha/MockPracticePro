@@ -1,0 +1,448 @@
+{
+  "quizId": "jamb_commerce_2014",
+  "title": "JAMB Commerce 2014",
+   
+"questions": [
+    {
+      "id": 1,
+      "category": "Commerce",
+      "question": "Which paper type of commerce is given to you?",
+      "options": ["Type F", "Type E", "Type L", "Type S"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Commerce",
+      "question": "Cooperation and friendliness are enhanced among nations through necessitated by",
+      "options": ["tourism", "commerce", "agriculture interdependence", "socio-cultural activities"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Commerce",
+      "question": "One of the products of an extractive industry is",
+      "options": ["an airplane", "an iron ore", "a shoe", "a textile material"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Commerce",
+      "question": "The payment for direct service is usually made by the",
+      "options": ["local authority", "community", "government", "individual"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Commerce",
+      "question": "An important feature of land is that it",
+      "options": [
+        "has an elastic supply",
+        "is an active factor of production",
+        "is heterogeneous in nature",
+        "is subject to returns to scale"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Commerce",
+      "question": "One of the major determinants of the volume of production is",
+      "options": [
+        "the market size",
+        "the availability of banks",
+        "sex distribution",
+        "government policy"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Commerce",
+      "question": "Mrs. Jones who lives in the riverine community of Rivers State makes her living through crabbing and fishing. This type of occupation she is in is",
+      "options": ["commercial", "manufacturing", "service", "extractive"],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Commerce",
+      "question": "To eliminate middlemen, there should be a retail outlet such as",
+      "options": [
+        "producer co-operative",
+        "consumer co-operative",
+        "multiple shop",
+        "departmental store"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Commerce",
+      "question": "The document issued by a port authority for goods deposited is a",
+      "options": ["bill of lading", "bill of sight", "consular invoice", "warehouse warrant"],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Commerce",
+      "question": "The document submitted to the customs authority when full description of imported goods is not provided is",
+      "options": ["a bill of sight", "an invoice", "an indent", "a bill of entry"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Commerce",
+      "question": "The role of customs and exercise authority includes the",
+      "options": [
+        "control of the flow of goods in and out of the country",
+        "control of security agents within and out of the borders",
+        "provision of dockyards for ship repairs and maintenance",
+        "provision of transport system to facilitate imports and exports"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Commerce",
+      "question": "A document recording the transactions of an organization with its customer for a specified period which normally shows the indebtedness of one to the other is a",
+      "options": [
+        "statement of account",
+        "consular invoice",
+        "proforma invoice",
+        "statement of affairs"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Commerce",
+      "question": "In response to an inquiry from a customer, a wholesaler is expected to send back",
+      "options": ["a consignment note", "an order", "a quotation", "an advice note"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Commerce",
+      "question": "A carton of noodles valued at ₦2,000 was invoiced at ₦200 only. The accounting procedure to correct this error is to issue",
+      "options": [
+        "an invoice for ₦200",
+        "a debit note for ₦2,000",
+        "a credit note for ₦1,800",
+        "a debit note for ₦1,800"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Commerce",
+      "question": "Tourists with no fixed address in a town may receive their letters from post office through a",
+      "options": ["poste restante", "parcel post", "private mail bag", "recorded delivery"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Commerce",
+      "question": "Endowment policy in insurance business is an aspect of",
+      "options": [
+        "accident insurance policy",
+        "fidelity guarantee insurance policy",
+        "motor vehicle insurance policy",
+        "life assurance policy"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Commerce",
+      "question": "Insurance against burglary is an example of",
+      "options": [
+        "indemnity insurance",
+        "fidelity guarantee insurance",
+        "non-insurable risk",
+        "non-indemnity insurance"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Commerce",
+      "question": "The principle which requires the insurance company to disclose to the proposer all material facts of the risk to be covered is",
+      "options": ["subrogation", "proximate cause", "uberrimae fidei", "contribution"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Commerce",
+      "question": "The insurance principle that allows an insurance company to take over the rights of the insured once he has been compensated is",
+      "options": ["indemnity", "proximate cause", "utmost good faith", "subrogation"],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Commerce",
+      "question": "A trader who experienced loss through fire can be restored by",
+      "options": ["an insurance company", "a trade association", "the bank", "an advertising agency"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Commerce",
+      "question": "The distribution of petroleum products in Nigeria is through",
+      "options": ["rail", "road", "sea", "air"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Commerce",
+      "question": "The deliberate effort geared towards discarding some cargoes in order to lighten the vessel is",
+      "options": ["caveat emptor", "uberrimae fidei", "demurrage", "jettison"],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Commerce",
+      "question": "The major aim of establishing a public corporation is to",
+      "options": [
+        "establish a monopoly",
+        "provide essential services",
+        "provide employment opportunities",
+        "encourage specialization"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Commerce",
+      "question": "The coming together of a manufacturing business with a firm that markets its products is",
+      "options": ["backward integration", "a consortium", "forward integration", "a syndicate"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Commerce",
+      "question": "An association of voluntary organizations that work together for a common aim while retaining their independence is a",
+      "options": ["syndicate", "merger", "cartel", "consortium"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Commerce",
+      "question": "The document that explains the types of shares available for sale to the public is",
+      "options": ["a prospectus", "an invoice", "an open indent", "a closed indent"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Commerce",
+      "question": "Which of the following attracts only interest but leaves the capital unpaid?",
+      "options": [
+        "a long-term loan",
+        "a development bond",
+        "a redeemable bond",
+        "an irredeemable bond"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Commerce",
+      "question": "A loan to a customer with a cheque account at a bank in which the account is allowed to go into debit is",
+      "options": ["overdraft", "advance", "interest", "commission"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Commerce",
+      "question": "Part payments made on allotted shares by subscribers is usually the",
+      "options": [
+        "subscribed capital",
+        "authorized capital",
+        "issued capital",
+        "called-up capital"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Commerce",
+      "question": "The net profit is the excess of gross profit and sources of income over all the expenses. This implies that net profit is",
+      "options": [
+        "the difference between gross profit and trade expenses",
+        "the difference between gross profit and net sales",
+        "sales less cost of sales including sales returns",
+        "opening stock add purchases less closing stock"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Commerce",
+      "question": "A form of money with face value which is greater than the value of the metal content is",
+      "options": ["legal tender", "bank notes", "token money", "commodity money"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Commerce",
+      "question": "An agent who transacts business with the broker in the stock exchange is a",
+      "options": ["stag", "bull", "del credere", "jobber"],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Commerce",
+      "question": "A document sent by a broker to his client to confirm a purchase or sale made on his behalf is",
+      "options": ["delivery note", "consignment note", "transfer form", "contract note"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Commerce",
+      "question": "Cum div differs from ex div in that, the later",
+      "options": [
+        "entitles the purchaser to receive a company's current dividend",
+        "entitles the vendor to receive a company's current dividend",
+        "confirms a purchase or sale made on behalf of a shareholder",
+        "is a document used to transfer ownership of shares"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Commerce",
+      "question": "The payment made by a speculator to the buyer when he is unable to deliver stocks on the agreed date is",
+      "options": ["arbitrage", "franco", "contango", "backwardation"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Commerce",
+      "question": "Which of the following regulates and controls the activities in the Nigerian Stock Exchange?",
+      "options": ["BPE", "SEC", "NDIC", "CBN"],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Commerce",
+      "question": "The principle of management that emphasizes on the number of subordinates under the direct supervision of a manager is",
+      "options": ["span of control", "unity of command", "scalar chain", "unity of direction"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Commerce",
+      "question": "Marketing differs from selling in that, the latter only creates",
+      "options": ["possession utility", "marginal utility", "form utility", "place utility"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Commerce",
+      "question": "A business that focuses attention on the quality of the goods produced by precisely knowing what the consumers desire is said to be operating the",
+      "options": ["product mix", "promotion mix", "marketing concept", "product orientation"],
+      "answer": "C"
+    },
+    {
+      "id": 40,
+      "category": "Commerce",
+      "question": "The psychological and physical satisfaction a customer derives from the purchase of goods and services is",
+      "options": ["price mix", "product mix", "marketing mix", "promotion mix"],
+      "answer": "B"
+    },
+    {
+      "id": 41,
+      "category": "Commerce",
+      "question": "Which of the following aspects of marketing stimulates buying by providing free gifts?",
+      "options": ["personal selling", "sales promotion", "advertising", "publicity"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Commerce",
+      "question": "Which of the following is used as pricing policy?",
+      "options": ["labelling", "packaging", "market selection", "market skimming"],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Commerce",
+      "question": "Mr. Taiwo entered into a contract to let a car to Mr. Bunmi for his wedding for two days. However, the car had an accident before the first day. Mr. Bunmi attempted to claim damages but failed. This implies the contract was terminated by",
+      "options": ["bankruptcy", "frustration", "breach", "lapse of time"],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Commerce",
+      "question": "Hire purchase is advantageous to the seller in that",
+      "options": [
+        "it elevates his living standard",
+        "his turnover will increase",
+        "people pay instalmentally",
+        "it enhances high level of patronage"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "category": "Commerce",
+      "question": "The difference between a factor and a broker is that the former",
+      "options": [
+        "is licensed to sell goods on auction",
+        "has a lien on the goods he possesses",
+        "is not in possession of the goods",
+        "cannot sell in his own name"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 46,
+      "category": "Commerce",
+      "question": "A contract which is devoid of legal effect is",
+      "options": ["void contract", "unenforceable contract", "voidable contract", "valid contract"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Commerce",
+      "question": "The three functional units of a modern computer are",
+      "options": [
+        "input, processor and output units",
+        "processor, FORTRAN and output units",
+        "black box, output and input units",
+        "basic, COBOL and output units"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Commerce",
+      "question": "Which of the following computers can be used in weather forecast?",
+      "options": ["Hybrid computer", "Digital computer", "Mainframe computer", "Analog computer"],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Commerce",
+      "question": "A Digital Versatile Disk is an example of a",
+      "options": [
+        "transmission control protocol",
+        "microprocessor",
+        "file transfer protocol",
+        "computer storage device"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 50,
+      "category": "Commerce",
+      "question": "The social responsibility factor of an organization is geared towards",
+      "options": [
+        "contributing to the sustenance and development of its host community",
+        "operating without disrupting the very essence of the environment",
+        "tackling the socio-economic problems of the state",
+        "meeting the needs and demands of the shareholders"
+      ],
+      "answer": "A"
+    }
+  ]
+
+}

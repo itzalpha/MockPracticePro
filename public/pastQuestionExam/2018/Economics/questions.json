@@ -1,0 +1,407 @@
+{
+  "quizId": "jamb_economics_2018",
+  "year": 2018,
+  "title": "2018 JAMB Economics Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Economics",
+      "question": "Occupational distribution of population is mainly influenced by",
+      "options": [
+        "economic factors",
+        "religious factors",
+        "geographical factors",
+        "social factors"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Economics",
+      "question": "The reward for capital is",
+      "options": ["interest", "rent", "risk", "premium"],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Economics",
+      "question": "The reduction in the value of a country's currency in relation to the value of the currencies of other nations is known as",
+      "options": ["deflation", "inflation", "devaluation", "revaluation"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Economics",
+      "question": "Mortgage banks give loans to investors on a long-term basis to",
+      "options": [
+        "finance agriculture",
+        "establish banks",
+        "acquire machinery",
+        "build houses"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Economics",
+      "question": "In a capitalist economy, factors of production are owned and controlled by the",
+      "options": ["citizens", "businessmen", "government", "foreigners"],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Economics",
+      "question": "The establishment of industries in rural areas will help to reduce",
+      "options": [
+        "urban-rural migration",
+        "rural-urban migration",
+        "rural-rural migration",
+        "urban-urban migration"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Economics",
+      "question": "International trade is an application of the principle of",
+      "options": [
+        "industrial production",
+        "mass production",
+        "regional production",
+        "comparative cost advantage"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Economics",
+      "question": "The number of people who are qualified to work and who offer themselves for employment is called",
+      "options": [
+        "migrant labour",
+        "working population",
+        "labour turnover",
+        "mobility of labour"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Economics",
+      "question": "Which of the following is an advantage of localisation of industry?",
+      "options": [
+        "Development of subsidiary firms",
+        "creation of parallel markets",
+        "Development of slums",
+        "Attraction of foreign capital"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Economics",
+      "question": "The Economic Community of West African States (ECOWAS) has been slow in achieving its objectives because of",
+      "options": [
+        "the activities of multinationals",
+        "inadequate personnel at the secretariat",
+        "political instability",
+        "inadequate international support"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Economics",
+      "question": "Joint ventures are partnership involving",
+      "options": [
+        "the poor and the rich",
+        "employers and workers",
+        "government and private investors",
+        "multinationals and individuals"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Economics",
+      "question": "In which of the following business units are the owners mostly the customers?",
+      "options": [
+        "co-operatives",
+        "limited liability companies",
+        "partnership",
+        "public corporations"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Economics",
+      "question": "The formula (index of export prices / index of import prices) × 100, is used to measure the",
+      "options": [
+        "volume of trade between countries",
+        "direction of international trade",
+        "commodity terms of trade",
+        "volume of imports"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Economics",
+      "question": "Use the table: Products Coffee and Cocoa. Ghana: 8 tonnes coffee, 7 tonnes cocoa. Sierra Leone: 2 tonnes coffee, 9 tonnes cocoa. If specialisation should take place, then",
+      "options": [
+        "Ghana should produce coffee and cocoa",
+        "Ghana would benefit by producing cocoa only",
+        "Sierra Leone should not produce any of the products",
+        "Sierra Leone should produce cocoa and Ghana coffee"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Economics",
+      "question": "Which of the following is an invisible item?",
+      "options": [
+        "Petroleum services",
+        "Processed rice",
+        "Processed milk",
+        "Banking services"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Economics",
+      "question": "The full meaning of OPEC is",
+      "options": [
+        "Oil and Petroleum Exporting Countries",
+        "Original Petroleum Exporting Countries",
+        "Organisation of Petrol Exporting Countries",
+        "Organisation of Petroleum Exporting Countries"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Economics",
+      "question": "The main concern of economists is to",
+      "options": [
+        "control the growth of population",
+        "redistribute income between the rich and the poor",
+        "satisfy all human wants",
+        "allocate scarce resources to satisfy human wants"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 18,
+      "category": "Economics",
+      "question": "Productive resources can also be called",
+      "options": [
+        "principles of production",
+        "factors of production",
+        "items of production",
+        "labour and materials resources"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Economics",
+      "question": "The study of Economics becomes necessary because of the",
+      "options": [
+        "large population size of the world",
+        "scarcity of resources",
+        "opportunity cost of goods and services",
+        "need to satisfy every desire of man"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Economics",
+      "question": "The type of demand that exists between torchlight and battery is",
+      "options": [
+        "competitive demand",
+        "complementary demand",
+        "composite demand",
+        "independent demand"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Economics",
+      "question": "The population density of a town made up of 50 square kilometre land area and 100 million people is",
+      "options": [
+        "50,000 people per square kilometre",
+        "0.2 million people per square kilometre",
+        "0.5 million people per square kilometre",
+        "2 million people per square kilometre"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Economics",
+      "question": "Table: X values 2(2), 3(5), 4(2), 5(1). From the table, the mean of the distribution is",
+      "options": ["2.2", "2.5", "3.2", "4.5"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Economics",
+      "question": "What is the median of the distribution?",
+      "options": ["5", "4", "3", "2"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Economics",
+      "question": "Human wants are insatiable because wants are",
+      "options": [
+        "limited while means are scarce",
+        "unlimited and means are also unlimited",
+        "limited and means are also limited",
+        "unlimited while means are scarce"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Economics",
+      "question": "If the budget of the country was $7,200.00, how much is allocated to education",
+      "options": ["$2,400.00", "$2,000.00", "$200.00", "$1,000.00"],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Economics",
+      "question": "What is the ratio of expenditure on health to Agriculture?",
+      "options": ["2:3", "3:4", "4:3", "5:4"],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Economics",
+      "question": "Which of the following items is not an example of circulating capital?",
+      "options": ["Raw material", "Money", "Fuel", "Machinery"],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Economics",
+      "question": "The principle of comparative cost advantage was propounded by",
+      "options": ["David Ricardo", "Alfred Marshall", "J.S. Mill", "Adam Smith"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Economics",
+      "question": "The rate at which a country's exports is exchanged for her imports is",
+      "options": [
+        "trade balance",
+        "balance of payments",
+        "terms of trade",
+        "balance of currency account"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Economics",
+      "question": "Efficiency of labour in a country is determined by the following except the",
+      "options": [
+        "social attitude to work",
+        "education and training",
+        "total population",
+        "working conditions of workers"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Economics",
+      "question": "The diagram below represents a production function. At which of the points does diminishing returns set in?",
+      "options": ["R", "S", "T", "V"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Economics",
+      "question": "Taxes and government expenditures are instruments of",
+      "options": ["monetary policy", "tax policy", "economic policy", "fiscal policy"],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Economics",
+      "question": "A situation in which a commodity is sold abroad below its cost of production in the home country is known as",
+      "options": ["dumping", "counter trade", "bilateral trade", "trade liberalisation"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Economics",
+      "question": "The Family Support Programme in Nigeria essentially focuses on",
+      "options": [
+        "the generation of employment",
+        "the alleviation of poverty",
+        "agricultural and industrial development",
+        "economic emancipation of women"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Economics",
+      "question": "The Economic Commission for Africa was set up by the",
+      "options": ["UNO", "ECOWAS", "OAU", "IMF"],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Economics",
+      "question": "If the pass mark was 40, how many students passed the examination?",
+      "options": ["100", "120", "160", "200"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Economics",
+      "question": "How many students took the examination?",
+      "options": ["280", "240", "200", "80"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Economics",
+      "question": "Utility is the satisfaction derived from",
+      "options": ["production", "distribution", "consumption", "demand"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Economics",
+      "question": "When a union is composed of workers with the same skill it is called",
+      "options": [
+        "an industrial union",
+        "a workers' union",
+        "a craft union",
+        "a technical union"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Economics",
+      "question": "The major objective of a revenue allocation formula in a country is to",
+      "options": [
+        "share revenue between the public and private sectors",
+        "ensure the financial viability of the country",
+        "share revenue between the different tiers of government",
+        "divert revenue from areas of surplus to areas of needs"
+      ],
+      "answer": "C"
+    }
+  ]
+}

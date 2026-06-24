@@ -1,0 +1,437 @@
+{
+  "quizId": "jamb_literature_2012",
+  "year": 2012,
+  "title": "2012 JAMB Literature Questions - Paper Type RED",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Literature",
+      "question": "Which Question Paper Type of Literature-in-English as indicated above is given to you?",
+      "options": ["Type Green", "Type Purple", "Type Red", "Type Yellow"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: Who is the paternal aunt to Aaron and Maanan?",
+      "options": ["Mrs Bonu", "Hannah", "Fosuwa", "Adwao"],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: From the play, George is a",
+      "options": ["laboratory assistant", "pharmacist", "nurse", "medical doctor"],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: 'If you touch me, I shall smash your face with this bottle.' The statement is made by",
+      "options": ["Maanan to lawyer B", "Maanan to Mrs Bonu", "James to Awere", "Awere to Aaron"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: The issue at stake is that",
+      "options": [
+        "Maanan is trying to compromise",
+        "Lawyer B is trying to kiss Maanan",
+        "James sees Awere as a bad influence",
+        "Mrs Bonu is taunting Maanan for loving her husband"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: 'From forth the fatal loins of these two foes A pair of star-crossed lovers take their life...' The lines above suggest that the tragedy in the play",
+      "options": [
+        "could have been averted",
+        "is predestined",
+        "is brought on by enmity",
+        "brought misfortune on the lovers"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: 'O she doth teach the torches to burn bright! It seems she hangs upon the cheek of night A rich jewel in an Ethiop's ear.' From the lines above, Juliet's beauty is presented",
+      "options": [
+        "in contrast to the dark night",
+        "as a source of envy to all",
+        "in terms of riches",
+        "as being outstanding"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: 'The all-seeing sun, Ne'er saw match since first the world begun.' The lines above were spoken by",
+      "options": [
+        "Count Paris in praise of Juliet",
+        "Romeo in praise of Juliet",
+        "Romeo in praise of Rosaline",
+        "Lady Capulet in praise of Rosaline"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: The major role of Mercutio in the play is to",
+      "options": [
+        "serve as a contrast to Romeo",
+        "aid and abet Romeo's passion",
+        "annoy Tybalt",
+        "accompany Romeo to Friar Lawrence"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: The play shares the feature of classical tragedy through the use of",
+      "options": ["violence on stage", "chorus", "comic relief", "flashback"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Literature",
+      "question": "Based on Ferdinand Oyono's The Old Man and the Medal: 'Meka, kneeling down in his usual fashion with his behind up in the air. Kelara knelt down beside him. Amalia and her husband knelt down as well.' The actions of Meka, Kelara, Amalia and her husband signify",
+      "options": ["parade", "dance", "prayer", "celebration"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Literature",
+      "question": "Based on Ferdinand Oyono's The Old Man and the Medal: 'He had knocked his toes against so many things that he had no toenails anymore and the yaws he had suffered from his youth had twisted his toes up so that they pointed to the sky.' The description above is in reference to the foot of",
+      "options": ["Kelara", "Meka", "Egamba", "Mvondo"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Literature",
+      "question": "Based on Ferdinand Oyono's The Old Man and the Medal: 'They said their prayers in a monotonous sing-song, kneeling on their bamboo bed like camels waiting to be loaded.' The dominant figure of speech in the excerpt above is",
+      "options": ["rhetorical question", "simile", "metaphor", "mixed metaphor"],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Literature",
+      "question": "Based on Buchi Emecheta's The Joy of Motherhood: As a symbol of material success and fulfilment, Ibuzza community places a lot of importance on",
+      "options": ["childbirth", "wealth", "male child", "female child"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Literature",
+      "question": "Based on Buchi Emecheta's The Joy of Motherhood: Ona on her dying bed appeals to Agbadi to",
+      "options": [
+        "give her a befitting burial",
+        "take good care of her children",
+        "take another wife",
+        "allow Nnu Ego marry a man of her choice"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Literature",
+      "question": "Based on Buchi Emecheta's The Joy of Motherhood: The little money Nnaife makes after returning from Fernando Po is used for",
+      "options": [
+        "expanding Nnu Ego's business",
+        "taking care of his family",
+        "sending his children to school",
+        "getting more wives"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-Four: The novel is mainly classified as a",
+      "options": ["metaphor", "hyperbole", "satire", "dystopian fiction"],
+      "answer": "D"
+    },
+    {
+      "id": 18,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-Four: Winston writes that the hope of the country lies on the",
+      "options": ["ministry of truth", "proles", "party", "children"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-Four: In the novel, two minutes hate is a programme designed for",
+      "options": ["parents", "thought police", "the community", "children"],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-Four: To drop his philosophy of life and imbibe the tenets of the party, Winston is subjected to all forms of torture and inhuman treatment by",
+      "options": ["O'Brien", "thought police", "Big Brother", "Goldstein"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Literature",
+      "question": "Based on selected poems: The movement in Adeoti's Naked Soles is characterized by",
+      "options": [
+        "hope and agreement",
+        "pricks and tears",
+        "freedom and self-determination",
+        "disappointment and disarray"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Literature",
+      "question": "Based on selected poems: One of the dominant themes in Rubadiri's An African Thunderstorm is the",
+      "options": [
+        "relationship between man and woman",
+        "activities of man during rainy seasons",
+        "effect of rain on women and children",
+        "problem of climate change"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Literature",
+      "question": "Based on selected poems: In Kunene's A Heritage of Liberation, the weapons are to be preserved for the generation yet unborn by the",
+      "options": ["gods", "elders", "people", "government"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Literature",
+      "question": "Based on selected poems: Give Me The Minstrel's Seat ends on a clarion call for",
+      "options": ["freedom", "peace", "rectitude", "commitment"],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Literature",
+      "question": "Based on selected poems: '...the youthful hue/sits on thy skin like a morning dew...' The excerpt above from Marvell's To His Coy Mistress is an example of",
+      "options": ["simile", "anaphora", "paradox", "onomatopoeia"],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Literature",
+      "question": "Based on selected poems: In Lawrence's Bat, the poet compares bats with",
+      "options": ["sparrows", "swans", "swallows", "crows"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Literature",
+      "question": "Based on selected poems: Eliot's The Journey of the Magi could be said to examine the issues of",
+      "options": [
+        "three trees on the low sky",
+        "empty wine-skins",
+        "spiritual rebirth",
+        "holy pilgrimage"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Literature",
+      "question": "Based on selected poems: 'We would be believing we dreamt it.' The figure of speech in the line above from Acquah's In the Navel of the Soul is",
+      "options": ["apostrophe", "assonance", "antithesis", "alliteration"],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Literature",
+      "question": "Based on selected poems: The casualties in Launko's End of the War are",
+      "options": ["women", "children", "men", "soldiers"],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Literature",
+      "question": "Based on selected poems: The theme of Cope's Sonnet VII is",
+      "options": ["art of poetry", "adventure", "contempt for literature", "isolation"],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A literary work in which the characters and events are used as symbols is known as",
+      "options": ["characterization", "allegory", "metaphor", "parallelism"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Characterization in a novel refers to the",
+      "options": [
+        "writer's opinion of the characters",
+        "way the characters are revealed to the reader",
+        "characters and the way they behave",
+        "reader's opinion of the characters"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: In literary work, verbal irony refers to a",
+      "options": [
+        "device in which the speaker means the opposite of what he says",
+        "situation in which a character speaks or acts against the trend of events",
+        "difficult situation which defies a logical or rational resolution",
+        "device in which the actor on stage means exactly what he says"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: In the theater, words spoken by a character that are meant to be heard by the audience but not by the other characters on stage is called",
+      "options": ["aside", "soliloquy", "acoustic", "tone"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Drama is the representation of a complete series of actions by means of",
+      "options": [
+        "movement and gesture for the screen and audience",
+        "speech, movement and gesture for the stage only",
+        "speech, movement and gesture for the stage, screen and radio",
+        "speech, gesture and movement for the screen and radio"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A poet's use of regular rhythm is known as",
+      "options": ["allegory", "assonance", "metre", "onomatopoeia"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A literary genre which directly imitates human action is",
+      "options": ["drama", "comedy", "prose", "poetry"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A fable is a story in which",
+      "options": [
+        "allegations are made about characters",
+        "animals or things are used as characters",
+        "there is an important setting",
+        "the story is told in poetic form"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: The juxtaposition of two contrasting ideas in a line of poetry is",
+      "options": ["euphemism", "synecdoche", "catharsis", "oxymoron"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: The main aim of caricature is to",
+      "options": ["describe", "expose", "emphasize", "ridicule"],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'O! Ceremony, show me but thy worth. What is thy soul of adoration?' The figure of speech in the lines above is",
+      "options": ["antithesis", "invocation", "personification", "apostrophe"],
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'What eyes will watch our large mouths, Shaped by the laughter of big children. What eyes will watch our large mouths?' Birago Diop: Vanity. The tone of the lines above is one of",
+      "options": ["sarcasm", "sacrilege", "chiasmus", "eulogy"],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'The old man slept in his favourite chair. The wind ran its fingers through his hair. He looked like a tree gone dry of sap. And his hands were dry upon his lap.' The rhyme scheme of the poem above is",
+      "options": ["bbaa", "aabb", "abab", "baba"],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Unequal laws unto a savage race, That board, and sleep, and feed....' The lines above show that the speaker",
+      "options": [
+        "detects discrimination",
+        "is desirous of adventure",
+        "hates his old wife",
+        "knows much of his city men"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'How can I look at Oyo and say I hate long shiny cars? How can I come to the children and despise international schools? And Koomson comes, and the family sees Jesus Christ in him....' Wole Soyinka: The Interpreters. The feeling conveyed by the speaker above is one of",
+      "options": ["anger", "alienation", "hope", "despair"],
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Hide me now, when night children haunt the earth.' Wole Soyinka: Night. Night children in the stanza above reflects the consciousness of",
+      "options": ["birds", "armed robbers", "animals", "spirit beings"],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Serrated shadows, through dark leaves, Till, bathed in warm suffusion of your dappled cells Sensation pained me, faceless, silent as night.' The dominant mood in the lines above is one of",
+      "options": ["apprehension", "defiance", "joy", "indifference"],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'The drums overwhelmed the guns...' J.P. Clark: Casualties. The poet in the excerpt above uses",
+      "options": ["litotes", "symbolism", "onomatopoeia", "alliteration"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'They do not see the funeral piles at home eating up the forests...' J.P. Clark: Casualties. The imagery created in the above excerpt is achieved through",
+      "options": ["metaphor", "personification", "synecdoche", "metonymy"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'I cannot rest from travel: I will drink Life to the lees, all times I have enjoyed Greatly, have suffered greatly.' A.L. Tennyson: Ulysses. The lines above inform the reader that the poet",
+      "options": [
+        "is determined to suffer",
+        "has his poetic imagination kindled",
+        "will cure his sour mood",
+        "will not drink much"
+      ],
+      "answer": "B"
+    }
+  ]
+}

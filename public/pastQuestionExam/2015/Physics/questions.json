@@ -1,0 +1,332 @@
+{
+  "quizId": "jamb_physics_2015",
+  "year": 2015,
+  "title": "2015 JAMB Physics Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Physics",
+      "question": "A piece of rubber 10 cm long stretches 6 mm when a load of 100 N is hung from it. What is the strain?",
+      "options": ["6 × 10⁻³", "6", "60", "6.0 × 10⁻³"],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Physics",
+      "question": "The diagram above shows the lens arrangement in",
+      "options": ["compound microscope", "a binocular", "an astronomical telescope", "a periscope"],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Physics",
+      "question": "What is the total resistance in the below diagram?",
+      "options": ["5 ohms", "25 ohms", "15 ohms", "35 ohms"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Physics",
+      "question": "A body of mass 6 kg rests on an inclined plane. The normal reaction is R and the limiting frictional force is F as shown in the diagram. If F is 30 N and g = 10 ms⁻², then the angle of inclination θ is",
+      "options": ["15°", "60°", "45°", "30°"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Physics",
+      "question": "The speed of light in air is 3.0 × 10⁸ ms⁻¹. Its speed in glass having a refractive index of 1.65 is",
+      "options": ["1.82 × 10⁸ ms⁻¹", "3.00 × 10⁸ ms⁻¹", "4.95 × 10⁸ ms⁻¹", "1.65 × 10⁸ ms⁻¹"],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Physics",
+      "question": "Longitudinal waves do not exhibit",
+      "options": ["refraction", "polarization", "diffraction", "reflection"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Physics",
+      "question": "A device that converts sound energy into electrical energy is",
+      "options": ["the horn of a motor car", "the telephone earpiece", "a loudspeaker", "a microphone"],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Physics",
+      "question": "A good calorimeter should be of",
+      "options": [
+        "low specific heat capacity and low heat conductivity",
+        "high specific heat capacity and low heat conductivity",
+        "high specific heat capacity and high heat conductivity",
+        "low specific heat capacity and high heat conductivity"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Physics",
+      "question": "Which of the following is most strongly deflected by a magnetic field?",
+      "options": ["β-particles", "α-particles", "γ-rays", "X-rays"],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Physics",
+      "question": "If a beaker is filled with water, it is observed that the surface of the water is not horizontal at the glass-water interface. This behaviour is due to",
+      "options": ["friction", "surface tension", "viscosity", "evaporation"],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Physics",
+      "question": "A dynamo primarily converts",
+      "options": [
+        "potential energy into kinetic energy",
+        "electrical energy into kinetic energy",
+        "mechanical energy into electrical energy",
+        "kinetic energy into potential energy"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Physics",
+      "question": "A particle is injected perpendicularly into an electric field. It travels along a curved path as depicted in the figure. The particle is",
+      "options": ["a gamma ray", "a proton", "a neutron", "an electron"],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Physics",
+      "question": "In which of the following diagrams is the length of the tube equal to one wavelength?",
+      "options": ["A", "B", "C", "D"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Physics",
+      "question": "A calibrated potentiometer is used to measure the e.m.f. of a cell because the",
+      "options": [
+        "internal resistance of a cell is small compared with that of the potentiometer",
+        "potentiometer takes no current from the cell",
+        "potentiometer has a linear scale",
+        "resistance of the potentiometer is less than that of a voltmeter"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Physics",
+      "question": "Which of the following is a vector?",
+      "options": ["electric charge", "electric potential difference", "electric field", "electrical capacitance"],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Physics",
+      "question": "The photocell works on the principle of the",
+      "options": [
+        "voltaic cell",
+        "photographic plate",
+        "emission of protons by incident electrons",
+        "emission of electrons by incident radiation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Physics",
+      "question": "When an atom loses or gains a charge, it becomes",
+      "options": ["an ion", "an electron", "a neutron", "a proton"],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Physics",
+      "question": "Which of the following characteristics of a wave is used in the measurement of the depth of the sea?",
+      "options": ["diffraction", "reflection", "refraction", "interference"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Physics",
+      "question": "Which of the following are produced after a nuclear fusion process? I. One heavy nucleus II. Neutrons III. Protons IV. Energy",
+      "options": ["I and II", "II and III", "I and IV", "II and IV"],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Physics",
+      "question": "Two similar kettles containing equal masses of boiling water are placed on a table. If the surface of one is highly polished and the surface of the other is covered with soot, which of the following observations is correct?",
+      "options": [
+        "the two kettles will cool down at the same rate",
+        "the polished kettle cools down more quickly by conduction",
+        "the kettle covered with soot cools down more quickly because it is a good radiator of heat",
+        "the kettle covered with soot cools down more quickly by the process of heat convection"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Physics",
+      "question": "Total eclipse of the sun occurs when the",
+      "options": [
+        "moon is between the sun and the earth",
+        "sun is between the moon and the earth",
+        "earth is between the moon and the sun",
+        "ozone layer is threatened"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Physics",
+      "question": "Which of the following pairs of colours gives the widest separation in the spectrum of white light?",
+      "options": ["green and yellow", "red and violet", "red and indigo", "yellow and violet"],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Physics",
+      "question": "Which of the following with respect to a body performing simple harmonic motion are in phase?",
+      "options": [
+        "displacement and velocity of the body",
+        "displacement and force on the body",
+        "velocity and acceleration of the body",
+        "force acting on the body and the acceleration"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Physics",
+      "question": "A uniform metre rule weighing 0.5 N is to be pivoted on a knife-edge at the 30 cm-mark. Where will a force of 2 N be placed from the pivot to balance the metre rule?",
+      "options": ["95 cm", "5 cm", "20 cm", "25 cm"],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Physics",
+      "question": "A solid weighs 10.0 N in air, 6.0 N when fully immersed in water and 7.0 N when fully immersed in a certain liquid X. Calculate the relative density of the liquid.",
+      "options": ["3/4", "4/3", "5/3", "7/10"],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Physics",
+      "question": "The diagram above shows a maximum and minimum thermometer divided into three portions P, Q and R. Which of the following is true about the respective contents of P, Q and R?",
+      "options": ["air, alcohol and mercury", "alcohol, mercury and alcohol", "mercury, alcohol and mercury", "air, mercury and alcohol"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Physics",
+      "question": "The process of energy production in the sun is",
+      "options": ["nuclear fission", "nuclear fusion", "electron collision", "radioactive decay"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Physics",
+      "question": "The particle responsible for nuclear fission in a nuclear reactor is",
+      "options": ["electron", "photon", "proton", "neutron"],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Physics",
+      "question": "If the uncertainty in the measurement of the position of a particle is 5 × 10⁻¹⁰ m, the uncertainty in the momentum of the particle is [h = 6.6 × 10⁻³⁴ Js]",
+      "options": ["1.32 × 10⁻²⁴ Ns", "3.30 × 10⁻⁴⁴ Ns", "1.32 × 10⁻⁴⁴ Ns", "3.30 × 10⁻²⁴ Ns"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Physics",
+      "question": "The change in volume when 450 kg of ice is completely melted is [density of ice = 900 kgm⁻³, density of water = 1000 kgm⁻³]",
+      "options": ["0.50 m³", "0.45 m³", "4.50 m³", "0.05 m³"],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Physics",
+      "question": "When impurities are added to a semiconductor, the resistance",
+      "options": ["decreases", "increases then decreases", "increases", "remains constant"],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Physics",
+      "question": "The process through which free electrons leave the hot surface of a hot metal is known as",
+      "options": ["photo emission", "thermionic emission", "photon emission", "electron emission"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Physics",
+      "question": "The production of a pure spectrum could easily be achieved using a",
+      "options": [
+        "triangular prism only",
+        "triangular prism with two concave lenses",
+        "glass prism with a pin",
+        "triangular prism with two convex lenses"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Physics",
+      "question": "A short chain is sometimes attached to the back of a petrol tanker to",
+      "options": [
+        "conduct excess charges to the earth",
+        "ensure the balancing of the tanker",
+        "caution the driver when over speeding",
+        "generate more friction"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Physics",
+      "question": "A perfect emitter or absorber of radiant energy is a",
+      "options": ["white body", "red body", "conductor", "black body"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Physics",
+      "question": "Six identical cells, each of e.m.f. 2 V are connected as shown above. The effective e.m.f. of the cell is",
+      "options": ["4 V", "0 V", "6 V", "12 V"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Physics",
+      "question": "If a pump is capable of lifting 5000 kg of water through a vertical height of 60 m in 50 mins, the power of the pump is [g = 10 ms⁻²]",
+      "options": ["2.5 × 10⁵ Js⁻¹", "3.3 × 10³ Js⁻¹", "2.5 × 10⁴ Js⁻¹", "3.3 × 10² Js⁻¹"],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Physics",
+      "question": "The distance between two successive crests of a wave is 15 cm and the velocity is 300 ms⁻¹. Calculate the frequency.",
+      "options": ["4.5 × 10³ Hz", "4.5 × 10² Hz", "2.0 × 10³ Hz", "2.0 × 10² Hz"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Physics",
+      "question": "An electric lamp marked 240 V, 60 W is left to operate for an hour. How much energy is generated by the filament?",
+      "options": ["3.86 × 10⁵ J", "2.16 × 10⁵ J", "1.80 × 10⁴ J", "3.56 × 10⁵ J"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Physics",
+      "question": "In comparing the camera and human eye, the film of the camera functions as the",
+      "options": ["iris", "pupil", "retina", "cornea"],
+      "answer": "C"
+    }
+  ]
+}

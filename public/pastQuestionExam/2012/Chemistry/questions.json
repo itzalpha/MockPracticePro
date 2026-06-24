@@ -1,0 +1,412 @@
+{
+  "quizId": "jamb_chemistry_2012",
+  "year": 2012,
+  "title": "2012 JAMB Chemistry Questions - Paper Type RED",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Chemistry",
+      "question": "Which Question Paper Type of Chemistry is given to you?",
+      "options": ["Type Green", "Type Purple", "Type Red", "Type Yellow"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Chemistry",
+      "question": "Which of the following methods can be used to obtain pure water from a mixture of sand, water and methanoic acid?",
+      "options": [
+        "neutralization with NaOH followed by filtration",
+        "neutralization with NaOH followed by distillation",
+        "fractional distillation",
+        "filtration followed by distillation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Chemistry",
+      "question": "How many atoms are present in 6.0g of magnesium? [Mg = 24, NA = 6.02 x 10²³ mol⁻¹]",
+      "options": ["1.20 x 10²²", "2.41 x 10²²", "1.51 x 10²³", "3.02 x 10²³"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Chemistry",
+      "question": "50 cm³ of gas was collected over water at 10°C and 765 mm Hg. Calculate the volume of the gas at s.t.p. if the saturated vapour pressure of water at 10°C is 5 mm Hg",
+      "options": ["49.19 cm³", "48.87 cm³", "48.55 cm³", "48.23 cm³"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Chemistry",
+      "question": "An increase in the pressure exerted on gas at a constant temperature results in",
+      "options": [
+        "a decrease in the number of effective collisions",
+        "a decrease in volume",
+        "an increase in the average intermolecular distance",
+        "an increase in volume"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Chemistry",
+      "question": "2H₂(g) + O₂(g) → 2H₂O(g). In the reaction above, what volume of hydrogen would be left over when 300 cm³ of oxygen and 1000 cm³ of hydrogen are exploded in a sealed tube?",
+      "options": ["200 cm³", "400 cm³", "600 cm³", "700 cm³"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Chemistry",
+      "question": "I. Evaporation. II. Sublimation. III. Diffusion. IV. Brownian motion. Which of the above can correctly be listed as evidences for the particulate nature of matter?",
+      "options": ["I and III only", "II and IV only", "I, II and III only", "I, II, III and IV"],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Chemistry",
+      "question": "If the elements X and Y have atomic numbers 11 and 17 respectively, what type of bond can they form?",
+      "options": ["Dative", "Covalent", "Ionic", "Metallic"],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Chemistry",
+      "question": "A hydrogen atom which has lost an electron contains",
+      "options": ["one proton only", "one neutron only", "one proton and one neutron", "one proton, one electron and one neutron"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Chemistry",
+      "question": "The electronic configuration of Mg²⁺ is",
+      "options": ["1s² 2s² 2p⁶ 3s² 3p²", "1s² 2s² 2p⁶ 3s²", "1s² 2s² 2p⁶", "1s² 2s² 2p⁴"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Chemistry",
+      "question": "Group VII elements are",
+      "options": ["monoatomic", "good oxidizing agents", "highly electropositive", "electron donors"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Chemistry",
+      "question": "Which of the following is used to study the arrangement of particles in crystal lattices?",
+      "options": ["Alpha-particles", "Beta-particles", "Gamma-rays", "X-rays"],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Chemistry",
+      "question": "I. It has a varied composition from one place to another. II. Its constituents can be separated by physical means. III. It contains unreactive noble gases. Which of the above shows that air is a mixture?",
+      "options": ["I and II only", "II and III only", "I and III only", "I, II and III"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Chemistry",
+      "question": "The chemicals used to soften hard water involves the addition of",
+      "options": [
+        "insoluble sodium compounds which form soluble solutions of calcium and magnesium ions",
+        "soluble sodium compounds which form soluble solutions of calcium and magnesium ions",
+        "soluble sodium compounds which form insoluble precipitates of calcium and magnesium ions",
+        "insoluble precipitates of calcium and magnesium ions"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Chemistry",
+      "question": "Chlorination of water for town supply is carried out to",
+      "options": [
+        "make the water colourless",
+        "remove germs from the water",
+        "make the water tasteful",
+        "remove odour from the water"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Chemistry",
+      "question": "The solubilities of different solutes in a given solvent can be compared by",
+      "options": [
+        "plotting their solubility curves on separate axes",
+        "plotting their solubility curves on the same axes",
+        "plotting some of the solubility curves on the x-axis and others on the y-axis",
+        "plotting their solubility curves on the x-axis only"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Chemistry",
+      "question": "Potassium trioxochlorate (V) has a solubility of 1.5 mol dm⁻³ at 45°C. On cooling this solution to a temperature of 20°C, the solubility was found to be 0.5 mol dm⁻³. What mass of KClO₃ was crystallized out? [K = 39, Cl = 35.5, O = 16]",
+      "options": ["1.00g", "10.00g", "12.25g", "122.50g"],
+      "answer": "D"
+    },
+    {
+      "id": 18,
+      "category": "Chemistry",
+      "question": "Which of the following pollutants is associated with brain damage?",
+      "options": ["Carbon (II) oxide", "Radioactive fallout", "Biodegradable waste", "Sulphur (IV) oxide"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Chemistry",
+      "question": "Which of the following will produce a solution with pH less than 7 at equivalent point?",
+      "options": ["HNO₃ + NaOH", "H₂SO₄ + KOH", "HCl + Mg(OH)₂", "HNO₃ + KOH"],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Chemistry",
+      "question": "The number of hydroxonium ions produced by one molecule of an acid in aqueous solution is its",
+      "options": ["basicity", "acid strength", "pH", "concentration"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Chemistry",
+      "question": "During a titration experiment, 0.05 moles of carbon (IV) oxide is liberated. What is the volume of gas liberated?",
+      "options": ["22.40 dm³", "11.20 dm³", "2.24 dm³", "1.12 dm³"],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Chemistry",
+      "question": "A major factor considered in selecting a suitable method for preparing a simple salt is its",
+      "options": ["crystalline form", "melting point", "reactivity with dilute acids", "solubility in water"],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Chemistry",
+      "question": "The oxidation number of boron in NaBH₄ is",
+      "options": ["-3", "-1", "+1", "+3"],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Chemistry",
+      "question": "2Na₂O₂(s) + 2H₂O(l) → 4NaOH(aq) + O₂(g). The substance that is oxidized in the reaction above is",
+      "options": ["Na₂O₂(s)", "NaOH(aq)", "H₂O(l)", "O₂(g)"],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Chemistry",
+      "question": "What number of moles of Cu²⁺ will be deposited by 360 coulombs of electricity? [F = 96500 C mol⁻¹]",
+      "options": ["5.36 x 10⁻⁴ mole", "1.87 x 10⁻³ mole", "9.35 x 10⁻⁴ mole", "3.73 x 10⁻³ mole"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Chemistry",
+      "question": "A metal M displaces zinc from ZnCl₂ solution. This shows that",
+      "options": [
+        "electrons flow from zinc to M",
+        "M is more electropositive than zinc",
+        "M is more electronegative than zinc",
+        "zinc is more electropositive than M"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Chemistry",
+      "question": "CO(g) + H₂O(g) → CO₂(g) + H₂(g). Calculate the standard heat change of the reaction above, if the standard enthalpies of formation of CO₂(g), H₂O(g) and CO(g) in kJ mol⁻¹ are -394, -242 and -110 respectively.",
+      "options": ["+262 kJ mol⁻¹", "-262 kJ mol⁻¹", "+42 kJ mol⁻¹", "-42 kJ mol⁻¹"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Chemistry",
+      "question": "An increase in entropy can best be illustrated by",
+      "options": ["mixing of gases", "freezing of water", "the condensation of vapour", "solidifying candle wax"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Chemistry",
+      "question": "The highest rate of production of carbon (IV) oxide can be achieved using",
+      "options": [
+        "0.05 mol dm⁻³ HCl and 5g powdered CaCO₃",
+        "0.05 mol dm⁻³ HCl and 5g lump CaCO₃",
+        "0.10 mol dm⁻³ HCl and 5g powdered CaCO₃",
+        "0.025 mol dm⁻³ HCl and 5g powdered CaCO₃"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Chemistry",
+      "question": "2HCl(aq) + CaCO₃(s) → CaCl₂(aq) + CO₂(g) + H₂O(l). From the reaction above, which of the curves represents the production of CO₂ gas as dilute HCl is added?",
+      "options": ["L", "M", "N", "P"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Chemistry",
+      "question": "2CO(g) + O₂(g) ⇌ 2CO₂(g). In the reaction above, high pressure will favour the forward reaction because",
+      "options": [
+        "high pressure favours gas formation",
+        "the reaction is in dynamic equilibrium",
+        "the reaction is exothermic",
+        "the process occurs with a decrease in volume"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Chemistry",
+      "question": "A piece of filter paper moistened with lead (II) ethanoate solution turns black when the paper is dropped into a gas likely to be",
+      "options": ["sulphur (VI) oxide", "hydrogen chloride", "sulphur (IV) oxide", "hydrogen sulphide"],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Chemistry",
+      "question": "Which of the following gases has a characteristic pungent smell, turns red litmus paper blue and forms dense white fumes with hydrogen chloride gas?",
+      "options": ["N₂", "N₂O", "Cl₂", "NH₃"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Chemistry",
+      "question": "Commercial bleaching can be carried out using",
+      "options": [
+        "sulphur (IV) oxide and ammonia",
+        "hydrogen sulphide and chlorine",
+        "chlorine and sulphur (IV) oxide",
+        "ammonia and chlorine"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Chemistry",
+      "question": "Mineral acids are usually added to commercial hydrogen peroxide to",
+      "options": ["oxidize it", "decompose it", "minimize its decomposition", "reduce it to water and oxygen"],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Chemistry",
+      "question": "Which of the following compounds will burn with a brick-red colour in a non-luminous Bunsen flame?",
+      "options": ["LiCl", "NaCl", "CaCl₂", "MgCl₂"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Chemistry",
+      "question": "The purest form of iron which contains only about 0.1% carbon is",
+      "options": ["pig iron", "wrought iron", "cast iron", "iron pyrite"],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Chemistry",
+      "question": "A common characteristic between zinc and the other transition elements is the ability to",
+      "options": [
+        "have variable oxidation states",
+        "form complex ions",
+        "act as a catalyst",
+        "form coloured ions"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Chemistry",
+      "question": "Which of the following metals is the least reactive?",
+      "options": ["Pb", "Sn", "Hg", "Au"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Chemistry",
+      "question": "Geometric isomerism can exist in",
+      "options": ["hex-3-ene", "hexane", "prop-1-ene", "3-methylbut-1-ene"],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Chemistry",
+      "question": "Alkanals can be distinguished from alkanones by the reaction with",
+      "options": ["Sudan III stain", "starch iodide paper", "lithium tetrahydrido aluminate (III)", "Fehling's solution"],
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "category": "Chemistry",
+      "question": "The isomers of C₃H₈O are",
+      "options": ["1-propanol and 2-propanol", "1-propanol and 1-propanol", "2-propanol and 2-propanone", "2-propanol and 1-propanol"],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Chemistry",
+      "question": "Carbohydrates are large molecules with the molecular formula Cx(H₂O)y. In which of the following pairs is x not equal to y?",
+      "options": ["glucose and starch", "maltose and starch", "sucrose and fructose", "maltose and starch"],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Chemistry",
+      "question": "A compound contains 40.0% C, 6.7% H, 53.3% O. If the molecular mass of the compound is 180, its molecular formula is [C =12, H =1, O =16]",
+      "options": ["CH₂O", "C₃H₆O₃", "C₆H₆O₃", "C₆H₁₂O₆"],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Chemistry",
+      "question": "The alkyne that will give a white precipitate with silver trioxonitrate (V) is",
+      "options": [
+        "CH₃CH₂C≡CCH₂CH₃",
+        "CH₃C≡CCH₂CH₂CH₃",
+        "CH₃CH₂CH₂CH₂C≡CH",
+        "CH₃CH₂CH₂C≡CCH₂CH₃"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Chemistry",
+      "question": "The saponification of an alkanoate to produce soap and alkanol involves",
+      "options": ["dehydration", "esterification", "hydrolysis", "oxidation"],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Chemistry",
+      "question": "2-methylpropan-2-ol is an example of a",
+      "options": ["primary alkanol", "secondary alkanol", "tertiary alkanol", "quaternary alkanol"],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Chemistry",
+      "question": "The final oxidation product of alkanol, alkanal and alkanone is",
+      "options": ["alkanoic acid", "alkanoyl halide", "alkanoate", "alkanamide"],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Chemistry",
+      "question": "Ethanol reacts with concentrated tetraoxosulphate (VI) acid at a temperature above 170°C to form",
+      "options": ["ethanone", "ethene", "ethyne", "ethanal"],
+      "answer": "B"
+    },
+    {
+      "id": 50,
+      "category": "Chemistry",
+      "question": "An example of oxidation-reduction enzyme is",
+      "options": ["amylase", "protease", "lipase", "dehydrogenase"],
+      "answer": "D"
+    }
+  ]
+}

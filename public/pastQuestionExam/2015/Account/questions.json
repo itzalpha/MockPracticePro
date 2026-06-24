@@ -1,0 +1,397 @@
+{
+  "quizId": "jamb_accounts_2015",
+  "year": 2015,
+  "title": "2015 JAMB Accounts Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Accounts",
+      "question": "The Term 'accounting period' is used to refer to the __.",
+      "options": [
+        "period within which debtors are expected to settle accounts",
+        "time span, usually one year, covered by financial statement",
+        "time span during which taxes are paid to the Inland Revenue Board",
+        "budget period, usually one year, relied on by the accountant"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Accounts",
+      "question": "Assigning revenues to the accounting period in which goods were sold or services rendered and expenses incurred is known as ___.",
+      "options": ["matching concept", "consistency convention", "adjusting for revenue", "passing of entries"],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Accounts",
+      "question": "An effective accounting system should provide information __.",
+      "options": [
+        "for customer feedback and requirement",
+        "on new products and methods",
+        "for promoters, directors, labour unions and distributors",
+        "on internal and external reporting for managers and third party"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Accounts",
+      "question": "Which of the following accounting records are source documents?",
+      "options": [
+        "Sales invoice and cash book",
+        "Sales invoice and debit note",
+        "journals and ledger",
+        "cash book and debit note"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "category": "Accounts",
+      "question": "The instruments that are generated when firms enter into business transactions with others are called __.",
+      "options": ["invoices", "source documents", "purchases documents", "journals"],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Accounts",
+      "question": "The document that is used to acknowledge the acceptance of the return of goods by the seller from the buyer is known as __.",
+      "options": ["invoice", "debit note", "credit note", "voucher"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Accounts",
+      "question": "The act establishing the Institute of Chartered Accountants of Nigeria (ICAN) came into force on",
+      "options": [
+        "1st September, 1963",
+        "1st October, 1960",
+        "1st September, 1960",
+        "1st October, 1963"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Accounts",
+      "question": "An advantage of the use of the voucher system is that it __.",
+      "options": [
+        "reduces the number of cheques that will be written during any given period",
+        "provides a highly flexible system for handling unusual transactions",
+        "ensures that every expenditure is reviewed and verified before payment is made",
+        "provides a comprehensive record of business done with particular suppliers"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Accounts",
+      "question": "Aminu and Sons credit purchases [Extract] as at February 1996. Feb. 1 Credit balances ₦40,000, Feb. 28 Debit balances ₦1,000, Purchases journal totals ₦500,000, Returns outwards journal total ₦50,000, Cheques paid to suppliers ₦400,000, Promissory notes sent to Suppliers ₦30,000, Discount received from suppliers ₦8,000, Credit balances in the purchases ledger set off against debit balances in the sales ledger ₦2,000. The total for the purchases ledger control account is __.",
+      "options": ["₦480,000", "₦540,000", "₦490,000", "₦500,000"],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "Accounts",
+      "question": "What is the balance c/d in the purchases' ledger control account?",
+      "options": ["₦49,000", "₦2,000", "₦40,000", "₦8,000"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Accounts",
+      "question": "Given: Sales ₦20,000, Cost of sales ₦10,000, Operating expenses ₦2,500, Expenses prepaid included in operating expense ₦500. Calculate the net profit",
+      "options": ["₦7,500", "₦12,500", "₦10,000", "₦8,000"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Accounts",
+      "question": "What is the gross profit margin?",
+      "options": ["50%", "50%", "30%", "100%"],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Accounts",
+      "question": "The main objective of accounting report is to provide information about __.",
+      "options": [
+        "a company's shareholders",
+        "the efficacy of assets",
+        "a company's economic resources",
+        "an entity's management"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Accounts",
+      "question": "If liabilities amounted to ₦12,045, other assets ₦360,800 and equity ₦26,896, the cash at hand would be __.",
+      "options": ["₦2,241", "₦2,214", "₦2,114", "₦2,141"],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Accounts",
+      "question": "In preparing the final accounts, the Bad debt account is closed by a transfer to the __.",
+      "options": [
+        "balance sheet",
+        "profit and loss account",
+        "trading account",
+        "provision for bad debts account"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Accounts",
+      "question": "Given: Stock (1/4/94) ₦800, Purchases of flour ₦2,450, Sales ₦4,750, Wages of bakery staff ₦675, Carriage outwards ₦50, Salary of administrative staff ₦225, Stock (31/3/95) ₦940, Capital ₦1,540. Determine the cost of goods sold",
+      "options": ["₦12,985", "₦2,515", "₦3,925", "₦3,250"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Accounts",
+      "question": "Which of the following is used to update the cashbook bank reconciliation?",
+      "options": [
+        "Interest received and unpresented cheques",
+        "Commission and debit note",
+        "Interest received and direct credit",
+        "Unpresented cheques and direct credit"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Accounts",
+      "question": "The two legally recognized professional accounting bodies in Nigeria are the __.",
+      "options": [
+        "Nigerian Accounting Association and the Executive Cost and Management Accountants of Nigeria",
+        "Institute of Certified Public Accountants of Nigeria and the Institute of Cost and Management Accountants of Nigeria",
+        "Association of Accountants of Nigeria and the Institute of Management Accountants of Nigeria",
+        "Institute of Chartered Accountants of Nigeria and the Association of National Accountants of Nigeria"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Accounts",
+      "question": "A source document is used for verifying the __.",
+      "options": [
+        "amount due from debtors",
+        "selling price of goods",
+        "actual cost of an asset",
+        "amount due to creditors"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Accounts",
+      "question": "The rule of accounting equation requires that account payable should be placed under __.",
+      "options": ["capital", "assets", "liabilities", "equities"],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Accounts",
+      "question": "The double entry principle of accounting was developed by __.",
+      "options": ["William Pickles", "Akintola Williams", "Luca Pacioli", "Frank Wood"],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Accounts",
+      "question": "The concept that has much influence over asset valuation and income determination is__.",
+      "options": ["entity", "realization", "matching", "conservatism"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Accounts",
+      "question": "On January 1 2005, a machine was bought for ₦56,000 to last for 5 years with a residual value of ₦1,000. Calculate the yearly depreciation expenses using the straight-line method.",
+      "options": ["₦11,200", "₦11,000", "₦11,300", "₦11,400"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Accounts",
+      "question": "The rate of the yearly depreciation expense would be",
+      "options": ["20%", "30%", "40%", "50%"],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Accounts",
+      "question": "In the trading profit and loss account of a manufacturing organization, purchases is __.",
+      "options": [
+        "always the same amount as the total factory overhead cost",
+        "equivalent to the total cost of goods manufactured",
+        "always the same as the prime cost",
+        "given separately"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Accounts",
+      "question": "Goods worth ₦50,000 were sent at different times from head office to the branch during the year. By the end of the period, only ₦40,000 worth of goods had arrived at the branch. Which of the following is correct about the treatment of this transaction?",
+      "options": [
+        "Branch should debit goods received from head office with ₦50,000",
+        "Head office should debit goods sent to branch account with ₦10,000",
+        "Head office should debit goods sent to branch account with ₦50,000",
+        "Branch should debit goods received from head office with ₦10,000"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Accounts",
+      "question": "Given: Sales ₦4,000, Light expenses ₦2,900, Rent ₦15,000, Purchases ₦7,500, Debtors ₦6,000, Creditors ₦29,325, Drawings ₦25, Bank ₦400, General expenses ₦1,500. Calculate the total of the trial balance",
+      "options": ["₦33,325", "₦41,850", "₦46,825", "₦64,300"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Accounts",
+      "question": "Bariga, a stock broker bought stationery for ₦12,000 by cash. To record this transaction, debit",
+      "options": [
+        "cash and credit stationery",
+        "stationery and credit cash",
+        "stationery and credit purchases",
+        "purchases and credit stationery"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Accounts",
+      "question": "Cash discount is often recorded on __.",
+      "options": [
+        "the debit side of the cash book",
+        "the credit side of the cash book",
+        "both credit and debit side of the cashbook",
+        "the folio column of the cash book"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Accounts",
+      "question": "The standing order is a payment instruction given by a __.",
+      "options": [
+        "customer to a fellow customer",
+        "bank to an employee",
+        "bank to the customers",
+        "customer to the bank"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Accounts",
+      "question": "The major function of accounting bodies in Nigeria is to __.",
+      "options": [
+        "promote the ethics of the profession",
+        "show the dynamic nature of the profession",
+        "provide good remuneration to the members",
+        "provide proper financial management of businesses"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Accounts",
+      "question": "Ledger account is mainly classified into __.",
+      "options": [
+        "fixed and current accounts",
+        "nominal, real and personal accounts",
+        "bank and cash accounts",
+        "management, financial and public sector accounting"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Accounts",
+      "question": "The historical development of accounting reveals that it__.",
+      "options": [
+        "is an ideal subject for financial development",
+        "is a product of its own environment",
+        "deals with debit and credit of items",
+        "is a product of financial development"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Accounts",
+      "question": "In a trial balance, income and liabilities are __.",
+      "options": [
+        "credited",
+        "credited and debited respectively",
+        "debited",
+        "debited and credited respectively"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Accounts",
+      "question": "Ibrahim, a micro business operator, sold 10 bags of sugar to Jide at total cost of ₦12,000. The record in Jide's book would be to debit __.",
+      "options": [
+        "purchases ₦12,000 and credit sugar account ₦12,000",
+        "purchases ₦12,000 and credit Ibrahim ₦12,000",
+        "Ibrahim ₦12,000 and sugar account ₦12,000",
+        "Jide ₦12,000 and credit purchases ₦12,000"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Accounts",
+      "question": "Given: Cash Book: Capital ₦2,600, Sales ₦28,200, Purchases ₦15,000, Rent ₦1,250, Motor vehicle ₦7,600. Determine the bank balances.",
+      "options": ["₦6,950 credit", "₦6,000 credit", "₦6,000 debit", "₦6,950 debit"],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Accounts",
+      "question": "Accounting information seeks to provide__.",
+      "options": [
+        "analysis of accounts to trade debtors",
+        "permanent records for all transactions",
+        "audited reports on the accounts of a company",
+        "data about the employees of a company"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Accounts",
+      "question": "When the debit side total of an account exceeds the credit side total while balancing an account, it means that the account has __.",
+      "options": ["debit balance", "credit balance", "been understated", "been overdrawn"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Accounts",
+      "question": "One of the differences between bookkeeping and accounting is that the former __.",
+      "options": [
+        "records data while the latter interprets it",
+        "is regarded as the language of the business while the latter ascertains its strength",
+        "interprets data while the latter records it",
+        "summarizes information while the latter communicates it"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Accounts",
+      "question": "The concept which states that revenue should be recognized at the point when the sale is deemed to have been made is __.",
+      "options": ["matching", "consistency", "going concern", "realization"],
+      "answer": "D"
+    }
+  ]
+}

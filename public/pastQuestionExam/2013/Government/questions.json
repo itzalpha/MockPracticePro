@@ -1,0 +1,487 @@
+{
+  "quizId": "jamb_government_2013",
+  "year": 2013,
+  "title": "2013 JAMB Government Questions - Paper Type U",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Government",
+      "question": "Which Question Paper Type of Government is given to you?",
+      "options": ["Type D", "Type I", "Type B", "Type U"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Government",
+      "question": "Power that is delegated is exercised",
+      "options": ["by devolution", "directly", "by coercion", "indirectly"],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Government",
+      "question": "De Jure sovereign is acquired through",
+      "options": ["law", "grant", "treaty", "force"],
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "category": "Government",
+      "question": "A group of people who live together under a common law within a definite territory is a",
+      "options": ["community", "nation-state", "nation", "state"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Government",
+      "question": "Political socialization is associated with",
+      "options": [
+        "military take-over of civilian government",
+        "the transmission of political values",
+        "political transition",
+        "free choice of party programmes"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Government",
+      "question": "According to Aristotle, a form of government in which the few rule for the benefit of all is",
+      "options": ["diarchy", "aristocracy", "autocracy", "polyarchy"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Government",
+      "question": "Rule by the old people is known as",
+      "options": ["monarchy", "gerontocracy", "feudalism", "theocracy"],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Government",
+      "question": "As an executive, the commissioner is charged with the responsibility of",
+      "options": ["implementing laws", "writing laws", "giving loans", "making laws"],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Government",
+      "question": "Rules adjudication is a primary function of the",
+      "options": ["judiciary", "executive", "government", "legislature"],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Government",
+      "question": "The judiciary controls the executive in federal state through",
+      "options": [
+        "delegated legislation",
+        "judicial overview",
+        "judicial review",
+        "motions"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Government",
+      "question": "One major advantage of the unitary system is that it tends of make government",
+      "options": [
+        "free of controversy",
+        "distant from the people",
+        "popular among the masses",
+        "strong and stable"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Government",
+      "question": "The presidential system differs from the parliamentary system of government in that",
+      "options": [
+        "the principle of collective responsibility applies",
+        "executive and legislative powers are fused",
+        "powers of the three arms of government are merged",
+        "the tenure of office of the president is limited"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Government",
+      "question": "Which of the following advocates equitable distribution of wealth?",
+      "options": ["capitalism", "aristocracy", "socialism", "plutocracy"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Government",
+      "question": "A constitution that is difficult to amend is",
+      "options": ["rigid", "written", "unwritten", "flexible"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Government",
+      "question": "Which of the following constitutions is more suitable for centralization of political power?",
+      "options": ["unwritten constitution", "rigid constitution", "written constitution", "flexible constitution"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Government",
+      "question": "The act of transferring autonomous powers to subordinate agencies is",
+      "options": ["concentration", "deconcentration", "delegation", "devolution"],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Government",
+      "question": "Which of the following types of citizenship cannot be withdrawn?",
+      "options": [
+        "citizenship by conquest",
+        "citizenship by birth",
+        "honorary citizenship",
+        "citizenship by naturalization"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Government",
+      "question": "The right of citizens to vote is",
+      "options": [
+        "universal suffrage",
+        "nationality suffrage",
+        "electoral suffrage",
+        "adult suffrage"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Government",
+      "question": "A political party is different from a pressure group in its",
+      "options": ["objective", "organization", "strategy", "source of finance"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Government",
+      "question": "One of the functions of pressure groups is to",
+      "options": [
+        "nominate the president",
+        "prepare the budget",
+        "articulate the opinion of their members",
+        "contest elections to serve the people"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Government",
+      "question": "Public opinion refers to the",
+      "options": [
+        "aggregate views of groups on particular government activities",
+        "views held by the president of a country",
+        "views of the chief justice of a country",
+        "aggregate of attitudes held by members of the national assembly"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Government",
+      "question": "The class that oversees the implementation of government decisions and policies is the",
+      "options": ["executive", "clerical", "technical", "administrative"],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Government",
+      "question": "The performance of ritual rites in the Yoruba empire is the responsibility of the",
+      "options": ["Aare-Onakakanfo", "Oba", "Ogboni", "Oyo mesi"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Government",
+      "question": "Under the emirate system, the commander of the army is the",
+      "options": ["Hakimi", "Sarkin fada", "Madawaki", "Alkali"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Government",
+      "question": "The indirect rule system of administration was more successful in the Northern Nigeria because",
+      "options": [
+        "of the existence of an organized structure in the area",
+        "the Europeans ensured that the farmlands",
+        "the natives show little or no resistance",
+        "the people were mainly interested in being governed indirectly"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Government",
+      "question": "The earliest nationalist activities in Nigeria were spearheaded by",
+      "options": ["trade unions", "traditional rulers", "political parties", "educated elite"],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Government",
+      "question": "The first notable nationalist movement in west Africa was the",
+      "options": [
+        "West African student union",
+        "Nigeria youth movement",
+        "Aborigines rights protection society",
+        "National congress of British West Africa"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Government",
+      "question": "In Nigeria's first republic, the prime minister was both the",
+      "options": [
+        "head of state and commander-in-chief of the armed forces",
+        "commander-in-chief of the armed forces and party leader",
+        "head of state and party leader",
+        "head of government and a lawmaker"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Government",
+      "question": "Under the 1979 Constitution, statutory allocation of revenue to local government councils is the responsibility of the",
+      "options": [
+        "House of Assembly",
+        "National Economic Council",
+        "Federal Legislature",
+        "Council of State"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Government",
+      "question": "Under Nigeria's Second Republic, the Senate was under the leadership of",
+      "options": ["J.S. Tarka", "Joseph Wayas", "Godwin Ume-Ezeoke", "John Wash Pam"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Government",
+      "question": "The Revenue Mobilization, Allocation and Fiscal Commission is statutorily empowered to determine the remuneration of",
+      "options": [
+        "only elected representatives",
+        "political office holders",
+        "employees of public corporations",
+        "all civil servants"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Government",
+      "question": "The primary function of the Code of Conduct Bureau is to",
+      "options": [
+        "ensure minimum standard of morality",
+        "retain custody of declarations",
+        "receive declaration of assets",
+        "ensure due process by public officers"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Government",
+      "question": "The party system practiced in Nigeria's Third Republic was",
+      "options": ["two-party", "zero-party", "one-party", "multi-party"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Government",
+      "question": "Nigeria adopted the federal system of government because of",
+      "options": [
+        "uneven development",
+        "the availability of limited resources",
+        "the adoption of a state religion",
+        "the fear of domination of minorities"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Government",
+      "question": "The highest policy making body under the Gowon Regime was",
+      "options": [
+        "Armed Forces Ruling Council",
+        "Provisional Ruling Council",
+        "Supreme Military Council",
+        "Federal Executive Council"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Government",
+      "question": "Nigeria became a federation of thirty-six states during the era of",
+      "options": [
+        "Abdulsalami Abubakar",
+        "Yakubu Gowon",
+        "Ibrahim Babangida",
+        "Sani Abacha"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Government",
+      "question": "Which of the following headed the committee that recommended the suitability of Abuja as a new federal city?",
+      "options": [
+        "Justice Baba Ardo",
+        "Justice Atanda Fatai Williams",
+        "Justice Udo Udoma",
+        "Justice Akinola Aguda"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Government",
+      "question": "A public corporation is managed by",
+      "options": ["a minister", "a general manager", "the board of governors", "the board of directors"],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Government",
+      "question": "A major source of revenue in the post-1976 local government in Nigeria is",
+      "options": [
+        "internally generated revenue",
+        "the federation account",
+        "grants and loans",
+        "the joint state-local government account"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Government",
+      "question": "The Provisional Ruling Council was the highest ruling body during the regime of",
+      "options": [
+        "Muhammadu Buhari",
+        "Ibrahim Babangida",
+        "Murtala Muhammed",
+        "Sani Abacha"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Government",
+      "question": "Nigeria's non-alignment policy in the sixties lacked real substance because of her",
+      "options": [
+        "Afrocentric policy",
+        "poor economic potential",
+        "partnership with Asian countries",
+        "close ties with Britain"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "category": "Government",
+      "question": "Under the Technical Aid Corps, Nigerian experts are deployed to",
+      "options": [
+        "Africa, the Pacific and the Caribbean",
+        "Europe, South America and Asia",
+        "the Pacific, the Caribbean and Europe",
+        "Asia, Africa and the Pacific"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Government",
+      "question": "The centre-piece of Nigeria's foreign policy covers only",
+      "options": ["Europe", "Africa", "Latin America", "Asia"],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Government",
+      "question": "Which of the following countries pioneered the establishment of ECOWAS alongside Nigeria?",
+      "options": ["Ghana", "Togo", "Algeria", "Cameroon"],
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "category": "Government",
+      "question": "Nigeria's role in the African Union was most prominent during the regime of",
+      "options": [
+        "President Olusegun Obasanjo",
+        "President Shehu Shagari",
+        "President Umaru Yar'adua",
+        "President Ibrahim Babangida"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "category": "Government",
+      "question": "A representative of a Commonwealth country in another member state is known as",
+      "options": ["Consul-General", "Ambassador", "Attache", "High Commissioner"],
+      "answer": "D"
+    },
+    {
+      "id": 47,
+      "category": "Government",
+      "question": "The organ of UN that promotes voluntary co-operation among member states in diverse areas is the",
+      "options": [
+        "International Court of Justice",
+        "General Assembly",
+        "Economic and Social Council",
+        "Security Council"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Government",
+      "question": "The main representative body of the United Nations is the",
+      "options": [
+        "Security Council",
+        "General Assembly",
+        "Trusteeship Council",
+        "Secretariat"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 49,
+      "category": "Government",
+      "question": "The AU differs from the OAU in having",
+      "options": [
+        "effective tools for decision enforcement",
+        "no permanent headquarters",
+        "a minimum of divergent viewpoints",
+        "no assembly of Heads of State"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Government",
+      "question": "OPEC has strong influence with the",
+      "options": ["EU", "ADB", "AU", "IMF"],
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "site": "jamb-mock-practice-pro",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

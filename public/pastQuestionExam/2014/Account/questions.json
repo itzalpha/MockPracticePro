@@ -1,0 +1,407 @@
+{
+  "quizId": "jamb_accounts_2014",
+  "year": 2014,
+  "title": "2014 JAMB Accounts Questions - Paper Type S",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Accounts",
+      "question": "Which Question Paper Type of Principles of Accounts is given to you?",
+      "options": ["Type F", "Type E", "Type L", "Type S"],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Accounts",
+      "question": "One of the differences between bookkeeping and accounting is that the former __.",
+      "options": [
+        "records data while the latter interprets",
+        "is regarded as the language of the business while the latter ascertains its strength",
+        "interprets data while the latter records it",
+        "summarises information while the latter communicates it"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Accounts",
+      "question": "The concept which states that revenue should be recognized at the point when the sale is deemed to have been made is",
+      "options": ["matching", "consistency", "realization", "going concern"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Accounts",
+      "question": "A cheque of ₦5,000 paid to Sulieman had been correctly entered in the cash book but had not been entered in Sulieman's account. To correct this error, debit Sulieman's account and credit",
+      "options": ["cash account", "bank account", "suspense account", "purchases account"],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "category": "Accounts",
+      "question": "Aduke Motors bought three Toyota Hilux vans on cash at the cost of ₦6,000,000, on debiting the vehicle account, the corresponding credit for the purchase will appear in the __.",
+      "options": ["sales day book", "purchases day book", "sales subsidiary book", "cash book"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Accounts",
+      "question": "Which of the following affects the accuracy and authenticity of the trial balance?",
+      "options": ["Error of omission", "Error of commission", "Error of transposition", "Error of original entry"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Accounts",
+      "question": "A ledger is classified into",
+      "options": ["private, sales and purchases", "personal, general and private", "general, private and sales", "sales, purchases and general"],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Accounts",
+      "question": "The book of account in which information from the source documents are recorded consists of __.",
+      "options": [
+        "debit and credit notes",
+        "ledger and subsidiary books",
+        "prepayments and accruals",
+        "profit and loss and balance sheet"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Accounts",
+      "question": "The accounting entries to record a cheque issued by a business is to",
+      "options": [
+        "debit cash book and credit drawer",
+        "credit cash book and debit drawer",
+        "debit cash book and credit suspense account",
+        "credit cash book and debit suspense account"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "Accounts",
+      "question": "If Emeka Enterprises settles its suppliers for goods purchased within 7 days, it can earn a cash discount of 12 and half percent. Assuming ₦22,800 worth of goods were purchased and settled within 5 days, what will be the amount to be credited in the cash column of the company's cash book?",
+      "options": ["₦25,650", "₦22,800", "₦19,950", "₦18,240"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Accounts",
+      "question": "The major advantage of an imprest system is that it __.",
+      "options": [
+        "ensures a proper accountability for every expenditure",
+        "trains the young accountants in preparation for greater responsibilities",
+        "relieves the chief cashier of the numerous petty cash payments",
+        "serves as an analysis column for every expense"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Accounts",
+      "question": "Petty cash book records transactions on",
+      "options": ["the debit side only", "the credit side only", "both credit and debit sides", "reversed entry"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Accounts",
+      "question": "A major way by which the headquarters guard against fraud in branches on cash remittance is through the introduction of",
+      "options": ["imprest system only", "direct purchase by branch", "separate accountant for the branch", "credit sales by only the headquarters"],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Accounts",
+      "question": "I. Cash sales II. Cash purchases III. Cash discount allowed IV. Cash payment V. Cash receipts. Which of the following are recorded on the debit side of the cashbook?",
+      "options": ["I and II", "I and III", "I and V", "I and IV"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Accounts",
+      "question": "An item credited in the bank statement but yet to be recorded in the firm's cash book is",
+      "options": ["bank loan", "contract payment", "standing order", "direct deposit"],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Accounts",
+      "question": "The formula for calculating depreciation using straight line method is",
+      "options": [
+        "(Cost - Scrap Value) / Useful Life",
+        "(Cost + Scrap Value) / Useful Life",
+        "Cost / Useful Life",
+        "Scrap Value / Useful Life"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Accounts",
+      "question": "The major focus of the trading account is to show",
+      "options": ["net profit", "gross profit", "total purchases", "total sales"],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Accounts",
+      "question": "If goods were bought from Tanko at a cost price of ₦9,000 with a cash discount of 5%, how much will be paid assuming prompt payment was made?",
+      "options": ["₦4,500", "₦8,550", "₦9,000", "₦9,450"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Accounts",
+      "question": "If machine X cost ₦600,000 with anticipated life span of five years and estimated scrap value of ₦50,000, using straight line method; depreciation charged for two years will be",
+      "options": ["₦700,000", "₦240,000", "₦220,000", "₦202,000"],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Accounts",
+      "question": "Balance sheet (Extract): Creditors ₦7,940, Prepaid expenses ₦290, Accrual expenses ₦323, Stock ₦4,500, Cash balance ₦4,956, Debtors ₦905. The value of the current assets will be",
+      "options": ["₦10,361", "₦10,651", "₦17,396", "₦17,848"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Accounts",
+      "question": "Determine the current liabilities",
+      "options": ["₦8,553", "₦8,263", "₦7,940", "₦1,228"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Accounts",
+      "question": "The excess of sales over cost of goods sold is",
+      "options": ["gross sales", "gross profit", "net profit", "net sales"],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Accounts",
+      "question": "2/3 Purchases 900 books at ₦1,000 each, 4/3 Purchases 590 books at ₦950 each, 15/3 Sales 300 books at ₦900 each. Determine the cost of goods sold using FIFO",
+      "options": ["₦285,000", "₦300,000", "₦570,000", "₦600,000"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Accounts",
+      "question": "Calculate the cost of goods available for sale using LIFO",
+      "options": ["₦801,000", "₦1,100,500", "₦1,160,500", "₦1,175,500"],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Accounts",
+      "question": "The control account is used in facilitating",
+      "options": [
+        "the location of errors in the various accounts",
+        "up to date bank transactions",
+        "the payment of debts and liabilities of the firm",
+        "assets distribution with respect to income"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Accounts",
+      "question": "A book of account that possesses the features of both daybook and ledger is",
+      "options": ["sales day book", "cash book", "purchases day book", "returns day book"],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Accounts",
+      "question": "The value of the sales ledger control account is derived from the summation of",
+      "options": [
+        "the total debtors' account",
+        "the total creditors' account",
+        "all day books",
+        "both the debtors' and creditors' accounts"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Accounts",
+      "question": "Subscription in arrears is treated in the balance sheet of a club as",
+      "options": ["current asset", "current liability", "fixed asset", "intangible asset"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Accounts",
+      "question": "Maina Merchants Trading and Profit and Loss Account (Extract): Stock (1/1/2010) ₦80,000, Sales ₦300,000, Purchases ₦90,000, Less returns ₦30,000, Cost of goods available for sale ₦170,000, Cost of goods sold ?, Gross profit ₦150,000. Determine the closing stock.",
+      "options": ["₦30,000", "₦40,000", "₦50,000", "₦60,000"],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Accounts",
+      "question": "Social Club Subscription (Extract): 31/12/2009 Subscription Accrued ₦18,900, Subscription received in advance ₦16,400, Subscription received during the year 2009 ₦38,570. Determine the amount of subscription for the year",
+      "options": ["₦57,470", "₦41,070", "₦40,210", "₦35,300"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Accounts",
+      "question": "What is the amount of subscription to be shown as liability in the balance sheet as at December 2009?",
+      "options": ["₦14,200", "₦16,400", "₦18,900", "₦20,500"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Accounts",
+      "question": "Income and Expenditure (Extract): Bal b/d ₦390, Expenses on cleaning ₦300, Sales of tickets ₦4,000, New tool ₦510, Donations ₦3,000, Repairs ₦400, Subscriptions ₦6,500, Electricity ₦350. What is the total income for the period?",
+      "options": ["₦13,890", "₦13,500", "₦10,500", "₦9,500"],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Accounts",
+      "question": "What is the balance carried down?",
+      "options": ["₦11,680", "₦11,930", "₦12,330", "₦13,430"],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Accounts",
+      "question": "Given: Sales ₦180,000, Stock 1/1 ₦25,000, Purchases ₦110,000, Sales returns ₦1,000, Purchases returns ₦1,500, Gross profit ₦58,000. Determine the value of stock as at 31st December",
+      "options": ["₦8,000", "₦9,500", "₦12,500", "₦15,500"],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Accounts",
+      "question": "In a departmental account, where no basis of apportionment exist, apportionment is",
+      "options": ["on profit basis", "according to employee decision", "according to material available", "on equal basis"],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Accounts",
+      "question": "In a departmental account, the expenses to be apportioned on the basis of turnover is",
+      "options": ["carriage inwards", "returns outwards", "discount received", "carriage outwards"],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Accounts",
+      "question": "If goods are sent to branch at 25% on cost, what will be the cost of goods sent to the branch at a selling price of ₦100,000?",
+      "options": ["₦130,000", "₦125,000", "₦80,000", "₦75,000"],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Accounts",
+      "question": "Hussaina Enterprises sent goods worth ₦800,000 at cost plus mark-up of 20% to its branch. What is the cost price of the goods sent to the branch?",
+      "options": ["₦600,000", "₦666,667", "₦640,000", "₦700,000"],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Accounts",
+      "question": "Determine the profit on the goods sent to the branch at profit margin of 25% mark-up.",
+      "options": ["₦150,000", "₦160,000", "₦170,000", "₦180,000"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Accounts",
+      "question": "In the absence of a partnership deed, the act stipulates that __.",
+      "options": [
+        "an amount should be fixed as salary for partners",
+        "interest on partners loan should be 25%",
+        "interest should not be allowed on partners drawings",
+        "profits and losses should not be shared equally"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 41,
+      "category": "Accounts",
+      "question": "The profit of a branch is usually credited to the __.",
+      "options": ["adjustment account", "head office sales", "head office goods account", "head office current account"],
+      "answer": "C"
+    },
+    {
+      "id": 42,
+      "category": "Accounts",
+      "question": "Where a partnership is converted into a limited liability company, current account balances of partners are transferred to a",
+      "options": ["realization account", "savings account", "share capital account", "capital account"],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Accounts",
+      "question": "The expenses incurred in purchasing a vehicle is a",
+      "options": ["revenue expenditure", "capital expenditure", "recurrent expenditure", "concurrent expenditure"],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Accounts",
+      "question": "Payment for shares in excess of amount offered gives rise to",
+      "options": ["subscription in advance", "revenue reserves", "capital reserves", "calls-in-advance"],
+      "answer": "C"
+    },
+    {
+      "id": 45,
+      "category": "Accounts",
+      "question": "The details of the share capital which a company is authorized to issue is contained in the",
+      "options": [
+        "Articles of Association",
+        "Companies and Allied Matters Act",
+        "Memorandum of Association",
+        "Share capital certificate"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Accounts",
+      "question": "₦800,000 worth of ordinary shares of 50k were issued at ₦1 each, payable in full on application. The entry in the cash book would be to",
+      "options": ["credit ₦1,600,000", "debit ₦1,600,000", "credit ₦1,600,000", "debit ₦800,000"],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "category": "Accounts",
+      "question": "Oil and Buns issued to the public 1,300,000 ordinary shares of 75k at a price of ₦1.50k. Application and allotment were received for 900,000 shares at 25k each. Determine the amount received on application and allotment",
+      "options": ["₦224,950", "₦225,000", "₦324,950", "₦325,000"],
+      "answer": "B"
+    },
+    {
+      "id": 48,
+      "category": "Accounts",
+      "question": "The book value of issued share capital is",
+      "options": ["₦675,000", "₦975,000", "₦1,350,000", "₦1,950,000"],
+      "answer": "D"
+    },
+    {
+      "id": 49,
+      "category": "Accounts",
+      "question": "The account of government into which all monies are received and from which all expenditures are disbursed is the __",
+      "options": [
+        "Federation account",
+        "Petroleum Technology Development Fund",
+        "Central Bank Account",
+        "Development fund"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Accounts",
+      "question": "In government accounting, the method used which records on the basis of financial entity with self-balancing books instead of entity of proprietorship is",
+      "options": ["virement", "fund accounting", "consolidated fund", "financial regulation"],
+      "answer": "D"
+    }
+  ]
+}

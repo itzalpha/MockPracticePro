@@ -1,0 +1,507 @@
+{
+  "quizId": "jamb_economics_2012_type_red",
+  "year": 2012,
+  "title": "2012 JAMB Economics Questions - Paper Type RED",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Economics",
+      "question": "Which question paper type of Economics as indicated above is given to you?",
+      "options": ["Type Green", "Type Purple", "Type Red", "Type Yellow"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Economics",
+      "question": "A major disadvantage of a socialist economy is that",
+      "options": [
+        "corruption is rampant",
+        "consumer's sovereignty is lost",
+        "income inequality is entrenched",
+        "there is high level of unemployment"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Economics",
+      "question": "The privatization of public enterprises will lead to efficient management of resources in the economy. This statement can best be described as",
+      "options": [
+        "normative reasoning",
+        "inductive reasoning",
+        "deductive reasoning",
+        "positive reasoning"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "category": "Economics",
+      "question": "The sign of the slope of a graph in economic analysis is important because it",
+      "options": [
+        "shows whether a good is normal or inferior",
+        "shows the relationship between variables",
+        "reveals the magnitude of the change between variables",
+        "helps to determine the unit of measurement of variables"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "category": "Economics",
+      "question": "The percentage contribution of manufacturing sector is",
+      "options": ["67.5", "40.0", "32.4", "25.0"],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Economics",
+      "question": "If the GDP is N60 billion, what is the difference between the contributions of oil and manufacturing sectors?",
+      "options": ["N11.7 billion", "N13.3 billion", "N21.7 billion", "N26.6 billion"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Economics",
+      "question": "If the quantity of rice bought decreases from 250 tonnes to 200 tonnes owing to a 2% rise in price, it shows that there is a change in",
+      "options": [
+        "consumers' income",
+        "demand",
+        "consumers' tastes",
+        "quantity demanded"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Economics",
+      "question": "A rise in income will, ceteris paribus, bring about",
+      "options": [
+        "a movement along the demand curve",
+        "a leftward shift of the demand curve",
+        "a rightward shift of the demand curve",
+        "no effect on the demand curve"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Economics",
+      "question": "Table: Price(₦) 50(500), 70(400). From the above, calculate the price elasticity of demand",
+      "options": ["5.0", "2.0", "1.0", "0.5"],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Economics",
+      "question": "If the price of an item increases by 8% while the quantity demanded falls from 1500 units to 1492 units, the demand is said to be",
+      "options": [
+        "perfectly elastic",
+        "inelastic",
+        "elastic",
+        "perfectly inelastic"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Economics",
+      "question": "Comparison of interpersonal utility is impossible because",
+      "options": [
+        "utility is measured in utils",
+        "marginal utility is not observable",
+        "utility is subjectively determined",
+        "individual income differ"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Economics",
+      "question": "When the slope of the total utility curve is declining, the marginal utility of a consumer will be increasing if he",
+      "options": [
+        "stops consuming more of the commodity",
+        "reduces the quantity consumed",
+        "increases the quantity consumed",
+        "consumes more of another commodity"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Economics",
+      "question": "The consumer is at equilibrium at point",
+      "options": ["N", "P", "M", "K"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Economics",
+      "question": "To move from point M to K, the consumer has to increase the",
+      "options": [
+        "consumption of X and reduce the consumption of Y",
+        "expenditure on Y",
+        "expenditure on X",
+        "consumption of Y and reduce the consumption of X"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Economics",
+      "question": "The supply of cocoa is influenced by",
+      "options": [
+        "seasonal conditions",
+        "the efficacy of fertilizer used",
+        "the demand for beverages",
+        "the availability of close substitutes"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Economics",
+      "question": "If quantity supplied is constant irrespective of price changes, the supply elasticity is",
+      "options": ["unitary", "infinity", "fairly elastic", "perfectly inelastic"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Economics",
+      "question": "The cost elasticity of supply is a useful instrument for measuring",
+      "options": ["profit", "productivity", "national income", "price index"],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Economics",
+      "question": "The invisible hand promotes the interests of",
+      "options": ["consumers", "society", "government", "producers"],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Economics",
+      "question": "Fixing price above equilibrium will cause",
+      "options": [
+        "demand and supply to remain constant",
+        "an increase in quantity supplied",
+        "an increase in supply",
+        "a decrease in quantity supplied"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Economics",
+      "question": "An important function of the price system is to",
+      "options": [
+        "ensure that producers' profits remain high",
+        "guarantee full employment of resources",
+        "allocate resources to most productive uses",
+        "protect the economic interests of government"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Economics",
+      "question": "If all factors are variable in the long run, firms will experience",
+      "options": [
+        "decreasing returns to scale",
+        "increasing returns to scale",
+        "diminishing returns",
+        "economies of scale"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Economics",
+      "question": "The equilibrium point of a firm is attained at the point where the isoquant is",
+      "options": [
+        "greater than the isocost",
+        "less than the isocost",
+        "tangent to the isocost",
+        "greater than the output"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Economics",
+      "question": "The long-run average cost curve touches to the short-run average cost curves at the",
+      "options": [
+        "minimum points of all short run average cost curves",
+        "declining points of all short-run average cost curves",
+        "minimum point of only one of the short-run cost curves",
+        "rising points of all short-run average cost curves"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Economics",
+      "question": "If a firm doubles all inputs in the long run and the total output is less than doubled, this results in",
+      "options": [
+        "diminishing returns",
+        "constant returns to scale",
+        "increasing returns to scale",
+        "decreasing returns to scale"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Economics",
+      "question": "Patents and copyrights enable monopolists to",
+      "options": [
+        "determine the quality of their products",
+        "determine the scale of their products",
+        "restrict information flow to new firms",
+        "restrict entry of new firms"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Economics",
+      "question": "A discriminatory monopoly is characterized by",
+      "options": [
+        "a common elasticity in different markets",
+        "different elasticities in different markets",
+        "a finite elasticity in all markets",
+        "zero elasticity in all markets"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Economics",
+      "question": "Net National Product is derived by deducting",
+      "options": [
+        "net exports from GNP",
+        "subsidies from GDP",
+        "taxes from GDP",
+        "depreciation from GNP"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Economics",
+      "question": "Use the information: The investment expenditure of economy changes by ₦2 Million and MPC is 0.75. What is the change in income?",
+      "options": ["N0.5m", "N1.5m", "N2.6m", "N8.0m"],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Economics",
+      "question": "The multiplier is",
+      "options": ["8", "4", "3", "2"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Economics",
+      "question": "The money that commands a higher market value than its face value is called",
+      "options": ["paper money", "standard money", "commodity money", "fiat money"],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Economics",
+      "question": "If a basket of commodities cost N120 in the base year and N240 in the current year, calculate the price index",
+      "options": ["100", "200", "240", "300"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Economics",
+      "question": "The minimum amount which banks are required to deposit with the central bank is determined by the",
+      "options": [
+        "liquidity ratio",
+        "cash reserve ratio",
+        "minimum lending rate",
+        "aggregate credit ceiling"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Economics",
+      "question": "The major function of money market is to",
+      "options": [
+        "provide funds for long-term financing",
+        "provide funds for short-term financing",
+        "stabilize the value of the local currency",
+        "stabilize domestic prices"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Economics",
+      "question": "An ad valorem tax is imposed on",
+      "options": ["special commodities", "exports", "imports", "the value of a commodity"],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Economics",
+      "question": "A huge national debt is an indication that the gold reserves of a nation has",
+      "options": ["appreciated", "decreased", "depreciated", "stagnated"],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Economics",
+      "question": "Rapid economic development in Nigeria is realizable by",
+      "options": [
+        "continuous dependence on oil",
+        "concentrating more on agriculture",
+        "developing the tourism industry",
+        "diversifying the economy"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Economics",
+      "question": "The primary reason for desiring economic growth is to",
+      "options": [
+        "control inflation",
+        "reduce poverty",
+        "redistribute income",
+        "raise standard of living"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Economics",
+      "question": "An emerging agricultural export crop in Nigeria is",
+      "options": ["cassava", "cotton", "cocoa", "soya beans"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Economics",
+      "question": "A strategy for improving agriculture in Nigeria will involve",
+      "options": [
+        "controlling the prices of agricultural products",
+        "ensuring self-sufficiency in food production",
+        "reducing agricultural exports",
+        "establishing commodity boards"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Economics",
+      "question": "A sugar industry is best located near the source of",
+      "options": ["labour", "raw materials", "power", "capital"],
+      "answer": "B"
+    },
+    {
+      "id": 41,
+      "category": "Economics",
+      "question": "An important contribution of small-scale industries to the Nigerian economy is in the area of",
+      "options": [
+        "technological development",
+        "foreign exchange earnings",
+        "raw materials processing",
+        "labour employment"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "category": "Economics",
+      "question": "A change in the pump price of petrol in Nigeria has a direct effect on the",
+      "options": [
+        "prices of consumer goods",
+        "prices of essential goods",
+        "cost of raw materials",
+        "cost of transportation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Economics",
+      "question": "Long-term funds for investment projects are sourced from the",
+      "options": ["money market", "commodity market", "foreign exchange market", "capital market"],
+      "answer": "D"
+    },
+    {
+      "id": 44,
+      "category": "Economics",
+      "question": "A policy aimed at enhancing globalization of the Nigerian economy is",
+      "options": ["indigenization", "deregulation", "commercialization", "privatization"],
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "category": "Economics",
+      "question": "The Malthusian theory was concerned about the relationship between",
+      "options": [
+        "population growth rates of the rich and the poor nations",
+        "population density and national income",
+        "population growth rate and natural resources",
+        "age distribution of population"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Economics",
+      "question": "In a village of 50 persons, 10 immigrated, 25 died and 5 emigrated in year. Determine the total population",
+      "options": ["10", "20", "30", "50"],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Economics",
+      "question": "A deficit balance of payments is measured by subtracting the debits from the credits in the",
+      "options": [
+        "current account",
+        "current and capital accounts",
+        "current and escrow accounts",
+        "capital and escrow accounts"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 48,
+      "category": "Economics",
+      "question": "One of the functions of ECOWAS is to",
+      "options": [
+        "provide funds for infrastructural development",
+        "determine prices of exports",
+        "redistribute income among citizens",
+        "provide employment for citizens of member nations"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Economics",
+      "question": "The reward on machinery and equipment in the process of production is known as",
+      "options": ["profit", "interest", "rent", "wages"],
+      "answer": "B"
+    },
+    {
+      "id": 50,
+      "category": "Economics",
+      "question": "From this diagram, the minimum wage OW will lead to",
+      "options": [
+        "full employment of resources",
+        "unemployment",
+        "inflation",
+        "full employment of factors of production"
+      ],
+      "answer": "B"
+    }
+  ]
+}

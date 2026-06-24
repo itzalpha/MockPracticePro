@@ -1,0 +1,327 @@
+{
+  "quizId": "jamb_literature_2018",
+  "year": 2018,
+  "title": "2018 JAMB Literature Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A literary work in which the characters and events are used as symbols is known as",
+      "options": ["characterization", "allegory", "metaphor", "parallelism"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Characterization in a novel refers to the",
+      "options": [
+        "writer's opinion of the characters",
+        "way the characters are revealed to the reader",
+        "characters and the way they behave",
+        "readers' opinion of the characters"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: In literary work, verbal irony refers to a",
+      "options": [
+        "device in which the speaker means the opposite of what he says",
+        "situation in which a character speaks or acts against the trend of events",
+        "difficult situation which defies a logical or rational resolution",
+        "device in which the actor on stage means exactly what he says"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: In the theatre, words spoken by a character that are meant to be heard by the audience but not by the other characters on stage is called",
+      "options": ["aside", "soliloquy", "acoustic", "tone"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Drama is the representation of a complete series of actions by means of",
+      "options": [
+        "movement and gesture for the screen and audience",
+        "speech, movement and gesture for the stage only",
+        "speech, movement and gesture for the stage, screen and radio",
+        "speech, gesture and movement for the screen and radio"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A poet's use of regular rhythm is known as",
+      "options": ["allegory", "assonance", "metre", "onomatopoeia"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A literary genre which directly imitates human action is",
+      "options": ["drama", "comedy", "prose", "poetry"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A fable is a story in which",
+      "options": [
+        "allegations are made about characters",
+        "animals or things are used as characters",
+        "there is an important setting",
+        "the story is told in poetic form"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: The juxtaposition of two contrasting ideas in a line of poetry is",
+      "options": ["euphemism", "synecdoche", "catharsis", "oxymoron"],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: The main aim of caricature is to",
+      "options": ["describe", "expose", "emphasize", "ridicule"],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Literature",
+      "question": "Based on Richard Wright's Native Son: Bigger kills Mary due to",
+      "options": ["fear", "envy", "hatred", "distrust"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Literature",
+      "question": "Based on Richard Wright's Native Son: Weekly, Bigger is to be paid",
+      "options": ["twenty dollars", "twenty-five dollars", "thirty dollars", "thirty-five dollars"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Literature",
+      "question": "Based on Richard Wright's Native Son: Mr Dalton is of the opinion that Negroes are happier when they are",
+      "options": ["together", "servants in the white family", "educated", "given some respect"],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Literature",
+      "question": "Based on Bayo Adebowale's Lonely Days: Windows in mourning in Kufi wear garments that are",
+      "options": ["red", "black", "white", "dull"],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Literature",
+      "question": "Based on Bayo Adebowale's Lonely Days: In the novel, bage cape signifies everlasting",
+      "options": ["happiness", "sorrow", "freedom", "despair"],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Literature",
+      "question": "Based on Bayo Adebowale's Lonely Days: Yaremi's only son is",
+      "options": ["Alani", "Wande", "Olode", "Deyo"],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: The novel draws a picture of",
+      "options": ["a useless past", "a totalitarian future", "an unstable moment", "a peaceful atmosphere"],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: The power and oppression of an irresistible evil debased Winston's dreams of",
+      "options": ["freedom and democracy", "internal security", "wealth and capitalism", "sovereignty"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: Room 101 symbolizes a place of",
+      "options": ["rest", "fun", "humiliation", "torture"],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: The novel can be described as",
+      "options": ["optimistic", "antagonistic", "persuasive", "pessimistic"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Literature",
+      "question": "Based on J.P. Clark's Wives' Revolt: In the play, the central idea is that gender equality is",
+      "options": [
+        "undesirable and unattainable",
+        "desirable but unattainable",
+        "attainable and desirable",
+        "obnoxious but desirable"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Literature",
+      "question": "Based on J.P. Clark's Wives' Revolt: In their flight, the women settle at Iyara in order to",
+      "options": ["cure cross-piece", "hurt their husbands", "forestall reconciliation", "seek peace"],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Literature",
+      "question": "Based on J.P. Clark's Wives' Revolt: '...Great Orators in the assembly, and poor nannies at home.' Those being ridiculed here are the",
+      "options": ["husbands", "old women", "wives", "spinsters"],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Literature",
+      "question": "Based on J.P. Clark's Wives' Revolt: '...Those with full breasts have walked out, and that leaves you, me, and the old-girls returned home on retirement, it's the dry season child.' The character to whom the words are spoken in the play is in",
+      "options": [
+        "front of the veranda of Okoro's house",
+        "the kitchen, upstage",
+        "Okoro's front yard, down stage",
+        "the direction of the kitchen, off stage"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Literature",
+      "question": "Based on J.P. Clark's Wives' Revolt: The mutual exchange of abuse in the play is reminiscent of",
+      "options": ["Ikaki", "Udje", "Etiyeri", "Ekpe"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: 'ill-starred wench, pale as thy smock; When we shall meet at compt' is",
+      "options": ["simile", "pun", "metaphor", "paradox"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: Othello kills Desdemona because the",
+      "options": ["former is jealous", "former's race is insulted", "latter is a witch", "latter is an idol"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: Brabantio is opposed to the relationship between Othello and Desdemona because",
+      "options": [
+        "he prefers Iago",
+        "Othello is a moor",
+        "Roderigo woos her first",
+        "Desdemona is too young"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: 'Soft you; a word or two before you go. I have done the state some service, and they know't. No more of that, I pray you, in your letters, When you shall these unlucky deeds relate.' The speech above is made when the speaker is",
+      "options": ["travelling", "sick", "dying", "eloping"],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: '0 heaven; How got she out? O treason of the blood! Father, from hence trust not your daughters' minds By what you see them act. Is there not charms By which the property of youth and maidhood may be abused?' The speaker of the excerpt above is",
+      "options": ["Brabantio", "Othello", "Gratiano", "Roderigo"],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'I wonder how long, you awful parasites, Shall share with me this little bed, And awake me, from my sweet dreams be lost, Sucking blood from my poor head...' Mbure: 'To a Bed-Bug'. The lines are an example of a",
+      "options": ["limerick", "lampoon", "light verse", "light opera"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: The poet persona expresses dismay about",
+      "options": ["bat", "cockroaches", "bed-bugs", "light opera"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: The most dominant figure of speech in the excerpt is",
+      "options": ["metaphor", "simile", "personification", "hyperbole"],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'You Your head is like a drum that is beaten for spirits. You Your ears are like the fans used for blowing fire.' The lines above are a good example of",
+      "options": ["caricature", "ridicule", "satire", "lampoon"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'How can I look at Oyo and say I hate long shiny cars? How can I come to the children and despise international schools? And Koomson comes, and the family sees Jesus Christ in him...' The feeling conveyed by the speaker above is one of",
+      "options": ["anger", "alienation", "hope", "despair"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Hide me now, when night children haunt the earth.' Wole Soyinka: 'Night'. Night children in the stanza above reflects the consciousness of",
+      "options": ["birds", "armed robbers", "animals", "spirit beings"],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Serrated shadows, through dark leaves, Till, bathed in warm suffusion of your dappled cells Sensation pained me, faceless, silent as night thieves.' Wole Soyinka: 'Night'. The dominant mood in the lines above is one of",
+      "options": ["apprehension", "defiance", "joy", "indifference"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'The drums overwhelmed the guns...' J.P. Clark: 'Casualties'. The poet in the excerpt above uses",
+      "options": ["litotes", "symbolism", "onomatopoeia", "alliteration"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: '... They do not see the funeral piles, At home eating up the forests...' J.P. Clark: 'Casualties'. The imagery created in the above uses",
+      "options": ["metaphor", "personification", "synecdoche", "metonymy"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'I cannot rest from travel: I will drink, life to the lees, all times I have enjoyed, Greatly, have suffered greatly.' A.L. Tennyson: 'Ulysses'. The lines above inform the reader that the poet",
+      "options": [
+        "is determined to suffer",
+        "has his poetic imagination kindled",
+        "will cure his sour mood",
+        "will not drink much"
+      ],
+      "answer": "B"
+    }
+  ]
+}

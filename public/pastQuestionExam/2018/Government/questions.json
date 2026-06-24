@@ -1,0 +1,397 @@
+{
+  "quizId": "jamb_government_2018",
+  "year": 2018,
+  "title": "2018 JAMB Government Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Government",
+      "question": "Between 1960 and 1980, Nigeria experienced all the following systems of government except",
+      "options": ["unitary", "federal", "confederal", "parliamentary"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Government",
+      "question": "Which of the following was the first political party in Nigeria?",
+      "options": [
+        "The Action Group (AG)",
+        "Northern People's Congress (NPC)",
+        "National Council of Nigeria and the Cameroons (NCNC)",
+        "Nigerian National Democratic Party (NNDP)"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Government",
+      "question": "The primary function of government in a state is to",
+      "options": [
+        "build schools and hospitals",
+        "provide transport services",
+        "engage in campaigns and rallies",
+        "maintain law and order"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Government",
+      "question": "A country is most likely to have a good government only if it has",
+      "options": [
+        "a good constitution but bad operators",
+        "good operators but bad constitution",
+        "a good constitution and good operators",
+        "illegitimate government"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Government",
+      "question": "Which of the following is a basic principle of democracy? Rule by",
+      "options": [
+        "the majority and the right of the minority",
+        "the minority at the expense of the majority",
+        "the wealthy few",
+        "two political parties"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Government",
+      "question": "Which of the following is a legal source of political authority?",
+      "options": [
+        "Power from the gun",
+        "Economic power",
+        "Minority power",
+        "Power from the electorate"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Government",
+      "question": "Which organ of government is vested with the responsibility of initiating bills and recommending them to the legislature for consideration?",
+      "options": [
+        "Federal House of Representatives",
+        "Executive",
+        "Senate",
+        "Judiciary"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Government",
+      "question": "In democracies, the political participation could be restricted on the basis of",
+      "options": ["religion", "age", "sex", "class"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Government",
+      "question": "Disenfranchisement refers to the",
+      "options": [
+        "qualification of voters in an election",
+        "disqualification of fraudulent president aspirants",
+        "denial of the right to vote in an election",
+        "right to vote and be voted for"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Government",
+      "question": "The limitation of the right to life can be found",
+      "options": [
+        "among the people",
+        "in the case of a convicted person",
+        "in the executive",
+        "in the government"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Government",
+      "question": "Which of the following is not an agent of political socialisation?",
+      "options": ["Tourism", "Mass media", "Peer group", "University"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Government",
+      "question": "Political sovereignty belongs to",
+      "options": ["the people", "government", "military", "the parliament"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Government",
+      "question": "An alien who has lived in Nigeria for twenty years may acquire citizenship by",
+      "options": ["nationalisation", "naturalization", "registration", "marriage"],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Government",
+      "question": "In a republic parliamentary system of government, the ceremonial Head of State is the",
+      "options": ["Chief Justice", "Prime Minister", "President", "Queen"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Government",
+      "question": "A representative government can be established through",
+      "options": ["a general election", "a military coup", "apartheid", "espionage"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Government",
+      "question": "Delegated legislation is suitable for",
+      "options": [
+        "relieving the parliament of its workload",
+        "enthroning the rule of law",
+        "ensuring the fusion of powers",
+        "checking the executive arm of government"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Government",
+      "question": "The indirect rule system succeeded in the Hausa-Fulani society because the",
+      "options": [
+        "society had only one religion",
+        "people received Quranic education",
+        "people were descendants of Uthman dan Fodio",
+        "existing administration favoured the system"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 18,
+      "category": "Government",
+      "question": "The policy of Association was adopted by the",
+      "options": [
+        "British to replace their policy of Indirect Rule",
+        "French to replace their policy of Assimilation",
+        "British on their arrival in West Africa",
+        "French on their departure from West Africa"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Government",
+      "question": "Nationalism in Africa eventually led to",
+      "options": [
+        "a rapid political awareness among the colonialists",
+        "the alignment of the new states",
+        "de-colonisation",
+        "international economic groupings"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Government",
+      "question": "One major achievement of the Richards Constitution of Nigeria was that it",
+      "options": [
+        "united the North and South under a single legislature",
+        "provided for official African members of the Executive Council",
+        "allowed the participation of traditional rulers in government",
+        "introduced the elective principle"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Government",
+      "question": "The 1954 Constitution of Nigeria made the country a true federation because it provided for",
+      "options": [
+        "the abolition of representation of white officials",
+        "the election of all members of parliament",
+        "a division of functions between the centre and the regions",
+        "the post of a Prime Minister at the centre"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Government",
+      "question": "The decision to separate Lagos from the Western Region and make it a neutral Territory was taken at the constitutional conference",
+      "options": [
+        "1950 general conference",
+        "1953 constitutional conference",
+        "1954 constitutional conference",
+        "1963 All party constitutional conference"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Government",
+      "question": "The first Head of State and Head of Government in Nigeria was",
+      "options": [
+        "Lord Fredick Lugard",
+        "Alhaji Abubakar Tafawa Balewa",
+        "General J.T.U. Aguiyi Ironsi",
+        "Alhaji Shehu Shagari"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Government",
+      "question": "Which of the following did not generate political crisis in Nigeria?",
+      "options": [
+        "Adoption of Abuja as the New Federal Capital",
+        "Motion for self-government in 1956 by Enahoro",
+        "1965 election in the Western Region",
+        "1964 General Elections"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Government",
+      "question": "A system of government where political powers are inherited is called",
+      "options": ["monarchy", "diarchy", "democracy", "aristocracy"],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Government",
+      "question": "Democracy can be promoted through",
+      "options": ["gerrymandering", "slander", "accountability", "lobbying"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Government",
+      "question": "The ability to command obedience is called",
+      "options": ["authority", "influence", "legitimacy", "mobilisation"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Government",
+      "question": "Legitimacy is determined mainly by",
+      "options": ["charisma", "influence", "acceptance", "desire"],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Government",
+      "question": "A.V. Dicey popularised the principle of",
+      "options": ["rule of law", "democracy", "political culture", "separation of powers"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Government",
+      "question": "Which of the following is the lowest in the hierarchy of feudal system?",
+      "options": ["Knights", "Serfs", "Nobles", "Lords"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Government",
+      "question": "In which of the following political systems is rule of law most enhanced?",
+      "options": ["Cabinet system", "Feudal system", "Fascist system", "Communist system"],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Government",
+      "question": "The concept of collective responsibility is synonymous with",
+      "options": [
+        "presidential system of government",
+        "military system of government",
+        "unitary system of government",
+        "parliamentary system of government"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Government",
+      "question": "A constitution is the",
+      "options": [
+        "written document of traditional practices",
+        "functional aspect of government activities",
+        "supreme documents of the government",
+        "fundamental laws of the land"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Government",
+      "question": "Which of the following cannot be found in a constitution?",
+      "options": [
+        "Fundamental Human Rights",
+        "Manifestoes of political parties",
+        "Organs of government",
+        "Duties and obligations of citizens"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Government",
+      "question": "A rigid constitution is a feature of",
+      "options": ["unitary system", "monarchical system", "federal system", "confederal system"],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Government",
+      "question": "In 1973, following an OAU resolution, Nigeria broke diplomatic relations with",
+      "options": ["South Africa", "France", "Israel", "Cuba"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Government",
+      "question": "Nigeria's foreign policy of non-alignment was a reaction to",
+      "options": [
+        "British imperialism",
+        "East-West ideological competition",
+        "militarism of ex-colonial powers",
+        "World poverty"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Government",
+      "question": "Which of the following countries had a strained relationship with Nigeria over the Angolan crisis of 1975?",
+      "options": ["The Soviet Union", "Tanzania", "The United States of America", "South Africa"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Government",
+      "question": "The major liberation organisation which fought for Namibia's independence was",
+      "options": ["SWAPO", "ANC", "FRELIMO", "MPLA"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Government",
+      "question": "Which of these international organisations is the predecessor of the United Nations?",
+      "options": [
+        "The European Economic Community",
+        "The Organisation of American States",
+        "The League of Nations",
+        "The North Atlantic Treaty Organisation"
+      ],
+      "answer": "C"
+    }
+  ]
+}

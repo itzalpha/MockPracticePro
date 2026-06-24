@@ -1,0 +1,452 @@
+{
+  "quizId": "jamb_literature_2015",
+  "year": 2015,
+  "title": "2015 JAMB Literature Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Literature",
+      "question": "'Busy old fool, unruly sun why through windows and through curtains call on us?' The most vivid figure of speech in the lines above from Donne's The Sun Rising is",
+      "options": ["simile", "diction", "personification", "pun"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Literature",
+      "question": "The allusion in Hughes's The Negro Speaks of Rivers is mainly",
+      "options": ["biblical", "classical", "literary", "historical"],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Literature",
+      "question": "In Adeoti's Hard Lines, Sodium cyanide is",
+      "options": ["poisonous", "adhesive", "sweet", "fragrant"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Literature",
+      "question": "In Owonibi's Homeless, not Hopeless the persona explains that street beggars",
+      "options": [
+        "always worry about heaven",
+        "attend conferences in towns",
+        "are concerned with their daily needs",
+        "rarely sleep and dream"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Literature",
+      "question": "The poet persona in Serenade is a",
+      "options": ["suitor", "mother", "spinster", "passer-by"],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Literature",
+      "question": "In Cheney-Coker's Myopia, peasants refer to",
+      "options": [
+        "under-privileged masses",
+        "politicians",
+        "farmers",
+        "rural dwellers"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Literature",
+      "question": "In Angira's Expelled, the poet persona laments the",
+      "options": [
+        "loss of his property",
+        "harrowing experiences from the stranger's visit",
+        "presence of the strangers",
+        "problem of his family and their economic implications"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Literature",
+      "question": "Fletcher's Upon An Honest Man's Fortune achieves its lyrical effect through the use of",
+      "options": ["synecdoche", "antithesis", "enjambment", "ballad"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Literature",
+      "question": "Rhythm is achieved in Raleigh's The Soul's Errand through the use of",
+      "options": ["metaphor", "alliteration", "repetition", "antithesis"],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Literature",
+      "question": "The title of Umeh's Ambassador of Poverty is",
+      "options": ["repetition", "an alliteration", "an irony", "a paradox"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Literature",
+      "question": "The repetition of a consonant sound in quick succession for sound effect is",
+      "options": ["alliteration", "pun", "onomatopoeia", "assonance"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Literature",
+      "question": "A play in which the acts succeed one another without probable or necessary sequence is",
+      "options": ["episodic", "simple", "linear", "convoluted"],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Literature",
+      "question": "A technique by which a previous scene or action can be recalled in a play to shed light on the present action is",
+      "options": ["climax", "flashback", "interlude", "catharsis"],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Literature",
+      "question": "Criticism is a literary activity which seeks to",
+      "options": [
+        "find faults in a literary work",
+        "analyse and evaluate a literary work",
+        "compare and contrast novels",
+        "discover the beauty of a literary work"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Literature",
+      "question": "A situation where an actor addresses the audience without the other actors hearing him is called",
+      "options": ["soliloquy", "chorus", "aside", "solo"],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Literature",
+      "question": "A band of singers and dancers in drama who act as a link between the play and the audience is the",
+      "options": ["chorus", "clown", "playwright", "cast"],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Literature",
+      "question": "A character whose name is used as the title of the text is",
+      "options": ["antagonist", "round", "eponymous", "flat"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Literature",
+      "question": "In poetry, the term license implies",
+      "options": [
+        "freedom to sell poems",
+        "liberty the poets take with language",
+        "approval given to poets to compose poems",
+        "honour given to deserving poets"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Literature",
+      "question": "The person who takes the leading role in a play or novel is the",
+      "options": ["protagonist", "actor", "antagonist", "actress"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Literature",
+      "question": "A form of writing in which the poet writes with nostalgia about simple village life is",
+      "options": ["ballad", "romance", "epic", "pastoral"],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Literature",
+      "question": "'We all make decisions. Sometimes it is wrong, sometimes it is right.' The speaker in the lines above is",
+      "options": ["afraid", "excited", "pessimistic", "reassuring"],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Literature",
+      "question": "'Her neck is rope-like thin, long and skinny and her face sickly pale.' Okot p' Bitek: Song of Lawino. The style used in the lines is",
+      "options": ["narrative", "argumentative", "dramatic", "descriptive"],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Literature",
+      "question": "'Once upon a time son, they used to laugh with their eyes; but now they only laugh with their teeth, while their ice-block-cold eyes search behind my shadow.' G. Okara: Once upon a time. The lines above are expressive of",
+      "options": ["friendliness", "insincerity", "jealousy", "sympathy"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Literature",
+      "question": "'When she opens her heart the savior's image!' Traditional: Love Song. The allusion in the lines above shows",
+      "options": [
+        "that the poet is a Christian",
+        "that his love had a heart surgery",
+        "the climax of love relationship",
+        "the anti-climax of love relationship"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Literature",
+      "question": "'Ay, your times were fine times indeed you have been telling us of them for many a long year. Here we live in an old rumbling mansion, that looks for all the world like an inn, but we never see company.' Goldsmith: She Stoops to Conquer. The figure of speech in the world like an inn is",
+      "options": ["irony", "euphemism", "simile", "metaphor"],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "category": "Literature",
+      "question": "'She gave out colanuts and together they ate to appease the angry earth and amadioha thunder.' The figure of speech in the line above is",
+      "options": ["personification", "simile", "hyperbole", "metaphor"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Literature",
+      "question": "From the lines in question 25, the speaker feels",
+      "options": ["hopeful", "frustrated", "regretful", "happy"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Literature",
+      "question": "'Her neck is rope-like thin, long and skinny and her face sickly pale.' Okot p' Bitek: Song of Lawino. The style used in the lines expresses",
+      "options": ["ridicule", "admonition", "anger", "sympathy"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Literature",
+      "question": "'Ah, sunflower, weary of time who contests the steps of the sun seeking after that sweet golden clime where the travellers' journey is done.' The figure of speech in the second line above is",
+      "options": ["simile", "metaphor", "irony", "hyperbole"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Literature",
+      "question": "'There is no art to find the mind's construction on the face he was a gentleman on whom I built an absolute trust.' Shakespeare: Macbeth. The gentleman in the lines above",
+      "options": [
+        "annoys the speaker",
+        "fights with the speaker",
+        "detests the speaker",
+        "betrays the speaker"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Literature",
+      "question": "The flourishing fish market in the novel is located in",
+      "options": ["St. Louis", "Canary Island", "Cleveland", "Havana"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Literature",
+      "question": "In summary, the old man can be described as",
+      "options": ["a Marxist", "an idealist", "an optimist", "a realist"],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Literature",
+      "question": "As he struggled with the fish and the sharks, the old man constantly talks to himself because",
+      "options": [
+        "he is afraid of the sea",
+        "that is what all fishermen do",
+        "it will make the sharks leave",
+        "the boy has left him"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Literature",
+      "question": "To the old man, mandolin is",
+      "options": [
+        "a symbol of oppression",
+        "the cause of the ill-luck",
+        "a source of encouragement",
+        "typical of lazy youths"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Literature",
+      "question": "The subject matter of the novel is",
+      "options": ["domestic violence", "religious zeal", "child abuse", "marital infidelity"],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Literature",
+      "question": "In the Achike family, the character who is central to the theme is",
+      "options": ["Kambili", "mama", "sisi", "Jaja"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Literature",
+      "question": "The novel exposes",
+      "options": [
+        "military dictatorship",
+        "the travails of a single girl",
+        "what happens in a family with a highhanded father",
+        "the problem of running a large family in an urban society"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Literature",
+      "question": "'A priest rushed forward and poured libation,... Having thus appealed to the keeper of the spirit world, they waited for results. Moments passed before the bearers could move again.' The incident is the",
+      "options": [
+        "sacrifice to make pokuwaa pregnant",
+        "burial of Yaw Boakye",
+        "search for Yaw Boakye",
+        "search for the missing black hen"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Literature",
+      "question": "According to the medicine man, pokuwaa has miscarriage because",
+      "options": [
+        "Kwadwo often beats her",
+        "she is barren from birth",
+        "her mother does not offer thanksgiving sacrifice",
+        "Kwadwo's mother is a powerful witch"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 40,
+      "category": "Literature",
+      "question": "The incident narrated above takes place",
+      "options": [
+        "on the way to the stream",
+        "at the market place",
+        "close to the cemetery",
+        "at the village square"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 41,
+      "category": "Literature",
+      "question": "The central theme of the play is",
+      "options": ["man and nature", "heaven and earth", "sin and forgiveness", "slow and steady"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Literature",
+      "question": "In the play, Prospero leaves his Dukedom of Milan to devote his time to the pursuit of",
+      "options": ["magic", "knowledge", "romance", "recreation"],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Literature",
+      "question": "Prospero's sense of justice is one sided because",
+      "options": [
+        "while he is angry with Antonio, he enslaves Ariel and Caliban",
+        "he wants his dukedom back, so he can rule again",
+        "he sees his usurpation from one side",
+        "he is unfair to Miranda"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Literature",
+      "question": "An idea that recurs in the play is",
+      "options": [
+        "people's love for power",
+        "people's love for money",
+        "development of the Island",
+        "love at first sight"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Literature",
+      "question": "Gonzalo in the play is",
+      "options": [
+        "Antonio's brother",
+        "a Milan Senator",
+        "a Neapolitan Councillor",
+        "Sebastian's co-conspirator"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Literature",
+      "question": "In the play, the gods are portrayed as",
+      "options": [
+        "saviours of mankind",
+        "architects of man's destiny",
+        "helpless",
+        "amorous"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "category": "Literature",
+      "question": "In the play, Osofisan shows that war",
+      "options": [
+        "is destructive",
+        "is injurious to the gods",
+        "builds human society",
+        "must be fought with patriotic zeal"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Literature",
+      "question": "Orisaye insists that she receives revelations from",
+      "options": ["Sango", "Ogun", "Orunmila", "Obatala"],
+      "answer": "D"
+    },
+    {
+      "id": 49,
+      "category": "Literature",
+      "question": "In the play, a General of the Allied Forces is",
+      "options": ["Okunade", "Erelu", "Akinjobi", "Anlugbua"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Literature",
+      "question": "In the play, the Oba Asunkungbade is the",
+      "options": [
+        "war leader of Ijebu",
+        "Ooni of Ife",
+        "monarch of Oyo",
+        "founder of Owu-Ipole"
+      ],
+      "answer": "D"
+    }
+  ]
+}

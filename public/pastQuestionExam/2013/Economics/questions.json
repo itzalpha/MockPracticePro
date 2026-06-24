@@ -1,0 +1,527 @@
+{
+  "quizId": "jamb_economics_2013_type_u",
+  "year": 2013,
+  "title": "2013 JAMB Economics Questions - Paper Type U",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Economics",
+      "question": "Which question paper type of Economics is given to you?",
+      "options": ["Type B", "Type I", "Type B", "Type U"],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Economics",
+      "question": "An economy in which both the public and private sectors contribute to economic growth is as",
+      "options": [
+        "feudal economy",
+        "capitalist economy",
+        "socialist economy",
+        "mixed economy"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Economics",
+      "question": "If the standard deviation of a given data is 53, what is the variance?",
+      "options": ["2,082", "2,809", "2,808", "2,209"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Economics",
+      "question": "Which of the following set of statistical tools is used for further economic analysis?",
+      "options": [
+        "the median and standard deviation",
+        "the mean and mode",
+        "the mean and standard deviation",
+        "the mode and median"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "category": "Economics",
+      "question": "An advantage of the range as a measure of dispersion is that it",
+      "options": [
+        "can be used to calculate open-ended distribution",
+        "make use of all values of observations in a distribution",
+        "takes all values into consideration",
+        "is useful for further statistical calculation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Economics",
+      "question": "Find the median of the following set of data 35, 10, 14, 38, 15, 18, 22, 30 and 28",
+      "options": ["10", "38", "35", "22"],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Economics",
+      "question": "An increase in demand without a corresponding change in supply will lead to",
+      "options": [
+        "a decrease in equilibrium price and increase in equilibrium quantity",
+        "an increase in equilibrium price and quantity",
+        "a decrease in equilibrium price and quantity",
+        "an increase in equilibrium price and a decrease in equilibrium quantity"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Economics",
+      "question": "An increase in the price of a commodity will result in",
+      "options": [
+        "a decrease in the quantity demanded",
+        "an increase in demand",
+        "an increase in quantity demanded",
+        "a decrease in demand"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Economics",
+      "question": "If the price of a bicycle changes from N120 to N80 and quantity bought changes from 300 to 500 units, the elasticity of demand for bicycle is",
+      "options": ["66.7", "0.5", "1.5", "2.0"],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Economics",
+      "question": "From the graph above, the price elasticity of demand is",
+      "options": [
+        "unitarily elastic",
+        "perfectly elastic",
+        "perfectly inelastic",
+        "fairly inelastic"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Economics",
+      "question": "One of the assumptions of the cardinalist approach is",
+      "options": [
+        "diminishing marginal rate of substitution",
+        "the consistency and transitivity of choice",
+        "that total utility depends on the quantity consumed of the commodities",
+        "unstable marginal utility of money"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Economics",
+      "question": "Utility is the satisfaction derived from the",
+      "options": [
+        "distribution of goods and services",
+        "use of goods and services",
+        "demand of goods and services",
+        "production of goods and services"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Economics",
+      "question": "From the indifference curve, consumer will prefer combination",
+      "options": ["F", "S", "M", "K"],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Economics",
+      "question": "One of the major factors that brings about changes in supply is",
+      "options": [
+        "market discrimination",
+        "availability of storage facilities",
+        "the cost of storage",
+        "incentives granted to workers"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Economics",
+      "question": "If P = 1/4 (Qs + 10). What is the quantity supplied at N14?",
+      "options": ["14", "60", "46", "32"],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Economics",
+      "question": "If the supply of a product is elastic, a small reduction in price will",
+      "options": [
+        "reduce the cost of production",
+        "reduce the quantity supplied",
+        "increase the quantity supplied",
+        "lead to no change in the quantity supplied"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Economics",
+      "question": "The supply of beverages by firms in a monopolistic market is an example of",
+      "options": [
+        "derived demand",
+        "competitive supply",
+        "composite supply",
+        "joint demand"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Economics",
+      "question": "If the price of a commodity is fixed below equilibrium, this will lead to",
+      "options": [
+        "excess demand",
+        "a decrease in price",
+        "an increase in price",
+        "excess supply"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Economics",
+      "question": "One of the criticisms of the price mechanism is that",
+      "options": [
+        "producers are sovereign",
+        "it provides low degree of freedom",
+        "it widens the inequitable gap",
+        "consumers are sovereign"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Economics",
+      "question": "In Nigeria, government can reduce the cost of accommodation by fixing rent",
+      "options": [
+        "at the prevailing rate",
+        "at the equilibrium price",
+        "above the equilibrium price",
+        "below the equilibrium price"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Economics",
+      "question": "If a refinery achieves a reduction in cost by purchasing and transporting crude oil in large quantities, it enjoys",
+      "options": ["economies of scale", "specialization", "division of labour", "diseconomies of scale"],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Economics",
+      "question": "An isoquant lying above to the right of another represents",
+      "options": [
+        "a higher output level",
+        "constant returns to scale",
+        "over-capacity utilization",
+        "a lower output level"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Economics",
+      "question": "From the graph above, R represents",
+      "options": ["marginal cost", "total cost", "variable cost", "fixed cost"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Economics",
+      "question": "The optimum level of output of the firm is",
+      "options": ["BC", "OB", "OS", "BS"],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Economics",
+      "question": "The total revenue of the firm is represented by",
+      "options": ["GHEF", "GHJC", "EFJC", "GHOB"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Economics",
+      "question": "A measure of national income used as comparison of standard of living among nations is",
+      "options": [
+        "net national product",
+        "gross domestic product",
+        "gross national product",
+        "per capita income"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Economics",
+      "question": "The speculative demand for money is inversely related to the",
+      "options": ["interest rate", "level of income", "exchange rate", "inflation rate"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Economics",
+      "question": "If Mr. K obtains a N50.000 loan from a bank for the purpose of providing household needs, the demand for money is said to be",
+      "options": [
+        "transactionary",
+        "speculative",
+        "precautionary and speculative",
+        "transactional and speculative"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Economics",
+      "question": "Which of the following is used by the Central Bank of Nigeria to control inflation?",
+      "options": ["Tariff on imports", "Tax rate", "Exchange rate", "Discount rate"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Economics",
+      "question": "If CBN reduces money supply, the interest rate will",
+      "options": ["fluctuate", "rise", "fall", "remain unchanged"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Economics",
+      "question": "An example of an expansionary fiscal policy action is",
+      "options": [
+        "decrease in the corporate profit tax rates",
+        "decrease in welfare payments",
+        "purchase of government securities",
+        "decrease in the bank rate"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Economics",
+      "question": "A tax on land will ultimately fall",
+      "options": [
+        "partly on agents and users",
+        "entirely on users",
+        "entirely on owners",
+        "partly on users and owners"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Economics",
+      "question": "One of the goals of development plans in Nigeria is to",
+      "options": [
+        "increase the profitability of multinational businesses",
+        "improve the country's GDP",
+        "achieve higher standard of living for the citizens",
+        "deregulate the economy"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Economics",
+      "question": "Life insurance companies contribute to economic development by holding a part of their assets in",
+      "options": [
+        "long-term financial instruments",
+        "money market instruments",
+        "cash and near money",
+        "short-term financial instruments"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Economics",
+      "question": "In order to add value to Nigeria agricultural produce, there is need to",
+      "options": [
+        "cultivate high breed crops",
+        "process them into finished goods",
+        "adopt modern storage methods",
+        "advertise them in European markets"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Economics",
+      "question": "The main reason for low agricultural produce in west Africa is need to",
+      "options": [
+        "the presence of large-scale agro-allied industries",
+        "high dependency ratio",
+        "over dependence on agriculture for subsistence",
+        "the use of crude implements in farming process"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Economics",
+      "question": "The most important determinant for the location of a brick industry is the availability of",
+      "options": ["market", "power supply", "water", "raw materials"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Economics",
+      "question": "In Nigeria, efficiency in public corporations can be achieved through",
+      "options": ["public offer", "indigenization", "privatization", "nationalization"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Economics",
+      "question": "Government participation in the oil industry was necessitated by the",
+      "options": [
+        "annual increase in production",
+        "formation of OPEC",
+        "high demand for crude oil",
+        "huge investment outlay"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Economics",
+      "question": "The deregulation of the petroleum sector in Nigeria will bring about",
+      "options": [
+        "efficiency in pricing and distribution of the products",
+        "an end to the importation of fuel",
+        "an end to foreign firms' dominance",
+        "fixing appropriate production quotas"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Economics",
+      "question": "A distinguishing characteristic of consumer co-operative society is that the",
+      "options": [
+        "the maximum number of shareholders is 20",
+        "members are the owners",
+        "members are the workers",
+        "the minimum number of shareholders is 5"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Economics",
+      "question": "A major disadvantage of partnership business is",
+      "options": [
+        "difficulty in the transfer of shares",
+        "distrust among members",
+        "limited liability",
+        "large capital outlay"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Economics",
+      "question": "The quality of labour force in Nigeria can be improved by",
+      "options": [
+        "establishing more tertiary institutions",
+        "creating sufficient job opportunities",
+        "encouraging the study of science and technology",
+        "establishing more skills acquisition centres"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 44,
+      "category": "Economics",
+      "question": "The effect of emigration on a country's population is",
+      "options": [
+        "decrease in the population",
+        "decrease in job opportunities",
+        "increase in population",
+        "increase in dependency ratio"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Economics",
+      "question": "A measure for preventing the external value of the naira from falling is for the government to",
+      "options": [
+        "increase its spending with foreign reserve",
+        "sell its own currency",
+        "reduce interest rate",
+        "buy its currency with foreign reserve"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 46,
+      "category": "Economics",
+      "question": "A fiscal policy instrument that can influence the demand pattern in an economy is",
+      "options": ["government spending", "interest rate", "income tax", "tariff"],
+      "answer": "C"
+    },
+    {
+      "id": 47,
+      "category": "Economics",
+      "question": "One of the main achievements of the Economic Commission for Africa is",
+      "options": [
+        "eliminating trade restrictions among states",
+        "encouraging transport and communication development",
+        "guaranteeing a steady flow of foreign investment into Africa",
+        "providing the machinery for collaboration on monetary issues"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Economics",
+      "question": "The rate of interest charge on loans depends largely on",
+      "options": [
+        "the prevailing exchange rate",
+        "marginal efficiency of capital",
+        "the risk associated with the loan",
+        "the prevailing tax rate"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Economics",
+      "question": "A valid explanation for real wage growth is",
+      "options": [
+        "an increase in the rate of productivity",
+        "the rising cost of capital accumulation",
+        "a contraction of employment in service industries",
+        "an increase in the quantity of labour"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Economics",
+      "question": "If Mr. X lost his clerical job at a store and searched for a similar job for ten months before finding one this implies that Mr. X was",
+      "options": [
+        "structurally unemployed",
+        "frictionally unemployed",
+        "seasonally unemployed",
+        "cyclically unemployed"
+      ],
+      "answer": "B"
+    }
+  ]
+}

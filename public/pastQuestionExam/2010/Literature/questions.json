@@ -1,0 +1,407 @@
+{
+  "quizId": "jamb_literature_2010",
+  "year": 2010,
+  "title": "2010 JAMB Literature Questions - Paper Type A",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Literature",
+      "question": "Which literature in English Question Paper Type is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: 'I simply don't understand what's the matter with everybody today. Everybody let me down, and the speaker above is referring to __.",
+      "options": ["Fosuwa and Maidservant", "Hannah and George", "Aaron and Maanan", "Lawyer B and Mrs. B"],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: Maanan expresses dislike for Lawyer B because of __.",
+      "options": [
+        "his condemnation of her choice of career",
+        "his recent advances towards her",
+        "the betrayal of her father's trust",
+        "the betrayal of his wife's trust"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: The traditional order in the play is represented by __.",
+      "options": ["Mrs. B", "Hannah", "Maanan", "Aunt"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Literature",
+      "question": "Based on J.C. De Graft's Sons and Daughters: Where does the play take place?",
+      "options": ["On the street", "In George's place", "In Aunt's house", "In Ofosu's place"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: '0' deadly sin! O rude unthankfulness! Thy fault our law calls death, but the kind Prince, Taking thy part, hath rushed aside the law And turned that black word...' Deadly sin refers to the __.",
+      "options": ["suicide of Juliet", "suicide of Romeo", "murder of Paris", "murder of Tybalt"],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: The play is mostly written in __.",
+      "options": ["blank verse", "free verse", "metres", "foot"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: '0' serpent heart, hid with a flowering face!' The statement above refers to __.",
+      "options": ["Juliet", "Romeo", "Tybalt", "Benvolio"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: The spatial setting of the play is __.",
+      "options": ["Athens", "Verona", "Padua", "Venice"],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Romeo and Juliet: Romeo is banished to Mantua because he __.",
+      "options": [
+        "kills Tybalt in a street duel",
+        "marries Juliet without parental consent",
+        "attends Capulet's party uninvited",
+        "attempts to kill Paris his rival"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Literature",
+      "question": "Based on Buchi Emecheta's The Joys of Motherhood: In the novel, the society puts high value on __.",
+      "options": ["egalitarianism", "male ascendancy", "procreation", "gender equity"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Literature",
+      "question": "Based on Buchi Emecheta's The Joys of Motherhood: The medicine man links the lump discovered on the head of Nnu Ego at birth, to the __.",
+      "options": [
+        "possession of physical admirable qualities that makes her an epitome of perfection",
+        "wound inflicted on the slave woman buried with Agbadi's wife",
+        "coming back of the Agunwa to the society to live again",
+        "ill-luck and tragic events attributed to a predestined fate"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Literature",
+      "question": "Based on Buchi Emecheta's The Joys of Motherhood: The constant companions of Nnaife's family are __.",
+      "options": [
+        "togetherness and happiness",
+        "poverty and hunger",
+        "sickness and joblessness",
+        "disagreement and humiliation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Literature",
+      "question": "Based on Ferdinand Oyono's The Old Man and the Medal: The disagreement between Mvondo and Nti centres on the latter's claim to have __.",
+      "options": [
+        "assisted Meka in getting the medal",
+        "eaten the entire entrails of a sheep",
+        "eaten more than his share of the food",
+        "been in a white man's office"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Literature",
+      "question": "Based on Ferdinand Oyono's The Old Man and the Medal: Meka can be best be described as__.",
+      "options": [
+        "an egocentric old man",
+        "a simple-hearted old man",
+        "an impulsive old man",
+        "an old religious bigot"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Literature",
+      "question": "Based on Ferdinand Oyono's The Old Man and the Medal: In the novel, the colonialists treat the Africans with __.",
+      "options": ["kids' gloves", "disdain", "indifference", "honour"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: The Ministry of peace is concerned with making _.",
+      "options": ["instruments", "weapons", "wars", "reconciliation"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: The subject matter of the novel is __.",
+      "options": [
+        "totalitarian dictatorship",
+        "exploitation and cruelty",
+        "retributive justice",
+        "class segregation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: How did Winston start his rebellion against the state __.",
+      "options": [
+        "By engaging in anti-party activities",
+        "By keeping a private diary",
+        "When he started a secret affair",
+        "When he spied on the party"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Literature",
+      "question": "Based on George Orwell's Nineteen Eighty-four: The party seeks power for __.",
+      "options": ["the nation", "its own sake", "its members", "peoples' sake"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Literature",
+      "question": "Based on selected poems: As the dancers move through paths strewn with glass chips, the images in Adeoti's Naked Soles change from __.",
+      "options": ["joy to excitement", "inaction to action", "pain to grief", "sorrow to joy"],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Literature",
+      "question": "Based on selected poems: Rubadiri's An African Thunderstorm, says that during thunderstorm in the village",
+      "options": [
+        "women cook their food",
+        "children play in the rain",
+        "children are delighted while women move in and out",
+        "both women and children are delighted"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Literature",
+      "question": "Based on selected poems: 'Yet in their finger upon Our navel The midwives of the spirit say They feel a foetal throb.' The dominant literary device used in the extract above from Acquah's In the Navel of the Soul is",
+      "options": ["epigram", "allegory", "enjambment", "rhythm"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Literature",
+      "question": "Based on selected poems: In Kunene's A heritage of Liberation, the poet persona requests that the weapons of warfare be handed to their __.",
+      "options": ["friends", "relations", "grand children", "families"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Literature",
+      "question": "Based on selected poems: The predominant device in Launko's End of the War is __.",
+      "options": ["onomatopoeia", "antithesis", "oxymoron", "paradox"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Literature",
+      "question": "Based on selected poems: The theme of the poem Give Me The Minstrel's Seat centres on __",
+      "options": ["divorce", "fortune", "marriage", "companionship"],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Literature",
+      "question": "Based on selected poems: The poet persona in Marvell's To His Coy Mistress is willing to praise the lady's eyes for",
+      "options": ["thirty thousand years", "six decades", "two centuries", "a century"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Literature",
+      "question": "Based on selected poems: In Lawrence's Bat, the poet persona mistakes the bats for",
+      "options": ["owls", "swallows", "pipistrello", "sparrows"],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "category": "Literature",
+      "question": "Based on selected poems: In Eliot's Journey of the Magi, the magi are aided on their journey by",
+      "options": ["donkeys", "horses", "camels", "chariots"],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Literature",
+      "question": "Based on selected poems: According to Cope's Sonnet VII, poetry is basically__.",
+      "options": ["boring", "therapeutic", "philosophical", "inspiring"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A play which mainly aims at provoking excessive laughter is called",
+      "options": ["tragi-comedy", "comedy", "a farce", "satire"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Both comedy and tragedy have __.",
+      "options": ["happy ending", "climax", "tragic hero", "stanza"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A formal dignified speech or writing praising a person or a thing for past or present deeds is",
+      "options": ["premiere", "eulogy", "anthology", "lampoon"],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: The narrative style in which the hero tells his own story directly is the __.",
+      "options": ["objective", "subjective", "first-person", "third-person"],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: The physical, historical or cultural background of a literary work is referred to as",
+      "options": ["episode", "plot", "time", "setting"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A plot structure that defies chronology can be described as",
+      "options": ["open-ended", "circular", "episodic", "organic"],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Pun as a literary device deals with",
+      "options": [
+        "placing two opposite phrases",
+        "placing words side by side",
+        "playing on words",
+        "arrangement of words"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: In a narrative poem, the poet attempts to",
+      "options": ["summarize a story", "describe a place", "preach a sermon", "tell a story"],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: The account of experiences of an individual during the course of a journey is known as",
+      "options": ["a travelogue", "an autobiography", "a catalogue", "a memoir"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Satirical writing employs _.",
+      "options": ["epigram", "synecdoche", "irony", "onomatopoeia"],
+      "answer": "C"
+    },
+    {
+      "id": 41,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Basha: You dumb skull of a bone head . . . you will face court martial for this. You look everywhere? You search inside toilet bowl?' - Wole Soyinka: King Baabu. The person being addressed above is a",
+      "options": ["soldier", "student", "domestic servant", "lawyer"],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: From the tone of the speech above, the speaker is obviously",
+      "options": ["enraged", "lackadaisical", "elated", "happy"],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'That year the harvest was sad, like a funeral, and many farmers wept as they dug up the miserable yams. One man tied his cloth to a tree branch and hanged himself.' - Chinua Achebe: Things Fall Apart. The mood conveyed in the excerpt above is one of",
+      "options": ["sadness", "frustration", "sympathy", "dilemma"],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'That age is best which is the first, when youth and blood are warmer, But being spent, the worse, and worst Time still succeed the former.' The rhyme scheme in the excerpt above is",
+      "options": ["bbaa", "aabb", "abab", "abba"],
+      "answer": "C"
+    },
+    {
+      "id": 45,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'But the towering earth was tired sitting in one position. She moved, suddenly, and the houses crumbled, mountains heaved horribly, and the work of a million years was lost.' The subject matter of the extract above is",
+      "options": ["storm", "sea waves", "house movement", "earthquake"],
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'And your laughter like a flame piercing the shadows Has revealed Africa to me beyond the snow of yesterday.' From the poem above, shadow means",
+      "options": ["famine", "bleak future", "period of sufferings", "abstract ideas"],
+      "answer": "D"
+    },
+    {
+      "id": 47,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Don't panic. Be calm, If you are somehow upset ...try to regain your composure.' The speaker in the excerpt above is",
+      "options": ["hopeless", "uncertain", "afraid", "confident"],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Move him into the sun Gently its touch awoke him once, At home, whispering of fields unsown Always it woke him even in France Until this morning and this snow If anything might rouse him now This kind old sun will know Think how it wakes the seeds Woke, once, the clays of a cold star Are limbs, so dear achieved, are sides Full nerved still swarm too hard to stir Was it, for this the clay grew tall? O what made fatuous sunbeams toil To break earth's sleep at all.' The poem can be described as",
+      "options": ["a lyric", "an epic", "a sonnet", "an elegy"],
+      "answer": "D"
+    },
+    {
+      "id": 49,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: The theme of the poem is",
+      "options": ["futility of life", "distortion of life", "creation of life", "vanity of life"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'A cursing rogue with a merry farce, Upon a crutch, Stumbled upon that windy place Called cruachan, and it was as much.' The rhyme scheme of the stanza above is",
+      "options": ["aabb", "abab", "bbaa", "abba"],
+      "answer": "B"
+    }
+  ]
+}

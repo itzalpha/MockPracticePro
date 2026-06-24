@@ -1,0 +1,491 @@
+{
+  "quizId": "jamb_economics_2014_type_l",
+  "year": 2014,
+  "title": "2014 JAMB Economics Questions - Paper Type L",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Economics",
+      "question": "Which question paper type of Economic is given to you?",
+      "options": ["Type F", "Type E", "Type L", "Type S"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Economics",
+      "question": "The choice of how to produce in a command economy is determined by",
+      "options": ["government", "consumer", "industrialists", "labour unions"],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Economics",
+      "question": "In capitalist economies, questions about what to produce are ultimately answered by",
+      "options": [
+        "income level of households",
+        "available technical skills in the economy",
+        "output decisions of firms",
+        "holding decision of households"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Economics",
+      "question": "The best measure of dispersion to determine the tallest tree in a forest is",
+      "options": ["range", "variance", "standard deviation", "mean deviation"],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "category": "Economics",
+      "question": "What is the percentage contribution of services to the national income?",
+      "options": ["15%", "10%", "54%", "24%"],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Economics",
+      "question": "If the national income is 360m, the contribution of the manufacturing sector is",
+      "options": ["312m", "39m", "318m", "317m"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Economics",
+      "question": "A combination of factors responsible for a shift from D0D0 to D1D1 are",
+      "options": [
+        "consumers income and change in technology",
+        "price of the commodity and weather conditions consumers income and population size",
+        "consumers taste and change in price"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Economics",
+      "question": "Given that Qd = 40-2P and Qs = 6P+24. Calculate the equilibrium price.",
+      "options": ["₦34", "₦32", "₦36", "₦16"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Economics",
+      "question": "A change in demand for a normal goods implies that, there is a",
+      "options": [
+        "change in the quantity demanded as price changes",
+        "shift in the demand curve",
+        "movement along a given demand curve",
+        "change in the price elasticity of Demand"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Economics",
+      "question": "If a 10% rise in price causes a 5% decrease in the quantity demanded of a commodity, the elasticity demand is",
+      "options": ["unitary elastic", "0.5", "2.0", "perfectly inelastic"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Economics",
+      "question": "From the graph above, the consumer will attain equilibrium at point",
+      "options": ["J", "K", "L", "M"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Economics",
+      "question": "A rightward shift of the budget line is caused by a",
+      "options": [
+        "fall in consumer income",
+        "change in consumer taste",
+        "fall in the commodity relative price",
+        "rise in the commodity relative price"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Economics",
+      "question": "Given the supply function P = 1/4 (Qs+10) when P = N10, what is Qs?",
+      "options": ["20", "15", "50", "30"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Economics",
+      "question": "Table: Price(₦) 8(20), 10(24). From the table above, Calculate the price elasticity of supply",
+      "options": ["0.50", "0.80", "2.00", "1.25"],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Economics",
+      "question": "When price is set below equilibrium, this will lead to",
+      "options": [
+        "an increase in the quantity supplied",
+        "a new equilibrium",
+        "a decrease in the quantity supplied",
+        "a fall in price"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Economics",
+      "question": "Price mechanism determines the prices of commodities through",
+      "options": ["auctioning", "market forces", "the sales of treasury bills", "government legislation"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Economics",
+      "question": "Table: Unit of labour 1(8), 2(20), 3(E), 4(28), 5(40). Total product 8,20,E,28,40. Average product 8,10,9,7,8. Marginal product 8,12,7,4,12. From the table above, find the values of E and F respectively",
+      "options": ["27 and 1", "68 and 12", "28 and 5", "12 and 19"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Economics",
+      "question": "If the production of a large firm is higher than that of a small firm, it is experiencing.",
+      "options": [
+        "external economies of scale",
+        "external diseconomies of scale",
+        "internal economies of scale",
+        "internal diseconomies of scale"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Economics",
+      "question": "Division of labour requires that, the tasks in a production line be performed",
+      "options": ["by specialists", "in stages", "by all workers", "by unskilled labourers"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Economics",
+      "question": "Given that FC = ₦500, VC = ₦1,500, and Q = 50 units. Find the average cost of the product.",
+      "options": ["₦30", "₦40", "₦10", "₦20"],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Economics",
+      "question": "Rent and administrative expenses are examples of",
+      "options": ["average fixed costs", "average variable costs", "fixed costs", "variable costs"],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Economics",
+      "question": "A perfect competitor will continue to expand output up to the point where",
+      "options": ["TC > TR", "MR = AR", "MC < MR", "MC > MR"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Economics",
+      "question": "One of the characteristics of a monopolist is that, he can influence",
+      "options": [
+        "quantity produced by other producers",
+        "prices charged by other producers",
+        "both price and quantity",
+        "price or quantity"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Economics",
+      "question": "A monopolist can boost up his revenue by",
+      "options": [
+        "adjusting both price and output upward",
+        "reducing total output to match price",
+        "increasing price",
+        "reducing price"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Economics",
+      "question": "Which of the following can be used to measure the Gross National product in an open economy?",
+      "options": [
+        "C+I+G+(X+M)",
+        "C+I+G+X",
+        "C+I+G",
+        "C+I+G+(X-M)"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "category": "Economics",
+      "question": "If MPC = 2/3 and investment is ₦100 million, the level of national income is",
+      "options": ["₦100 million", "₦10 million", "₦303 million", "₦300 million"],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Economics",
+      "question": "The precautionary demand for money is determined by",
+      "options": ["the rate of interest", "the level of savings", "the level of income", "general price level"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Economics",
+      "question": "An inflation that co-exists with high rate of unemployment is",
+      "options": ["hyperinflation", "stagflation", "demand-pull inflation", "cost-push inflation"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Economics",
+      "question": "One of the challenges facing the banking industry in Nigeria is",
+      "options": [
+        "ensuring technological security",
+        "providing employment",
+        "providing loans for investment",
+        "creating more money"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Economics",
+      "question": "Short-term loans for investment are usually obtained through the",
+      "options": ["stock market", "development banks", "money market", "capital market"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Economics",
+      "question": "Given a base year and the price index of 175% the following year, which of the following year will arise?",
+      "options": [
+        "The cost of living decreases of that year",
+        "The cost of living remains unchanged",
+        "The value of money rises by 75%",
+        "The value of money falls by 75%"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Economics",
+      "question": "Wage freeze is a policy measure aimed at",
+      "options": ["encouraging investors", "curbing inflation", "regulating standard of living", "curbing deflation"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Economics",
+      "question": "A major obstacle to the development of Nigeria economy is",
+      "options": [
+        "low capital formation",
+        "rural-urban migration",
+        "over dependence on oil",
+        "poor developmental policies"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Economics",
+      "question": "A major feature of an underdeveloped economy is",
+      "options": [
+        "excess capacity utilization",
+        "low rate of population growth",
+        "low level of standard of living",
+        "low level of unemployment"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Economics",
+      "question": "An important role of agriculture in Nigeria's economic development is the",
+      "options": [
+        "processing of raw materials for industries",
+        "regulation of price system",
+        "provision of infrastructure",
+        "provision of employment"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Economics",
+      "question": "An advantage of large-scale farming over peasant farming is in the area of",
+      "options": [
+        "providing research and massive employment of labour",
+        "redistributing national income to various regions of the country",
+        "encouraging the use of traditional implements",
+        "encouraging urban-rural migration"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Economics",
+      "question": "A major disadvantage of localization of industry is",
+      "options": [
+        "the risk of structural unemployment",
+        "over-utilization of installed industrial capacity",
+        "the risk of seasonal unemployment",
+        "under-utilization of installed industrial capacity"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Economics",
+      "question": "One major factor that determines the location of an industry is",
+      "options": [
+        "tax exemption grant",
+        "its proximity to the market",
+        "the capital base",
+        "the social responsibility of the firm"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Economics",
+      "question": "The major contribution of OPEC to the Nigerian economy is the",
+      "options": [
+        "provision of social infrastructures",
+        "granting of subsidies on petroleum products",
+        "stabilization of oil prices",
+        "building of refineries"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 40,
+      "category": "Economics",
+      "question": "The loading of crude oil at the terminal is an activity in the",
+      "options": [
+        "downstream sector of the oil industry",
+        "upstream and downstream sector of the oil industry",
+        "upstream sector of the oil industry",
+        "midstream and upstream sectors of the oil industry"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 41,
+      "category": "Economics",
+      "question": "The short-run average variable cost of a firm will rise owing to",
+      "options": [
+        "the expansion of factory space",
+        "the building of new warehouse",
+        "an increase in the cost of labour",
+        "an increase in the salaries of directors"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 42,
+      "category": "Economics",
+      "question": "Firms embark on vertical integration in other to",
+      "options": [
+        "take over markets formally controlled by other firms",
+        "prevent other firms from entering the market",
+        "reduce advertisement and management cost",
+        "enjoy economies of large-scale production"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Economics",
+      "question": "The voting power in co-operative societies is vested on",
+      "options": ["management", "members without loan", "shareholders", "members with the highest contribution"],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Economics",
+      "question": "An accurate census figure is an important tool for planners in",
+      "options": [
+        "providing employment",
+        "siting industries",
+        "providing social amenities",
+        "allocating resources"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 45,
+      "category": "Economics",
+      "question": "An accurate population census is important in other to",
+      "options": [
+        "produce more food for the growing population",
+        "provide employment opportunities for the people",
+        "estimate a country's per capita income",
+        "fast track industrial development"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "category": "Economics",
+      "question": "A major determinant of floating exchange rate is",
+      "options": [
+        "the highest denomination of the currency",
+        "an Act of the parliament",
+        "the system of government",
+        "the forces of demand and supply"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 47,
+      "category": "Economics",
+      "question": "If the importation of a commodity is limited to a definite quantity, the trade control measure imposed is",
+      "options": ["excise duties", "import duties", "quotas", "tariff"],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Economics",
+      "question": "The main objective of WTO is to",
+      "options": [
+        "ensure adequate protection of infant industries",
+        "provide a mechanism for tariff reduction",
+        "assist countries with chronic balance of payments problem",
+        "assist developing countries to execute developmental projects"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 49,
+      "category": "Economics",
+      "question": "The major determinant of the total volume of output in an economy is the",
+      "options": [
+        "level of total expenditure",
+        "composition of consumer spending",
+        "number of farmers",
+        "size of the labour force"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Economics",
+      "question": "The labour force of a country is determined by the",
+      "options": [
+        "age structure of the population",
+        "geographical distribution of the population",
+        "sex distribution of the population",
+        "number of people available for work"
+      ],
+      "answer": "B"
+    }
+  ]
+}

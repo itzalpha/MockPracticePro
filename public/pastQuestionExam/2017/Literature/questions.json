@@ -1,0 +1,322 @@
+{
+  "quizId": "jamb_literature_2017",
+  "year": 2017,
+  "title": "2017 JAMB Literature Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Literature",
+      "question": "Based on Frank Ogodo Ogbeche's Harvest of Corruption: Aloho perceives her pregnancy as a form of",
+      "options": ["reward", "blessing", "punishment", "injustice"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Literature",
+      "question": "Based on Frank Ogodo Ogbeche's Harvest of Corruption: The play can be referred to as",
+      "options": ["dramatic irony", "allegory", "fable", "satire"],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Literature",
+      "question": "Based on Frank Ogodo Ogbeche's Harvest of Corruption: According to Ochuole, government job is",
+      "options": [
+        "a waste of time",
+        "time consuming",
+        "good for hardworking youths",
+        "an avenue to personalize public fund"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Literature",
+      "question": "Based on Frank Ogodo Ogbeche's Harvest of Corruption: 'En! En! En! You have come again... I am not always comfortable when you start dishing out this you born again stuff...'",
+      "options": ["Ochuole", "Aloho", "Chief", "Ogeyi"],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Literature",
+      "question": "Based on Frank Ogodo Ogbeche's Harvest of Corruption: Aloho is warned about associating with Ochuole because the latter is",
+      "options": ["too sophisticated", "proud", "mischievous", "born-again"],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: 'She is abused, stol'n from me and corrupted By spells and medicines bought of mountebanks.' The excerpt above refers to",
+      "options": [
+        "Brabantio's suspicion",
+        "Iago's distrust of Emilia",
+        "Othello's suspicion",
+        "Cassio's disaffection for Iago"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: The play is first staged at",
+      "options": [
+        "Liverpool stadium",
+        "Manchester stadium",
+        "Whitehall palace London",
+        "London Theatre"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: 'All's One-Good faith, how foolish are our minds! If I do die before thee, prithee, shroud me. In one of those same sheets.' The plea in the excerpt above is made by",
+      "options": ["Desdemona to Emilia", "Othello to Iago", "Iago to Emilia", "Cassio to Bianca"],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: 'Let him do his spite; My services which I have done the signiory Shall out-tongue his complaints.'Tis yet to know Which, when I know that boasting is an honour.' The speaker in the excerpt above is",
+      "options": ["Brabantio", "Othello", "Cassio", "Iago"],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: 'O heaven; How got she out? O treason of the blood! Father, from hence trust not your daughters' minds By what you see them act. Is there not charms By which the property of youth and maidhood May be abused?' The speaker of the excerpt above is",
+      "options": ["Brabantio", "Othello", "Gratiano", "Roderigo"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Literature",
+      "question": "Based on Amma Darko's Faceless: Sodom and Gomorrah used in the novel is an example of",
+      "options": ["mixed metaphor", "allusion", "synecdoche", "euphemism"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Literature",
+      "question": "Based on Amma Darko's Faceless: The novel focuses on",
+      "options": [
+        "stubborn children",
+        "negligent parents",
+        "greedy politicians",
+        "peer group influence"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Literature",
+      "question": "Based on Amma Darko's Faceless: Fofo chooses to spend the night in front of the provision store because",
+      "options": [
+        "it is a Sunday",
+        "she is ill",
+        "she does not want to risk losing her job",
+        "she has nowhere to go"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Literature",
+      "question": "Based on Bayo Adebowale's Lonely Days: Labankada signifies",
+      "options": [
+        "wealth and peace",
+        "wealth and life",
+        "wealth and prosperity",
+        "wealth and protection"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Literature",
+      "question": "Based on Bayo Adebowale's Lonely Days: The women of Kufi are powerful",
+      "options": ["singers", "farmers", "traders", "widows"],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Literature",
+      "question": "Based on Bayo Adebowale's Lonely Days: The windows in the land are joined by the loss of",
+      "options": ["love", "family", "fame and wealth", "dignity and status"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Literature",
+      "question": "Based on Richard Wright's Native Son: 'Light flooded the room and revealed a black boy standing in a narrow space between two.' The style of the lines above is",
+      "options": ["narrative", "dramatic", "descriptive", "expository"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Literature",
+      "question": "Based on Richard Wright's Native Son: Bigger kills Mary due to",
+      "options": ["fear", "envy", "hatred", "distrust"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Literature",
+      "question": "Based on Richard Wright's Native Son: Weekly, Bigger is to be paid",
+      "options": ["twenty dollars", "twenty-five dollars", "thirty dollars", "thirty-five dollars"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Literature",
+      "question": "Based on Richard Wright's Native Son: Mr Dalton is of the opinion that Negroes are happier when they are",
+      "options": ["together", "servants in the white family", "educated", "given some respect"],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "category": "Literature",
+      "question": "Based on selected poems: Morris' The Proud King is",
+      "options": ["didactic", "pastoral", "traditional", "lyrical"],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Literature",
+      "question": "Based on selected poems: Mystic rhythm in the third line of the first stanza of Okara's Piano and Drums",
+      "options": [
+        "expresses mood",
+        "provides music",
+        "carries a definite message",
+        "are for pleasurable dancing"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Literature",
+      "question": "Based on selected poems: The line above in Adeoti's Ambush is an example of",
+      "options": ["pun", "alliteration", "metaphor", "simile"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Literature",
+      "question": "Based on selected poems: The mood of the persona in Tennyson's Crossing the Bar is that of",
+      "options": ["pain", "frustration", "hope", "love"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Literature",
+      "question": "Based on selected poems: 'Having a glass of blessings standing by.' The line above from Herbert's The Pulley is an example of",
+      "options": ["synecdoche", "personification", "hyperbole", "simile"],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Literature",
+      "question": "Based on selected poems: Peters' The Panic of Growing Older can be referred to as",
+      "options": ["metaphysical", "philosophical", "satirical", "metaphorical"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Literature",
+      "question": "Based on selected poems: One vivid device in Blake's The School Boy is",
+      "options": ["oxymoron", "rhetorical question", "ironical statement", "metaphor"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Literature",
+      "question": "Based on selected poems: '... and my boots have suddenly become too reluctant to walk me.' The persona in the above excerpt in Hallowell's The Dining Table is",
+      "options": ["exhausted", "excited", "indifferent", "joyful"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Literature",
+      "question": "Based on selected poems: The tone of Diop's Vanity is one of",
+      "options": ["anger", "pity", "joy", "scorn"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Literature",
+      "question": "Based on selected poems: Awoonor's The Anvil and the Hammer presents a picture of the",
+      "options": ["past and present", "past and future", "future", "olden days"],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Totality of the effects produced on a reader of a literary work is",
+      "options": ["tone", "mood", "plot", "diction"],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: An art form in which singers and musicians perform dramatic work combining text and music is",
+      "options": ["concert", "opera", "theatre", "pantomime"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: In literature, local colour is",
+      "options": ["universal", "restricted", "only English", "only American"],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: A clue to an event that will happen later in a work of art is",
+      "options": ["flashback", "foreshadowing", "premonition", "digression"],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Literature",
+      "question": "Based on General Literary Principles: Comedy of lower kind in which believability is sacrificed for the main objective of exciting laugh is",
+      "options": ["farce", "comedy", "melodrama", "tragicomedy"],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'I am on the world's extreme corner.' Kofi Awoonor: Song of Sorrow. The speaker in the lines above is",
+      "options": ["indifferent", "sad", "angry", "in pain"],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Then I sat myself quiet... for five And forty turbulent years I waited, sapped, famished, For love to wake from her sickly slumber.' The figure of speech in the last line above is",
+      "options": ["assonance", "personification", "metaphor", "oxymoron"],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'We have rain but hate to plant the rainbow. But we kill our own suns with hurtful glee.' The poet's feeling can be described as that of",
+      "options": ["disappointment", "indifference", "anxiety", "joy"],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'When I remember bygone days I think how evening follows morning. So many I loved were not yet dead, So many I love not yet born.' The period of life the poet has arrived at is",
+      "options": ["middle age", "adolescence", "old age", "early childhood"],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Literature",
+      "question": "Based on Literary Appreciation: 'Behold her, single in the field, You solitary Highland Lass! Reaping and singing by herself. O listen! for the value profound Is overflowing with the sound.' Wordsworth: The Solitary Reaper. The lines above constitute",
+      "options": ["an apostrophe", "an aside", "an interior monologue", "a soliloquy"],
+      "answer": "A"
+    }
+  ]
+}

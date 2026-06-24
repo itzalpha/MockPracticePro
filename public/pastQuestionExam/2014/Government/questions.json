@@ -1,0 +1,457 @@
+{
+  "quizId": "jamb_government_2014",
+  "year": 2014,
+  "title": "2014 JAMB Government Questions - Paper Type L",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Government",
+      "question": "Which Question Paper Type of Government is given to you?",
+      "options": ["Type F", "Type E", "Type L", "Type D"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Government",
+      "question": "The necessary attributes of a state are",
+      "options": [
+        "police, army, sovereignty and custom",
+        "resources, population, sovereignty and government",
+        "sovereignty, police, army and immigration",
+        "definite territory, population, sovereignty and government"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Government",
+      "question": "The process of taking part in political and public affairs can be termed political",
+      "options": ["socialization", "recognition", "culture", "participation"],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Government",
+      "question": "Membership of a society is",
+      "options": ["constitutional", "conventional", "mandatory", "voluntary"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Government",
+      "question": "In a democratic political system, the political sovereign is usually the",
+      "options": ["legislature", "constitution", "political parties", "electorate"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Government",
+      "question": "One basic feature of a monarchical form of government is that",
+      "options": [
+        "the ruler has a fixed tenure",
+        "separation of powers is absolute",
+        "members of the executive are elected",
+        "succession is through heredity"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Government",
+      "question": "One main advantage of bicameral legislature is that it",
+      "options": [
+        "is not easy to manipulate bills",
+        "makes for quick deliberation during emergencies",
+        "makes passage of bills easy",
+        "is less cumbersome to pass bills"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Government",
+      "question": "The court that has ultimate power to interpret the constitution is the",
+      "options": ["Court of Appeal", "Supreme Court", "Magistrate Court", "High Court"],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Government",
+      "question": "Unitary system of government is more suitable to a country",
+      "options": [
+        "with a relatively small area and a homogenous population",
+        "that is sparsely populated",
+        "that possesses a strong and modern army",
+        "with a robust and dynamic economy"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Government",
+      "question": "An example of a country ruled by a constitutional monarch is",
+      "options": ["Libya", "Uganda", "Morocco", "Italy"],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Government",
+      "question": "The development of a classless society is the goal of",
+      "options": ["marxism", "conservation", "feudalism", "liberalism"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Government",
+      "question": "A flexible constitution is one which is",
+      "options": [
+        "written by the parliament",
+        "easily amended",
+        "popular with the legislators",
+        "known to all the citizens"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Government",
+      "question": "Which of the following is a feature of checks and balances?",
+      "options": ["Code of conduct", "Judicial precedent", "Judicial immunity", "Judicial review"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Government",
+      "question": "Laws made by military governments at the state level are called",
+      "options": ["acts", "decrees", "bye-laws", "edicts"],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Government",
+      "question": "Citizenship is acquired by an alien through",
+      "options": ["naturalization", "registration", "birth", "conferment"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Government",
+      "question": "The officer responsible for announcing the result of an election is known as",
+      "options": ["electoral officer", "ballot officer", "presiding officer", "returning officer"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Government",
+      "question": "The ultimate aim of political parties is to",
+      "options": [
+        "formulate and implement policies",
+        "implement people-oriented programmes",
+        "acquire and exercise power",
+        "increase the political awareness of the electorate"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Government",
+      "question": "The main objective of pressure groups is to",
+      "options": [
+        "serve as opposition to the government",
+        "promote the interest of political parties",
+        "influence legislation for the benefit of their members",
+        "protect the interest of the country against foreigners"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Government",
+      "question": "Which of the following is not a dimension of public opinion?",
+      "options": ["Substance", "Polling", "Orientation", "Intensity"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Government",
+      "question": "The body that is responsible for the appointment, discipline, promotion and dismissal of civil servants is the",
+      "options": [
+        "Ministry of Labour and Productivity",
+        "Ministry of Establishment",
+        "Bureau for Public Service Reforms",
+        "Civil Service Commission"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Government",
+      "question": "In the pre-colonial Hausa political system, the Madawaki performed the function of",
+      "options": [
+        "Minister of Works",
+        "Minister of Education",
+        "Minister of Defence",
+        "Minister of Interior"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Government",
+      "question": "In the Old Oyo Empire, the Ajele",
+      "options": [
+        "ensure the safety of all trade routes",
+        "ensure good governance of the districts",
+        "mobilized the army",
+        "was the Head of the army"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Government",
+      "question": "The General Strike of 1945 was caused primarily by the",
+      "options": [
+        "disparity in the criteria for employment",
+        "harshness in trade laws as it concerns the Africans",
+        "government's rejection of a demand for an increase of 50 percent in the cost of living allowance",
+        "persistent implementation of discriminatory laws"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Government",
+      "question": "Before 1945, the component units of Nigeria were",
+      "options": ["regions", "districts", "provinces", "states"],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Government",
+      "question": "National agitation began in Nigeria with the",
+      "options": [
+        "formation of West African Youth League",
+        "Lagos protest against water rate in 1908",
+        "introduction of indirect rule",
+        "annexation of Lagos in 1861"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Government",
+      "question": "The emergence of nationalism was essentially the result of the ills of",
+      "options": ["imperialism", "independence", "slavery", "colonialism"],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Government",
+      "question": "Which of the following nationalists was the founder of Nigeria's first political party?",
+      "options": ["Herbert Macaulay", "Abubakar Tafawa Balewa", "Ahmadu Bello", "Nnamdi Azikiwe"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Government",
+      "question": "The division of powers between the federal and regional governments into exclusive, concurrent and residual lists was done by the",
+      "options": [
+        "1979 Constitution",
+        "1999 Constitution",
+        "Independence Constitution",
+        "Republican Constitution"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Government",
+      "question": "The Nigerian Independence Constitution was modified by the",
+      "options": ["1979 Constitution", "1963 Constitution", "1999 Constitution", "1989 Constitution"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Government",
+      "question": "The President of Nigeria was indirectly elected through secret ballot for a period of five years by the senate in",
+      "options": ["1979", "1983", "1960", "1963"],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Government",
+      "question": "The main function of the Federal Character Commission in Nigeria is",
+      "options": [
+        "providing free social services to the citizens",
+        "ensuring fair representation of all states in the public service",
+        "reviewing unfair administrative decisions",
+        "settling disputes among societies"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "category": "Government",
+      "question": "The power of appointing the chairman of the Independent National Electoral Commission is vested in the",
+      "options": ["Senate", "Judicial Council", "Council of State", "President"],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Government",
+      "question": "The NCNC and the NPC facilitated the creation of the",
+      "options": ["Eastern Region", "Mid-west Region", "Northern Region", "Western Region"],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Government",
+      "question": "One of the major problems of Nigerian federalism is",
+      "options": [
+        "administrative structure among the units of federation",
+        "lack of revenue to cater for the demands of the federation",
+        "inadequate manpower to fill vacancies",
+        "imbalance in the structure and sizes of units of federation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Government",
+      "question": "Which of the following was done during the Gowon administration to reduce regional structural imbalance in the federation?",
+      "options": [
+        "Formation of political parties",
+        "Appointment of ministers",
+        "Creation of states",
+        "Increase in revenue allocation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Government",
+      "question": "A problem of public corporations in Nigeria is",
+      "options": ["wastage of resources", "choice of leadership", "public control", "emphasis on subsidies"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Government",
+      "question": "One feature of public corporations that was weakened by privatization is",
+      "options": ["government control", "social control", "national integration", "social harmony"],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Government",
+      "question": "One of the main duties of the Local Government Service Commission is to",
+      "options": [
+        "handle requests for the creation of more local governments",
+        "supervise and manage the personnel of a local government",
+        "conduct election into Local Council",
+        "create an enabling working environment for council workers"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Government",
+      "question": "The option A4 model was used in the conduct of the",
+      "options": ["1999 elections", "2007 elections", "1983 elections", "1993 elections"],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Government",
+      "question": "The review of Nigerian foreign policy under the Murtala-Obasanjo regime was done by",
+      "options": ["Phillips Commission", "Udoji Committee", "Aboyade Committee", "Adedeji Committee"],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Government",
+      "question": "Which of the following is a guiding principle of Nigeria's foreign policy?",
+      "options": [
+        "Decolonisation of all African states",
+        "Total opposition to the Cold War",
+        "Posting of only career diplomats as envoys",
+        "Non-interference in the affairs of African countries"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "category": "Government",
+      "question": "The Technical Aid Corps was established during the regime of",
+      "options": ["Muhammadu Buhari", "Olusegun Obasanjo", "Sani Abacha", "Ibrahim Babangida"],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Government",
+      "question": "The granting of asylum to Charles Taylor by Nigeria was to",
+      "options": [
+        "control Liberia",
+        "protect Nigerians in Liberia",
+        "promote peace in Liberia",
+        "defy the western powers"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Government",
+      "question": "Nigeria is regarded as a frontline state because she",
+      "options": [
+        "sent troops for peacekeeping in Somalia",
+        "sent policemen for peacekeeping in Namibia",
+        "assisted the liberation struggle in Southern Africa",
+        "assisted ECOMOG troops in Liberia"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 45,
+      "category": "Government",
+      "question": "The reason behind Nigeria's suspension from the Commonwealth in 1995 was",
+      "options": ["socio-cultural", "legal", "political", "economic"],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Government",
+      "question": "Commonwealth nations are represented in other member nations by",
+      "options": ["attaches", "charged affaires", "ambassadors", "high commissioners"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Government",
+      "question": "The UN succeeded the",
+      "options": ["League of Nations", "Warsaw Pact", "NATO", "SEATO"],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Government",
+      "question": "The number of permanent members of the UN Security Council is",
+      "options": ["seven", "eight", "five", "six"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Government",
+      "question": "The Secretary General of the OAU holds office for a renewable period of",
+      "options": ["five years", "six years", "three years", "four years"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Government",
+      "question": "Former colonies of Britain belong to the association known as",
+      "options": ["Commonwealth", "OECD", "NATO", "European Union"],
+      "answer": "A"
+    }
+  ]
+}

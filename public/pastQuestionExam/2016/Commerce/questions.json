@@ -1,0 +1,376 @@
+{
+  "quizId": "jamb_commerce_2016",
+  "title": "JAMB Commerce 2016",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Commerce",
+      "question": "Compulsory dissolution of a business can arise from",
+      "options": [
+        "a declaration by a court",
+        "an agreement by the owners",
+        "an unfavourable economic climate",
+        "the termination of its life"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Commerce",
+      "question": "A proforma invoice is not required when",
+      "options": [
+        "goods are sent on approval",
+        "quoting for the supply of goods",
+        "final prices are uncertain",
+        "dealing regularly with a customer"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Commerce",
+      "question": "Given: Opening stock ₦40,000, Purchases ₦115,000, Closing stock ₦60,000, Sales ₦250,000. What is the cost of goods sold?",
+      "options": ["₦50,000", "₦30,000", "₦95,000", "₦155,000"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Commerce",
+      "question": "In the channel of distribution, which of the following sets is entirely made up of middle men?",
+      "options": [
+        "Manufacturers, consumers and retailers",
+        "Wholesalers, retailers and agents",
+        "Retailers, manufacturers, and wholesalers",
+        "Wholesalers, agents and consumers"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "category": "Commerce",
+      "question": "Use the information below to answer question. SONU Enterprises Balance sheet as at 31/3/98: Capital ₦6000, Netprofit ₦2000, Drawings (₦137.50), Creditors ₦1000, Accruals ₦187.50, Total Liabilities ₦9050; Plant and machinery ₦2300, Motor van ₦2000, Stock ₦1250, Debtors ₦480, Bank ₦3000, Cash ₦20, Total Assets ₦9050. What is the current ratio?",
+      "options": ["5:1", "25.5:1", "4:1", "4.5:1"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Commerce",
+      "question": "What is the acid ratio?",
+      "options": ["5.55:1", "4.75:1", "4.25:1", "2.95:1"],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Commerce",
+      "question": "The conversion of raw materials into finished product creates",
+      "options": ["form utility", "marginal utility", "time utility", "place utility"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Commerce",
+      "question": "Commerce makes it possible for man to live in a",
+      "options": [
+        "complex and organized society",
+        "simple and organized society",
+        "society characterized by subsistence",
+        "society characterized by dependency"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Commerce",
+      "question": "The insurance principle that requires full disclosure of information on the insured is known as",
+      "options": ["caveat emptor", "subrogation", "uberrimae fidei", "indemnity"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Commerce",
+      "question": "Production involves",
+      "options": [
+        "changing the form of goods, moulding and making them available as needed",
+        "making goods available when and where needed",
+        "the assembling of all necessary parts to produce",
+        "the manufacturing of goods and provision of services"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Commerce",
+      "question": "A merchant wholesaler is referred to as",
+      "options": ["a factor", "rack jobber", "a broker", "del-credere agent"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Commerce",
+      "question": "A proforma invoice is sent to inform a buyer about the",
+      "options": ["prices of goods", "quantity of goods", "quality of goods", "designation of goods"],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Commerce",
+      "question": "Capital as a factor of production can be used for",
+      "options": [
+        "goods that are useful in business",
+        "money that is regarded as assets",
+        "services that provide satisfaction",
+        "input for further production"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Commerce",
+      "question": "The agency that currently oversees the privatization and commercialization processes in Nigeria is the",
+      "options": [
+        "Bureau of Public Enterprises",
+        "Nigerian Stock Exchange",
+        "Technical Committee on Privatization and Commercialization",
+        "Securities and Exchange Commission"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Commerce",
+      "question": "The payment made periodically in respect of an insurance policy entered into is known as",
+      "options": ["premium", "surrender", "bond", "commission"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Commerce",
+      "question": "An example of services rendered by NIPOST is to provide",
+      "options": ["courier", "electronic mail", "mail delivery", "telephone"],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Commerce",
+      "question": "Ships that sail across the ocean and operate on scheduled time tables are",
+      "options": ["coastal liners", "tramp steamer", "ocean liners", "ferries"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Commerce",
+      "question": "Non-insurable risks include",
+      "options": ["death", "marine problems", "damage to property", "gambling"],
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "category": "Commerce",
+      "question": "The most important right of the employee in discharging his duties to the employer is the right to",
+      "options": ["job security", "annual leave", "regular enrolments", "working facilities"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Commerce",
+      "question": "The most dangerous pollution is",
+      "options": ["air pollution", "water pollution", "soil pollution", "noise pollution"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Commerce",
+      "question": "Tourism can be classified as",
+      "options": ["visible exports", "invisible exports", "tangible imports", "intangible imports"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Commerce",
+      "question": "The inputs, output and central processing units are the basic components of a",
+      "options": ["software", "hardware", "memory", "printer"],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Commerce",
+      "question": "Consumers require protection against exploitation to ensure",
+      "options": [
+        "the sale of quality products",
+        "increased aggregate demand",
+        "adequate consumer awareness",
+        "availability of product variety"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Commerce",
+      "question": "The business environment that takes into cognizance the age distribution, ethnic mix and educational level of consumer is",
+      "options": [
+        "cultural environment",
+        "national environment",
+        "demographic environment",
+        "economic environment"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Commerce",
+      "question": "An activity that involves derivation of raw materials from land and sea is",
+      "options": ["agricultural", "extraction", "construction", "farming"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Commerce",
+      "question": "The art of soap-making is an example of",
+      "options": [
+        "secondary occupation",
+        "primary occupation",
+        "construction occupation",
+        "tertiary occupation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Commerce",
+      "question": "The central focus of commercial activities is",
+      "options": ["pricing", "marketing", "advertising", "farming"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Commerce",
+      "question": "An aid to trade associated with communication is",
+      "options": ["insurance", "warehousing", "banking", "transportation"],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Commerce",
+      "question": "Which of the following can be used to differentiate skilled and unskilled labour?",
+      "options": [
+        "Available resources",
+        "Education and training",
+        "Salaries and wages",
+        "Level of commitment"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Commerce",
+      "question": "A doctor who attends to patients at home after his official duty is",
+      "options": [
+        "a direct and indirect service worker",
+        "an indirect service worker",
+        "a direct service worker",
+        "a community developer"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Commerce",
+      "question": "An oil exploration company is engaged in",
+      "options": [
+        "extractive occupation",
+        "constructive occupation",
+        "secondary production",
+        "tertiary production"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Commerce",
+      "question": "Services rendered to the public is provided by",
+      "options": ["governments", "domestic servants", "professionals", "civil servants"],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Commerce",
+      "question": "If a customer pays within nine days of receiving goods and takes advantage of 3% off the invoice price, this is stated as",
+      "options": ["30; net 9/3", "9/30; net 3", "9/27 net 30", "3/9; net 30"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Commerce",
+      "question": "Which of the following is a characteristic of a bearer cheque?",
+      "options": [
+        "it is made payable to whoever presents it",
+        "it is made with transverse lines",
+        "it is only payable into the payee's account",
+        "it is made without transverse lines"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Commerce",
+      "question": "A country is said to be experiencing an unfavourable balance of trade if her",
+      "options": [
+        "exports exceed imports",
+        "visible exports exceed visible imports",
+        "imports and exports are equal",
+        "visible imports exceed visible exports"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Commerce",
+      "question": "The type of labour that makes use of physical efforts in production procession is the",
+      "options": ["skilled labour", "unskilled labour", "white-collar job", "blue-collar job"],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Commerce",
+      "question": "Cooperation and friendliness are enhanced among nations through necessitated by interdependence",
+      "options": [
+        "agriculture",
+        "socio-cultural activities",
+        "tourism",
+        "commerce"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Commerce",
+      "question": "One of the products of an extractive industry is",
+      "options": ["a shoe", "a textile material", "an iron ore", "an airplane"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Commerce",
+      "question": "An important feature of land is that",
+      "options": [
+        "is an active factor of production",
+        "has elastic supply",
+        "is subject to return to scale",
+        "is heterogeneous in nature"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Commerce",
+      "question": "One of the major determinants of the volume of production is",
+      "options": [
+        "the availability of bank",
+        "the market size",
+        "government policy",
+        "sex distribution"
+      ],
+      "answer": "B"
+    }
+  ]
+}

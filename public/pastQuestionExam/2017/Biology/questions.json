@@ -1,0 +1,356 @@
+{
+  "quizId": "jamb_biology_2017",
+  "title": "JAMB Biology 2017",
+   "questions": [
+    {
+      "id": 1,
+      "category": "Biology",
+      "question": "The piercing and sucking mouth parts are found in",
+      "options": ["grasshoppers", "mosquitoes", "termites", "cockroaches"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Biology",
+      "question": "The hormones that regulate plant growth are",
+      "options": [
+        "ethylene and auxins",
+        "auxin and gibberellins",
+        "cytokinin and abscisic acid",
+        "ethylene and gibberellins"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Biology",
+      "question": "Which of the following pair of organisms exhibit parasitic association?",
+      "options": [
+        "insect and plant",
+        "cattle and egret",
+        "shark and remora",
+        "tsetse-fly and cattle"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Biology",
+      "question": "Which of the following group of animals can withstand the rigour of the arid land?",
+      "options": [
+        "locust, camel, lizard and snakes",
+        "monkeys, chameleon, earthworm and grasshopper",
+        "monkeys, grasshopper, snail and snakes",
+        "lungfish, duck, butterfly and lizards"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Biology",
+      "question": "Suture joint is found in the",
+      "options": ["hip", "ankle", "skull", "elbow"],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Biology",
+      "question": "The organelle responsible for osmoregulation in Paramecium is",
+      "options": ["flame cell", "nephridia", "contractile vacuole", "Malpighian tubule"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Biology",
+      "question": "The excretory organ of an earthworm is represented by",
+      "image": "diagrams/q7.png",
+      "options": ["IV", "I", "III", "II"],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Biology",
+      "question": "The platelets in mammalian blood are responsible for",
+      "options": [
+        "transporting oxygen",
+        "initiating clotting",
+        "removing carbon (IV) oxide",
+        "destroying micro-organisms"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Biology",
+      "question": "The most important factor that determines the different types of vegetation is",
+      "options": ["light", "wind", "temperature", "rainfall"],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Biology",
+      "question": "When testing for the presence of starch in a leaf, the reason for dipping the decolourised leaf in hot water is to",
+      "options": ["detect the starch", "kill the leaf", "soften the leaf", "remove the chlorophyll"],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "category": "Biology",
+      "question": "The relationship between remora and shark can best be described as",
+      "options": ["parasitism", "amensalism", "mutualism", "commensalism"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Biology",
+      "question": "The major characteristic of a fresh water habitat is the possession of",
+      "options": ["high turbidity", "high density", "low salinity", "high current"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Biology",
+      "question": "The causative organism of cholera is",
+      "options": ["Clostridium sp", "shigella sp", "vibrio sp", "salmonella typhi"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Biology",
+      "question": "The process that takes place in the dark stage of photosynthesis is",
+      "options": [
+        "oxidation of water",
+        "photolysis of water",
+        "oxidation of carbon (IV) oxide",
+        "reduction of carbon (IV) oxide"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Biology",
+      "question": "Chlorofluorocarbons are air pollutants that originates from",
+      "options": [
+        "crude oil refining",
+        "coal mining",
+        "motor vehicle exhaust",
+        "cooling system"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Biology",
+      "question": "Which of the following is organ level of organisation?",
+      "options": ["Volvox sp", "paramecium caudatum", "hydra viridis", "onion bulb"],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Biology",
+      "question": "The simplest form of reproduction is",
+      "options": ["conjugation", "budding", "spore formation", "binary fission"],
+      "answer": "D"
+    },
+    {
+      "id": 18,
+      "category": "Biology",
+      "question": "Which of the following is a characteristic of wind-pollinated flower?",
+      "options": [
+        "flowers lack nectar",
+        "flowers are conspicuous",
+        "flowers have perianths",
+        "flowers are bisexual"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Biology",
+      "question": "The most eminent unit in terms of water conservation is represented by",
+      "image": "diagrams/q7.png",
+      "options": ["IV", "I", "III", "II"],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Biology",
+      "question": "The process required for formation of gamete in sexual reproduction is",
+      "options": ["implantation", "fertilisation", "mitosis", "meiosis"],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Biology",
+      "question": "In an experiment to determine the humus in a soil sample the following results were obtained: Mass of dish - 20g, Mass of dry soil - 7.5g, Mass of dish + soil after burning = 25g. The percentage of humus in the given sample is",
+      "options": ["9.1", "37.5", "12.5", "33.3"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Biology",
+      "question": "The presence of termites and earthworms in soil promote",
+      "options": ["porosity and fertility", "porosity and aeration", "aeration and fertility", "acidity and aeration"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Biology",
+      "question": "In a 15m² habitat, the total number of Tridax counted using a 1.6m² quadrant thrown randomly 50 times was 400. What is the Tridax population density?",
+      "options": ["12", "16", "8", "5"],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Biology",
+      "question": "Which of the following is a sex-link character?",
+      "options": ["Dwarfism", "Albinism", "Tongue rolling", "Colour blindness"],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Biology",
+      "question": "The outer-most tissue of the herbaceous roots is the",
+      "options": ["cuticle", "pericycle", "epidermis", "endodermis"],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "category": "Biology",
+      "question": "The respective tissues that transport water and manufactured food in plants are",
+      "options": [
+        "xylem and phloem",
+        "phloem and tracheid",
+        "phloem and xylem",
+        "xylem and tracheid"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Biology",
+      "question": "An adaptive feature of plants in the savanna is",
+      "options": ["fissured bark", "few grasses", "tall trees", "long lifespan"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Biology",
+      "question": "A grasshopper's cuticle becomes green during the season and black after fire. The reason for the change is to",
+      "options": ["obtain food", "attract predators", "secure mates", "escape detection"],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Biology",
+      "question": "Which of the following is the most advance plant?",
+      "options": ["Merchantia", "Dryopteris", "Chlamydomonas", "Spirogyra"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Biology",
+      "question": "The soil type with the least ability to retain nutrients is",
+      "options": ["sandy loam", "clay loam", "loam", "sand"],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Biology",
+      "question": "A humming bird is able to feed on nectar because its beak is",
+      "options": [
+        "short, slender and ridged",
+        "short, strong and conical",
+        "long, slender and slightly curved",
+        "long, wide and slightly curved"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Biology",
+      "question": "The part labelled III acts as",
+      "image": "diagrams/q32.png",
+      "options": ["water outlet", "food strainer", "exchange surface", "blood transporter"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Biology",
+      "question": "The effect of overcrowding is",
+      "options": ["immigration", "reduced competition", "emigration", "reduced mortality"],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Biology",
+      "question": "The vertebrae that allows the skull to nod and rotate are",
+      "options": [
+        "axis and cervical",
+        "atlas and thoracis",
+        "axis and atlas",
+        "atlas and cervical"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Biology",
+      "question": "The component of the cell that determines paternity resides in the",
+      "options": ["centrosome", "ribosome", "nucleus", "mitochondria"],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "category": "Biology",
+      "question": "Which of the following beak type is an adaption for aquatic feeding?",
+      "image": "diagrams/q36.png",
+      "options": ["short and hooked", "long and flat", "short and conical", "long and pointed"],
+      "answer": "B"
+    },
+    {
+      "id": 37,
+      "category": "Biology",
+      "question": "The part labelled II is the",
+      "image": "diagrams/q32.png",
+      "options": ["arch", "filament", "slit", "raker"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Biology",
+      "question": "The insect-trapping by the leaves of Venus flytrap is an example of a",
+      "options": [
+        "adaptive coloration",
+        "structural adaptation",
+        "environmental adaptation",
+        "behaviour adaptation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Biology",
+      "question": "Morphological variation in humans include",
+      "options": [
+        "height, skin colour and tongue rolling",
+        "weight, finger prints and body shape",
+        "height, weight and blood group",
+        "skin colour, blood and height"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Biology",
+      "question": "Which of the following is correct about blood transfusion?",
+      "options": [
+        "Group AB can only receive from groups A and B and not from group O",
+        "Group O can receive from groups A and B and from AB",
+        "Group B can only donate to blood group B and not to AB and O",
+        "Group O can donate to groups A, B and AB but cannot receive"
+      ],
+      "answer": "D"
+    }
+  ]
+}

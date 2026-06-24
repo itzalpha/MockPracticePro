@@ -1,0 +1,332 @@
+{
+  "quizId": "jamb_chemistry_2018",
+  "year": 2018,
+  "title": "2018 JAMB Chemistry Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Chemistry",
+      "question": "The periodic classification of the elements is an arrangement of the elements in order of their",
+      "options": ["atomic weights", "isotopic weights", "molecular weights", "atomic numbers"],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Chemistry",
+      "question": "If 1 litre of 2.2 M sulphuric acid is poured into a bucket containing 10 litres of water, and the resulting solution mixed thoroughly, the resulting sulphuric acid concentration will be",
+      "options": ["2.2 M", "1.1 M", "0.22 M", "0.11 M"],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "category": "Chemistry",
+      "question": "In the above experiment (Fig. 1) the litmus paper will initially",
+      "options": ["be bleached", "turn green", "turn red", "turn blue"],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Chemistry",
+      "question": "A correct electrochemical series can be obtained from K, Na, Ca, Al, Mg, Zn, Fe, Pb, H, Cu, Hg, Ag, Au by interchanging",
+      "options": ["Al and Mg", "Zn and Fe", "Zn and Pb", "Pb and H"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Chemistry",
+      "question": "A basic postulate of the kinetic theory of gases is that the molecules of a gas move in straight lines between collisions. This implies that",
+      "options": [
+        "collisions are perfectly elastic",
+        "forces of repulsion exist",
+        "forces of repulsion and attraction are in equilibrium",
+        "collisions are inelastic"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Chemistry",
+      "question": "On which of the following is the solubility of a gaseous substance dependent? I. Nature of solvent II. Nature of solute III. Temperature IV. Pressure",
+      "options": ["I, II, III and IV", "I and II only", "II only", "I, III and IV only"],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Chemistry",
+      "question": "Which of the following statements is correct about the periodic table?",
+      "options": [
+        "Elements in the same period have the same number of valence electrons",
+        "The valence electrons of the elements in the same period increase progressively across the period",
+        "Elements in the same group have the same number of electron shells",
+        "The non-metallic properties of the elements tend to decrease across each period"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Chemistry",
+      "question": "The boiling of fat and aqueous caustic soda is referred to as",
+      "options": ["hydrolysis", "esterification", "acidification", "saponification"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Chemistry",
+      "question": "Which of the following pairs of substances will react further with oxygen to form a higher oxide?",
+      "options": ["CO₂ and H₂O", "NO and H₂O", "CO and CO₂", "SO₂ and NO"],
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "category": "Chemistry",
+      "question": "In the preparation of oxygen by heating KClO₃ in the presence of MnO₂, only moderate heat is needed because the catalyst acts by",
+      "options": [
+        "lowering the pressure of the reaction",
+        "increasing the surface area of the reaction",
+        "increasing the rate of the reaction",
+        "lowering the energy barrier of the reaction"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Chemistry",
+      "question": "Methanoic acid mixes with water in all proportions and has about the same boiling point as water. Which of the following methods would you adopt to obtain pure water from a mixture of sand, water and methanoic acid?",
+      "options": [
+        "Fractional distillation",
+        "Filtration followed by distillation",
+        "Neutralization with sodium hydroxide followed by distillation",
+        "Neutralization with sodium hydroxide followed by filtration"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Chemistry",
+      "question": "A quantity of electricity liberates 3.6 g of silver from its salt. What mass of aluminium will be liberated from its salt by the same quantity of electricity? [Al = 27, Ag = 108]",
+      "options": ["2.7 g", "1.2 g", "0.9 g", "0.3 g"],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Chemistry",
+      "question": "Suitable reagents for the laboratory preparation of nitrogen are",
+      "options": [
+        "sodium dioxonitrate (III) and ammonium chloride",
+        "sodium trioxonitrate (V) and ammonium chloride",
+        "sodium chloride and ammonium trioxonitrate (V)",
+        "sodium chloride and ammonium dioxonitrate (III)"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Chemistry",
+      "question": "The number of electrons in the valence shell of an element of atomic number 14 is",
+      "options": ["1", "2", "3", "4"],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Chemistry",
+      "question": "What volume of oxygen will remain after reacting 8 cm³ of hydrogen gas with 20 cm³ of oxygen gas?",
+      "options": ["10 cm³", "12 cm³", "14 cm³", "16 cm³"],
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "category": "Chemistry",
+      "question": "If one of the following oxides is heated with hydrogen or carbon using a Bunsen burner, it is not reduced to the metal. Which one is it?",
+      "options": ["lead oxide", "magnesium oxide", "copper oxide", "tin oxide"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Chemistry",
+      "question": "The name for CH₃CH(CH₃)CH₂CH₃ is",
+      "options": ["1-methylpentane", "3-methylbutane", "2-methylbutane", "1-dimethylpropane"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Chemistry",
+      "question": "An aqueous solution of a metal salt M, gives a white precipitate with NaOH which dissolves in excess NaOH. With aqueous ammonia, the solution of M also gives a white precipitate which dissolves in excess ammonia. Therefore, the cation in M is",
+      "options": ["Zn²⁺", "Ca²⁺", "Al³⁺", "Pb²⁺"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Chemistry",
+      "question": "What is the concentration of a solution containing 2 g of NaOH in 100 cm³ of solution? [Na = 23, O = 16, H = 1]",
+      "options": ["0.40 mol dm⁻³", "0.50 mol dm⁻³", "0.05 mol dm⁻³", "0.30 mol dm⁻³"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Chemistry",
+      "question": "How many atoms are present in 6.0 g of magnesium? [Mg = 24, NA = 6.02 × 10²³ mol⁻¹]",
+      "options": ["1.20 × 10²²", "2.41 × 10²²", "1.51 × 10²³", "3.02 × 10²³"],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "category": "Chemistry",
+      "question": "The radioisotope used in industrial radiography for the rapid checking of faults in welds and casting is",
+      "options": ["carbon-14", "phosphorus-32", "cobalt-60", "iodine-131"],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "category": "Chemistry",
+      "question": "Beryllium and aluminium have similar properties because they",
+      "options": [
+        "are both metals",
+        "belong to the same group",
+        "belong to the same period",
+        "are positioned diagonally to each other"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Chemistry",
+      "question": "mE + nF ⇌ pG + qH. In the equation above, the equilibrium constant is given by",
+      "options": [
+        "K = [E]ᵐ[F]ⁿ/[G]ᵖ[H]ᵠ",
+        "K = [G]ᵖ[H]ᵠ/[E]ᵐ[F]ⁿ",
+        "K = [G]ᵖ[H]ᵠ/[E]ᵐ[F]ⁿ",
+        "K = [E]ᵐ[F]ⁿ/[G]ᵖ[H]ᵠ"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Chemistry",
+      "question": "(i) 3CuO(s) + 2NH₃(g) ⇌ 3Cu(s) + 3H₂O(l) + N₂(g) (ii) 2NH₃(g) + 3Cl₂(g) ⇌ 6HCl(g) + N₂(g) (iii) 4NH₃(g) + 3O₂(g) ⇌ 6H₂O(l) + 2N₂(g). The reactions represented by the equations above demonstrate the",
+      "options": [
+        "basic properties of ammonia",
+        "acidic properties of ammonia",
+        "reducing properties of ammonia",
+        "oxidizing properties of ammonia"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Chemistry",
+      "question": "The salt that reacts with dilute hydrochloric acid to produce a pungent smelling gas which decolourizes acidified purple potassium tetraoxomanganate (VII) solution is",
+      "options": ["Na₂SO₄", "Na₂SO₃", "Na₂S", "Na₂CO₃"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Chemistry",
+      "question": "The refreshing and characteristic taste of soda water and other soft drinks is as a result of the presence in them of",
+      "options": ["carbon (IV) oxide", "carbon (II) oxide", "soda", "glucose"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Chemistry",
+      "question": "Which of the following are mixtures? i. Petroleum ii. Rubber latex iii. Vulcanizer's solution iv. Carbon (II) sulphide",
+      "options": ["i, ii and iii", "i, ii and iv", "i and ii only", "i and iv"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Chemistry",
+      "question": "A balanced chemical equation obeys the law of",
+      "options": ["conservation of mass", "definite proportions", "multiple proportions", "conservation of energy"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Chemistry",
+      "question": "A given amount of gas occupies 10.0 dm³ at 4 atm and 273°C. The number of moles of the gas present is [Molar volume of a gas at s.t.p. = 22.4 dm³]",
+      "options": ["0.89 mol", "1.90 mol", "3.80 mol", "5.70 mol"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Chemistry",
+      "question": "According to Charles' law, the volume of a gas becomes zero at",
+      "options": ["0°C", "-100°C", "-273°C", "-373°C"],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Chemistry",
+      "question": "A substance that is used as a ripening agent for fruits is",
+      "options": ["ethene", "propane", "methane", "butane"],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Chemistry",
+      "question": "The sulphide which is insoluble in dilute hydrochloric acid is",
+      "options": ["FeS", "CuS", "ZnS", "Na₂S"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Chemistry",
+      "question": "What is the pH of 0.001 mol dm⁻³ solution of sodium hydroxide?",
+      "options": ["14", "13", "12", "11"],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Chemistry",
+      "question": "The type of bonding in [Cu(NH₃)₄]²⁺ is",
+      "options": ["coordinate", "electrovalent", "metallic", "covalent"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Chemistry",
+      "question": "Which of the following is an example of a chemical change?",
+      "options": [
+        "dissolution of salt in water",
+        "rusting of iron",
+        "melting of ice",
+        "separating a mixture by distillation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Chemistry",
+      "question": "To what temperature must a gas at 273 K be heated in order to double both its volume and pressure?",
+      "options": ["298 K", "546 K", "819 K", "1092 K"],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Chemistry",
+      "question": "According to the kinetic theory, an increase in temperature causes the kinetic energy of particles to:",
+      "options": ["decrease", "increase", "be zero", "remain constant"],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "category": "Chemistry",
+      "question": "An element used in the production of matches is",
+      "options": ["nitrogen", "aluminium", "copper", "sulphur"],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Chemistry",
+      "question": "Which of the following gases may not be dried over concentrated sulphuric acid?",
+      "options": ["HCl(g)", "NH₃", "Cl₂", "SO₂"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Chemistry",
+      "question": "Consecutive members of an alkane homologous series differ by",
+      "options": ["CH", "CH₂", "CH₃", "CₙHₙ"],
+      "answer": "B"
+    }
+  ]
+}

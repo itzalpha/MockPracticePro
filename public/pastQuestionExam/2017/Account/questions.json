@@ -1,0 +1,322 @@
+{
+  "quizId": "jamb_accounts_2017",
+  "year": 2017,
+  "title": "2017 JAMB Accounts Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Accounts",
+      "question": "The major distinguishing element between the final account of a partnership and a sole trader is the",
+      "options": ["drawing", "creditors account", "appropriation account", "capital account"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Accounts",
+      "question": "Goodwill appears in the books of a business only if it has been",
+      "options": [
+        "raised in connection with the admission of a new partner",
+        "purchased at a certain price if it has been raised",
+        "raised to account for the true value of a business on the death of a partner",
+        "raised in other to prevent the balance sheet showing that the business is insolvent"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Accounts",
+      "question": "A payment of cash of ₦20 to john was entered on the receipts side of the cash book in error and credited to john's account. Which of the following journal entries can be used to correct the error",
+      "options": [
+        "John ₦40 Dr, cash ₦40 Cr",
+        "cash ₦40 Dr, john ₦40 Cr",
+        "cash ₦20 Dr, john ₦20 Cr",
+        "john ₦20 Dr, cash ₦20 Cr"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Accounts",
+      "question": "The following represents extracts from the trading account of a retail outlet for a retail outlet for a given month: Opening stock ₦2,400, Closing stock ₦6,400, Other expenses ₦2,000, Sales ₦11,000, Profit ₦900. What is the purchase figure for the month?",
+      "options": ["₦13,000", "₦11,000", "₦12,000", "₦12,000"],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Accounts",
+      "question": "Subscription relating to the accounting year 1993 in the income and expenditure account is __.",
+      "options": ["₦14,300", "₦13,400", "₦15,050", "₦14,550"],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Accounts",
+      "question": "Accumulated fund on 1st January 1993 is __.",
+      "options": ["₦8,570", "₦7,520", "₦8,470", "₦7,850"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Accounts",
+      "question": "Sobande incorporation acquired a machine that involved the following expenditures: gross invoice price ₦15,000, sales tax ₦900, purchases discount taken ₦300, freight ₦750, assembly of machines ₦500, installation of machines ₦800, assorted spare parts for future use ₦1,200, tuning and adjusting machines ₦700. What is the initial accounting cost of the machine?",
+      "options": ["₦17,500", "₦18,350", "₦19,550", "₦18,950"],
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "category": "Accounts",
+      "question": "A pottery company had sales of ₦176,000 during the current period and a gross profit rate of 40% the company cost of merchandise for sale during the period was ₦128,000. The company's ending inventory is",
+      "options": ["₦76,800", "₦51,300", "₦32,000", "₦22,400"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Accounts",
+      "question": "Zoom Plc balance sheet [extract] as at 31st December, 1997: Paid-up capital ₦200,000, Fixed assets ₦300,000, Share Premium ₦15,000, Profit and loss account ₦60,000, Investments ₦180,000, Long-term loan ₦?, Stock ₦28,000, Debtors ₦90,000 less Provision (3,000) ₦87,000, Creditors ₦200,000, Other Current Liabilities ₦100,000, Cash ₦60,000, Bank ₦100,000. The quick ratio is __",
+      "options": ["0.95:1", "0.82:1", "1.53:1", "0.91:1"],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "Accounts",
+      "question": "Determine the owners' equity",
+      "options": ["₦275,000", "₦755,000", "₦200,000", "₦215,000"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Accounts",
+      "question": "Given: Cost of raw materials consumed ₦300,600, Returns of raw materials ₦6,700, Closing stocks of raw materials ₦100,250, Manufacturing wages ₦27,000. Lighting, power, insurance and rent relating to the factory are apportioned 1/3, 2/5, 1/6 and 1/7 with totals ₦30,000; ₦75,000; ₦36,000 and ₦56,000 respectively. What is the cost of the opening raw materials?",
+      "options": ["₦400,250", "₦398,250", "₦404,950", "₦418,350"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Accounts",
+      "question": "The production cost of finished goods is __.",
+      "options": ["₦408,600", "₦381,000", "₦327,600", "₦54,600"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Accounts",
+      "question": "Given: Subscriptions received during the year ₦30,000, Subscriptions owed last year ₦4,000, Subscriptions received for next year ₦6,000. The ₦6,000 subscription received is",
+      "options": ["capital", "fixed asset", "current asset", "current liability"],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Accounts",
+      "question": "What is the subscription to be charged to income and expenditure account?",
+      "options": ["₦20,000", "₦30,000", "₦34,000", "₦36,000"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Accounts",
+      "question": "Erero's Trading Account for the month ended 31/05/2001: Opening stock ₦45,000, Sales ₦161,000, Purchases ₦110,000, Less returns ₦4,000, ₦6,000, ₦104,000, ₦157,000, ₦149,000. The gross profit ratio for the company is 25%. If the total expenses is ₦20,845, what will be the net profit for the company during the month?",
+      "options": ["₦18,405", "₦21,655", "₦19,149", "₦16,168"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Accounts",
+      "question": "The closing stock for this company is __.",
+      "options": ["₦72,000", "₦42,500", "₦31,250", "₦45,000"],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Accounts",
+      "question": "Given: Capital ₦24,000, Land and building ₦18,470, Mortgage on premises ₦11,090, Drawings ₦3,000, Profit and Loss ₦3,600, Furniture and fittings ₦5,120, Motor Vehicles ₦3,462, Closing Stock ₦3,000, Debtors ₦11,474, Creditors ₦7,354, Cash ₦1,518, Total ₦46,044. What is the capital employed?",
+      "options": ["₦44,600", "₦43,052", "₦38,600", "₦43,044"],
+      "answer": "D"
+    },
+    {
+      "id": 18,
+      "category": "Accounts",
+      "question": "Calculate the value of fixed assets.",
+      "options": ["₦15,992", "₦18,470", "₦27,052", "₦27,000"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Accounts",
+      "question": "Dept S and T: Gross profit b/d S ₦6,000, T ₦4,000, Total ₦10,000. Less: Salaries and Wages S ₦1,800, T ₦1,200, Total ₦3,000, Electricity S ?, T ?, Total ₦2,000, Depreciation S ₦600, T ?, Total ₦1,000, Net Profit S ?, T ₦1,600, Total ₦4,000. It is the tradition of the organization to apportion expenses in the proportion 60%:40% for S and T respectively. What is the net profit made by department S?",
+      "options": ["₦2,000", "₦3,000", "₦3,600", "₦2,400"],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Accounts",
+      "question": "The depreciation to be charged to department T is __.",
+      "options": ["₦400", "₦300", "₦500", "₦600"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Accounts",
+      "question": "Given: Jan. 2003 Provision for bad debts ₦1,000, Dec. 2003 Debtors ₦20,000, Bad debt to be written off ₦2,000. The provision for bad debt stands at 10% of debtors. How much is to be charged to profit and loss account as provision for bad debt?",
+      "options": ["₦800", "₦2,000", "₦1,000", "₦1,800"],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Accounts",
+      "question": "Goods withdrawn for private use are credited to __.",
+      "options": ["Purchases", "Drawing", "Sales", "Capital"],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Accounts",
+      "question": "Stationery which will be used for a long period of time is usually recorded as an expense instead of an asset. This concept is called __.",
+      "options": ["Entity", "Realisation", "Accrual", "Materiality"],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Accounts",
+      "question": "Adaobi mistakenly entered ₦7,000 as credit in Abba's account instead of Baba's account. This is __.",
+      "options": [
+        "An error of principles",
+        "An error of commission",
+        "A compensating error",
+        "An error of omission"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Accounts",
+      "question": "The gross profit disclosed in the branch stock adjustment account represents __.",
+      "options": ["Branch profit", "Estimated profit", "Unrealized profit", "Head office profit"],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Accounts",
+      "question": "Partner's share of profit is credited to __.",
+      "options": [
+        "The profit and loss appropriation account",
+        "The profit and loss account",
+        "A partner's current account",
+        "A partner's capital account"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Accounts",
+      "question": "Given: Stock of material 1/1 ₦10,000, Purchase of raw materials ₦160,000, Manufacturing wages ₦420,000, Royalties ₦3,000, Stock of raw materials 31/12 ₦14,000. What is the cost of raw materials consumed?",
+      "options": ["₦156,000", "₦173,000", "₦170,000", "₦160,000"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Accounts",
+      "question": "Calculate the prime cost.",
+      "options": ["₦597,000", "₦567,000", "₦579,000", "₦576,000"],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Accounts",
+      "question": "Jan. 1 Received 1,000 units at ₦10 each, Jan. 2 Received 2,000 units at ₦12 each, Jan. 3 Issued 1,500 units, Jan. 4 Received 1,000 units at ₦11 each, Jan. 5 Issued 1000 units. Using FIFO method, what is the value of the closing stock?",
+      "options": ["₦17,000", "₦29,000", "₦34,000", "₦12,000"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Accounts",
+      "question": "What is the value of closing stock using simple average?",
+      "options": ["₦11,500", "₦17,000", "₦28,500", "₦17,500"],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Accounts",
+      "question": "The gross loss on manufacturing is always transferred to the __.",
+      "options": [
+        "credit side of the balance sheet",
+        "credit side of the profit and loss account",
+        "debit side of the balance sheet",
+        "debit side of the profit and loss account"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Accounts",
+      "question": "The depreciation on a motor vehicle that is being used for manufacturing and administration is charged to the __.",
+      "options": [
+        "Debit side of the manufacturing and profit and loss account",
+        "Credit side of profit and loss account only",
+        "Debit side of manufacturing and balance sheet",
+        "Debit side of the profit and loss account only"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Accounts",
+      "question": "In bank reconciliation process, discrepancies caused by timing arises as a result of __.",
+      "options": [
+        "bank statement only",
+        "cash book and bank statement",
+        "cash book, bank statements and incidental records",
+        "cash book only"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "category": "Accounts",
+      "question": "The process of reconciling cheque between banks termed cheque __.",
+      "options": ["truncation", "clearing", "holding", "confirmation"],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "category": "Accounts",
+      "question": "Cash Book (Extract): Balance b/f ₦2,200, Receipt from Customers ₦1,600, Sundry Expenses ₦16,800, Drawings ₦4,700, Suppliers ₦7,300. Debtors opening and closing balances amount to ₦6,500 and ₦7,600 respectively. What is the sales value?",
+      "options": ["₦17,500", "₦29,400", "₦31,600", "₦15,300"],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Accounts",
+      "question": "Given: Fixtures ₦30,000, Debtors ₦7,000, Stock ₦8,000, Creditors ₦3,000, Goodwill ₦10,000. Determine the capital",
+      "options": ["₦10,000", "₦42,000", "₦52,000", "₦15,300"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Accounts",
+      "question": "Given: Sales ₦232,000, Opening stock ₦28,000, Purchases ₦128,000, Carriage inwards ₦4,000, Carriage outwards ₦6,000, Closing stock ₦10,000, Discount received ₦18,000, Expenses ₦20,000. Calculate the gross profit.",
+      "options": ["₦100,000", "₦86,000", "₦76,000", "₦82,000"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Accounts",
+      "question": "Calculate the expenses debited to the profit and loss account.",
+      "options": ["₦17,000", "₦23,000", "₦30,000", "₦26,000"],
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "category": "Accounts",
+      "question": "Income and Expenditure (Extract): Bal b/d ₦390, Expenses on cleaning ₦300, Sales of tickets ₦4,000, New tool ₦50, Donations ₦3,000, Repairs ₦400, Subscriptions ₦6,500, Electricity ₦350. What is the total income for the period?",
+      "options": ["₦13,500", "₦13,890", "₦9,500", "₦10,500"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Accounts",
+      "question": "What is the balance carried down?",
+      "options": ["₦12,330", "₦13,430", "₦11,680", "₦11,930"],
+      "answer": "A"
+    }
+  ]
+}

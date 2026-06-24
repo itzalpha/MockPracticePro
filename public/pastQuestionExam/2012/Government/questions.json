@@ -1,0 +1,477 @@
+{
+  "quizId": "jamb_government_2012",
+  "year": 2012,
+  "title": "2012 JAMB Government Questions - Paper Type RED",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Government",
+      "question": "Which Questions Paper Type of Government as indicated above is given to you?",
+      "options": ["Type Green", "Type Purple", "Type Red", "Type Yellow"],
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "category": "Government",
+      "question": "The distinctive attribute of a state is the monopoly of",
+      "options": ["control", "power", "violence", "justice"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Government",
+      "question": "State as a political entity refers to",
+      "options": [
+        "An organized group within a definite territory",
+        "An association of men in a given society",
+        "A branch of a nation",
+        "A geographical location"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "category": "Government",
+      "question": "Political values are acquired in any given society through",
+      "options": [
+        "political re-orientation",
+        "political campaign",
+        "political socialization",
+        "political indoctrination"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Government",
+      "question": "In a democratic government, political sovereignty is vested in the",
+      "options": ["legislature", "elite", "executive", "electorate"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Government",
+      "question": "One judicial function performed by the executive is",
+      "options": [
+        "Granting of amnesty",
+        "Implementing judicial orders",
+        "Ensuring obedience to the law",
+        "Appointing judges"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Government",
+      "question": "A governmental system in which constitutional supremacy resides in the center is",
+      "options": ["federal", "confederal", "unitary", "parliamentary"],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Government",
+      "question": "A political system which empowers the leader with the ultimate responsibility to execute laws is",
+      "options": ["parliamentarianism", "presidentialism", "dictatorship", "autocracy"],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Government",
+      "question": "A bill is a draft which is awaiting the consideration of the",
+      "options": ["executive", "party caucus", "legislature", "judiciary"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Government",
+      "question": "The private ownership of the means of production is a feature of",
+      "options": ["capitalism", "socialism", "communalism", "communism"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Government",
+      "question": "In a feudal system, the two major classes are the serfs and the",
+      "options": ["masses", "vassals", "lords", "elite"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Government",
+      "question": "An example of a country with a flexible constitution is",
+      "options": ["South Africa", "Britain", "Benin Republic", "the United States of America"],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "category": "Government",
+      "question": "The rule of law is negation of",
+      "options": [
+        "equality before the law",
+        "supremacy of the law",
+        "limited power",
+        "absolute power"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Government",
+      "question": "To ensure the rights and freedom of citizens, the powers of the arms of government must be",
+      "options": ["fused", "incorporated", "separated", "rotated"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Government",
+      "question": "Delegated legislation is made by bodies others than the",
+      "options": ["president", "governor", "parliament", "judiciary"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Government",
+      "question": "The bringing of a session of a parliament to an end through royal proclamation is known as",
+      "options": [
+        "political impasse",
+        "dissolution of parliament",
+        "vote of no confidence",
+        "prorogation of parliament"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Government",
+      "question": "The right of citizens to participate in the affairs of government of their country is called",
+      "options": ["economic right", "civil right", "political right", "social right"],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Government",
+      "question": "The commission charged with the conduct of federal elections in Nigeria is",
+      "options": ["NEC", "FEDECO", "INEC", "NECON"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Government",
+      "question": "An electoral system in which parties are assigned seats in the parliament commensurate to the number of votes polled is",
+      "options": [
+        "absolute majority",
+        "simple majority",
+        "proportional representation",
+        "indirect election"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "category": "Government",
+      "question": "An intra-party activity for the selection of candidates for elective positions known as",
+      "options": ["primary election", "general election", "mid-term election", "bye-election"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Government",
+      "question": "The primary aim of pressure groups is to",
+      "options": [
+        "attract people's attention",
+        "protects the interest of members",
+        "captured political power",
+        "fight corrupt officials"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Government",
+      "question": "Which of the following is used in gauging public opinion?",
+      "options": ["constitution", "educational institution", "mass media", "electoral college"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Government",
+      "question": "A permanent structure that facilitates continuity and guarantees orderly conduct in governance is",
+      "options": ["bureaucracy", "public corporation", "ombudsman", "political party"],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Government",
+      "question": "In the Hausa pre-colonial political system, a district was headed by",
+      "options": ["a hakimi", "a dagaci", "an alkali", "a waziri"],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Government",
+      "question": "Which of the following ensured the practice of democracy in the pre-colonial Yoruba political system?",
+      "options": [
+        "checks and balances",
+        "fusion of power",
+        "individual responsibility",
+        "the rule of law"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Government",
+      "question": "Colonization of Africa was mainly motivated by",
+      "options": [
+        "security considerations",
+        "economic reasons",
+        "religious reasons",
+        "cultural factors"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "category": "Government",
+      "question": "The French colonial system was underlined by the policy of",
+      "options": ["assimilation", "paternalism", "socialism", "indirect rule"],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Government",
+      "question": "Radical nationalism in Nigeria is generally attributed to the influence of",
+      "options": ["Aminu Kano", "Herbert Macaulay", "Nnamdi Azikiwe", "Mbonu Ojike"],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Government",
+      "question": "Two foreigners that directly aroused nationalist feelings among Nigerians are",
+      "options": [
+        "Edward Blyden and Payne Jackson",
+        "Casely Hayford and James Horton",
+        "W.E du Bois and H.O Davies",
+        "Marcus Garvey and Casely Hayford"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Government",
+      "question": "Members of the Senate in Nigeria's First Republic were",
+      "options": [
+        "elected directly by the people",
+        "elected by electoral college",
+        "nominated by regional and federal governments",
+        "nominated by the president of the house"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Government",
+      "question": "In Nigeria, the agency mainly responsible for the maintenance of internal peace and security is the",
+      "options": ["army", "navy", "civil defence corps", "police"],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Government",
+      "question": "The National Assembly in Nigeria is primarily responsible for",
+      "options": [
+        "executing laws",
+        "interpreting laws",
+        "ratifying appointments",
+        "making laws"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Government",
+      "question": "The major factor militating against the efficient operation of electoral commissions in Nigeria is",
+      "options": [
+        "inadequate public support",
+        "population size",
+        "inadequate skilled manpower",
+        "excessive political interference"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Government",
+      "question": "A major objective of the public Complaints Commission is",
+      "options": [
+        "training and promotion of public servants",
+        "settlement of disputes among individuals",
+        "addressing the grievances of individuals and groups",
+        "fighting indiscipline and corruption"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Government",
+      "question": "The three registered political parties at the inception of Nigeria's Fourth Republic were",
+      "options": [
+        "PDP, DPP and PPA",
+        "PDP, AD and APP",
+        "PDP, AD and PPA",
+        "PDP, APP and AC"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Government",
+      "question": "The Sharia legal system was first introduced in the Fourth Republic in",
+      "options": ["Kano State", "Katsina State", "Zamfara State", "Sokoto State"],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "category": "Government",
+      "question": "Quota system and federal character were entrenched principles in the 1979 constitution to ensure",
+      "options": ["loyalty", "economic empowerment", "equity", "even development"],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Government",
+      "question": "Workers in the public corporations are known as",
+      "options": ["civil servants", "private employees", "public servants", "professional employees"],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Government",
+      "question": "The central objective of privatization in Nigeria is to",
+      "options": [
+        "reduce the retrenchment of workers",
+        "encourage prompt payment of salaries",
+        "improve standard of living",
+        "improve the efficiency of enterprises"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Government",
+      "question": "Military intervention in Nigeria arose from",
+      "options": [
+        "perceived incapability of civilians to govern",
+        "international pressure for change",
+        "the desire for a military government",
+        "civilian's desire to relinquish power"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Government",
+      "question": "The first institution introduced by the military to exercise legislative power was the",
+      "options": [
+        "supreme military council",
+        "armed forces ruling council",
+        "federal executive council",
+        "provisional ruling council"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "category": "Government",
+      "question": "The main focus of Nigeria's foreign policy since independence centers on",
+      "options": [
+        "south-south cooperation",
+        "sub-regionalism",
+        "globalism",
+        "Afrocentrism"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Government",
+      "question": "The country that championed decolonization in Africa was",
+      "options": ["Nigeria", "South Africa", "Ghana", "Kenya"],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "category": "Government",
+      "question": "A major drawback to the NEPAD initiative is its",
+      "options": [
+        "articulation by few African leaders",
+        "affiliation by few African union",
+        "inability to empower the youth",
+        "reliance on Western donors for funds"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Government",
+      "question": "The structures of the African Union include",
+      "options": [
+        "the court of justice, pan African congress and people's Assembly",
+        "pan African parliament, the court of justice and the peace and security council",
+        "specialized Technical commission, the court of justice and humanitarian board",
+        "people's Assembly, Humanitarian Board and the peace and security council"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 46,
+      "category": "Government",
+      "question": "ECOMOG at the initial stage of its intervention in Liberia was perceived as",
+      "options": ["neutral", "incompetent", "partisan", "invaders"],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Government",
+      "question": "One of the programmes binding members of the Commonwealth is the",
+      "options": [
+        "food and aid programme",
+        "cultural programme",
+        "agenda for peace",
+        "scholarship scheme"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "category": "Government",
+      "question": "The African leader mostly credited for spearheading the formation of the African Union is",
+      "options": [
+        "Muammar Ghaddafi",
+        "Abdelaziz Bouteflika",
+        "Abdoulaye Wade",
+        "Thabo Mbeki"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Government",
+      "question": "As part of the reforms in the UN, two slots were proposed in the Security Council for –",
+      "options": ["Asia", "Africa", "America", "Europe"],
+      "answer": "B"
+    },
+    {
+      "id": 50,
+      "category": "Government",
+      "question": "The founding members of OPEC are",
+      "options": [
+        "Algeria, Iran, Iraq, Saudi Arabia and Kuwait",
+        "Nigeria, Libya, Iraq and Saudi Arabia",
+        "Venezuela, Nigeria, Libya, Iran and Iraq",
+        "Saudi Arabia, Iran, Iraq, Kuwait and Venezuela"
+      ],
+      "answer": "D"
+    }
+  ]
+}

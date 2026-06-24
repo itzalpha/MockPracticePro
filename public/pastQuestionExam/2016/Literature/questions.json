@@ -1,0 +1,407 @@
+{
+  "quizId": "jamb_literature_2016",
+  "year": 2016,
+  "title": "2016 JAMB Literature Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Literature",
+      "question": "'... The usual works you know these things. We'll dangle this babe before the Chief for a price. He will employ her and we can make use of her to get what we want. She will run the errands while we pick the bucks.' The babe in the excerpt above refers to",
+      "options": ["Ogeyi", "Alice", "Ochuole", "Aloho"],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "category": "Literature",
+      "question": "'0! God forgive me. Is this a trap or what? God! Poor girl! Whatever is her reason for this dangerous decision.'",
+      "options": ["Chief", "Doctor", "Inspector Inaku", "ACP Yakubu"],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Literature",
+      "question": "Based on Frank Ogodo Ogbechei's Harvest of Corruption: The central setting of the play is",
+      "options": ["Mabu", "Gbossa", "Darkin", "Jabu"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Literature",
+      "question": "'Good day (He says without looking up.) See me there by 4 p.m. Okay? Bye!' There in the excerpt above refers to the",
+      "options": ["court room", "police station", "airport", "Akpara hotel"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Literature",
+      "question": "Chief Ade Amaka is involved in which of the following crime?",
+      "options": ["child trafficking", "land grabbing", "smuggling", "rigging"],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Literature",
+      "question": "Based on William Shakespeare's Othello: 'ill-starred wench, pale as thy smock, When we shall meet at compt.' The device used in the lines above is",
+      "options": ["simile", "pun", "metaphor", "paradox"],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Literature",
+      "question": "Othello kills Desdemona because",
+      "options": [
+        "the former is jealous",
+        "the former's race is insulted",
+        "the latter is a witch",
+        "of Brabantio's curse"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Literature",
+      "question": "Brabantio is opposed to the relationship between Othello and Desdemona because",
+      "options": [
+        "he prefers Iago",
+        "Othello is a Moor",
+        "Roderigo woos her first",
+        "Desdemona is too young"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Literature",
+      "question": "'Soft you; a word or two before you go. I have done the state some service, and they know't. No more of that, I pray you, in your letters, When you shall these unlucky deeds relate.' The speech above is made when the speaker is",
+      "options": ["travelling", "sick", "dying", "eloping"],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Literature",
+      "question": "'0 heaven; How got she out? 0 treason of the blood. Father, from hence trust not your daughters' minds By what you see them act. Is there not charms By which the property of youth and maidhood may be abused?' The speaker of the excerpt above is",
+      "options": ["Brabantio", "Othello", "Gratiano", "Roderigo"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Literature",
+      "question": "Based on Amma Darko's Faceless: The name of Kabria's husband is",
+      "options": ["Kwei", "Kpakpo", "Adade", "Ottu"],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "category": "Literature",
+      "question": "'She was both a child and an adult and could act like both.' The character being referred to in the excerpt above is",
+      "options": ["Fofo", "Baby T.", "Odarley", "Obea"],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Literature",
+      "question": "The writer of the novel is from",
+      "options": ["Germany", "Scotland", "Ghana", "Nigeria"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Literature",
+      "question": "Based on Bayo Adebowale's Lonely Days: Windows in mourning in Kufi wear garments that are",
+      "options": ["red", "black", "white", "dull"],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "category": "Literature",
+      "question": "In the novel, bage cap signifies everlasting",
+      "options": ["happiness", "sorrow", "freedom", "despair"],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Literature",
+      "question": "Yaremi's only son is",
+      "options": ["Alani", "Wande", "Olode", "Deyo"],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Literature",
+      "question": "Based on Richard Wright's Native Son: Bigger burns Mary's body in the",
+      "options": ["toilet", "basement", "backyard", "wardrobe"],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Literature",
+      "question": "Mary's lover is ___",
+      "options": ["Earlone", "Buckley", "Bigger", "Max"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Literature",
+      "question": "'Suppose Mary had not burned? Suppose she was still there, exposed.' The dominant literary device in the excerpt above is",
+      "options": ["apostrophe", "euphemism", "syntactical parallelism", "rhetorical question"],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Literature",
+      "question": "Bigger and the gang rob Negroes because",
+      "options": [
+        "they are the same",
+        "it is not a crime",
+        "they are helpless",
+        "it is easier"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Literature",
+      "question": "One of the themes in Morris' The Proud King is",
+      "options": ["arrogance", "greed", "education", "achievement"],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "category": "Literature",
+      "question": "'The panic Of growing older Spreads fluttering wings from year to year.' The dominant figure of speech in the lines above from Peters' The Panic of Growing Older is",
+      "options": ["onomatopoeia", "metaphor", "personification", "apostrophe"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Literature",
+      "question": "Kofi Awoonor is a poet from",
+      "options": ["Cameroon", "Nigeria", "Ghana", "Kenya"],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "category": "Literature",
+      "question": "Okara's Piano and Drums symbolizes",
+      "options": [
+        "superiority of the white man",
+        "how Africa is becoming complex",
+        "simplicity of the European society",
+        "the complexities of the Western society"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Literature",
+      "question": "'But such a tide moving seems asleep, Too full for sound and foam, When that which drew from out the boundless deep Turns again home.' The rhyme scheme in the excerpt above from Tennyson's Crossing the Bar is",
+      "options": ["abba", "abab", "abcd", "aabb"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Literature",
+      "question": "'So strength first made a way; Then beauty flowed, then wisdom, honour, pleasure.' The lines above from Herbert's The Pulley is an example of",
+      "options": ["personification", "paradox", "metaphor", "antithesis"],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Literature",
+      "question": "Blake's The School Boy can be referred to as",
+      "options": ["dramatic", "instructive", "satiric", "expository"],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Literature",
+      "question": "'If we cry roughly of our torments; Ever increasing from the start of things, What eyes will watch our large mouths; Shaped by the laughter of big children What eyes will watch our large mouths?' The language of the persona of the above excerpt in Diop's Vanity is",
+      "options": ["inciting", "submissive", "imploring", "diplomatic"],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Literature",
+      "question": "'Dinner tonight comes with; gun wounds, Our desert tongues lick the vegetable; blood-the pepper' - Hallowell's The Dining Table, the persona is",
+      "options": ["thirsty", "displeased", "hungry", "sick"],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "category": "Literature",
+      "question": "'blue Peter on empty ships all peters with petered out desires.' It can be deduced from the lines above in Adeoti's Ambush that the Peters are",
+      "options": ["disappointed", "betrayed", "lazy", "greedy"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Literature",
+      "question": "An art that is both literary and theatrical is",
+      "options": ["prosody", "a prose", "drama", "a poem"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Literature",
+      "question": "The speech made by a character to himself on stage is",
+      "options": ["epilogue", "monologue", "aside", "soliloquy"],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "category": "Literature",
+      "question": "In literature, a round character is associated with",
+      "options": [
+        "change and growth",
+        "simplicity and modesty",
+        "stability and determination",
+        "running down other characters"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Literature",
+      "question": "In a narrative poem, the poet attempts to",
+      "options": ["summarize a story", "preach a sermon", "describe a place", "tell a story"],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Literature",
+      "question": "The continuation of meaning without pause, from one line to the next is",
+      "options": ["enjambment", "synecdoche", "alliteration", "melodrama"],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Literature",
+      "question": "The plot of a story generally refers to the",
+      "options": [
+        "way in which the writer begins the story",
+        "intrigue made by a character against the hero",
+        "way the writer ends the story",
+        "way in which the events of the story are organized"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 37,
+      "category": "Literature",
+      "question": "A didactic piece is one in which the writer",
+      "options": [
+        "teaches human lessons",
+        "dictates to the reader",
+        "condemns human foibles",
+        "discusses dialectic themes"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 38,
+      "category": "Literature",
+      "question": "What basically distinguishes literature from other disciplines is",
+      "options": [
+        "communication of idea",
+        "use of creative imagination",
+        "portrayal of places",
+        "exposition of human experience"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Literature",
+      "question": "A reward or punishment a character receives in a literary work is",
+      "options": ["point of attack", "poetic justice", "popular outcry", "poetic license"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Literature",
+      "question": "In literary criticism, the vocabulary or language used by a writer is generally known as",
+      "options": ["figure of speech", "diction", "expression", "rhythm"],
+      "answer": "B"
+    },
+    {
+      "id": 41,
+      "category": "Literature",
+      "question": "'Weep not child, weep not my darling, With these kisses, let me remove your tears. The ravening clouds shall no longer be victorious. They shall no longer possess the sky...' The speaker of the lines is",
+      "options": ["pessimistic", "optimistic", "helpless", "carefree"],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Literature",
+      "question": "'You see that Benz at the rich's end? Ha! That motoka is motoka. It belongs to the Minister for fairness. Who yesterday was loaded with a doctorate. At Makerere with whisky and I don't know what. Plus I hear the literate thighs of an undergraduate.' Theo Luzuka: The Motoka. The excerpt above can be described as",
+      "options": ["sad", "humorous", "strange", "serious"],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Literature",
+      "question": "'... for my purpose holds To sail beyond the sunset and the baths; of all the western stars, until I die.' Tennyson: Ulysses. From the excerpt above, the persona does not intend to",
+      "options": ["undertake adventure", "stop travelling", "die", "travel at night"],
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "category": "Literature",
+      "question": "'And my children left their peaceful nakedness for the uniform of iron and blood.' David Diop: Loser of Everything. In the lines above, the imagery depicts a displacement of",
+      "options": [
+        "village life by barrack life",
+        "nature by science",
+        "innocence by violence",
+        "the natural by the artificial"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 45,
+      "category": "Literature",
+      "question": "'Now we have come to you, And are amazed to find Those you have loved and respected Mock you to your face.' Kwesi Braw: The Last. The lines above convey the feeling of",
+      "options": ["satisfaction", "hope", "disappointment", "fear"],
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "category": "Literature",
+      "question": "'The time has come when I can fool myself no more. I am no man Sadiku. My manhood ended near a week ago.' The lines above reveal that the speaker",
+      "options": [
+        "has become impotent",
+        "loves women",
+        "is tired of marriage",
+        "is disgusted with life"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "category": "Literature",
+      "question": "'In those days When civilization kicked us in the face When holy water slapped our cringing brows. The vultures built in the shadow of their talons.' David Diop: The Vulture. The dominant literary device used in the lines above is",
+      "options": ["metaphor", "pun", "simile", "personification"],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Literature",
+      "question": "'The leaves are withered Roses fold and shrink Dogs panting athlete shows his tongue Nuts wrinkle and crack.' W. Kamera: Poems in Four Parts. One dominant image presented in the lines above is that of",
+      "options": ["death", "summer", "tiredness", "spent life"],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "category": "Literature",
+      "question": "'When I remember bygone days I think how evening follows morning So many I loved were not yet dead, So many I love not yet born.' The period of life the poet has arrived at is",
+      "options": ["middle age", "adolescence", "old age", "early childhood"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Literature",
+      "question": "'Behold her, single in the field, You solitary Highland lass! Reaping and singing by herself. O listen! For the value profound is overflowing with sound.' Wordsworth: The Solitary Reaper. The lines above constitute",
+      "options": ["an apostrophe", "an aside", "an interior monologue", "a soliloquy"],
+      "answer": "A"
+    }
+  ]
+}

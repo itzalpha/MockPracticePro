@@ -1,0 +1,507 @@
+{
+  "quizId": "jamb_economics_2011_type_b",
+  "year": 2011,
+  "title": "2011 JAMB Economics Questions - Paper Type B",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Economics",
+      "question": "Which question paper type of economics is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Economics",
+      "question": "An effective way of controlling inflation in a mixed economy is to",
+      "options": [
+        "increase productivity",
+        "reduce income tax",
+        "ration available output",
+        "increase imports"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Economics",
+      "question": "One of the limitations PPC assumption is that there is",
+      "options": [
+        "no indication of technological development",
+        "no recognition of preferred goods for countries",
+        "technical inefficiency",
+        "abundant resources"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Economics",
+      "question": "A major disadvantage of the arithmetic means is that it is",
+      "options": [
+        "not useful for large data",
+        "not suitable for further statistical analysis",
+        "cumbersome to determine the actual value",
+        "affected by extreme data"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Economics",
+      "question": "Demand patterns are determined by the market on the basis of",
+      "options": [
+        "scale of preference",
+        "consumer sovereignty",
+        "consumer rationality",
+        "price of the commodity"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Economics",
+      "question": "A consumer surplus measures the",
+      "options": [
+        "benefits derived from consuming a cheap commodity",
+        "excess of total expenditure over total utility",
+        "difference between marginal utility and marginal cost",
+        "excess of marginal utility over price"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "category": "Economics",
+      "question": "If the demand for one commodity excludes another, it is said to be",
+      "options": [
+        "complementary demand",
+        "competitive demand",
+        "composite demand",
+        "derived demand"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Economics",
+      "question": "Table: Price(₦) 1(100), 2(120), 3(150), 4(180), 5(200). The graph of the schedule above will depict",
+      "options": [
+        "a kinked demand curve",
+        "a normal demand curve",
+        "an abnormal demand curve",
+        "a diminishing marginal utility curve"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Economics",
+      "question": "The median of an odd-numbered set of scores is the",
+      "options": [
+        "middle value in the set",
+        "highest value in the set",
+        "arithmetic means of the set",
+        "most frequent occurring score"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Economics",
+      "question": "If demand increases without a change in supply, equilibrium price and quantity will",
+      "options": ["remain unchanged", "shift inward", "fall", "rise"],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "category": "Economics",
+      "question": "In the process of production, total output is at maximum when",
+      "options": ["MP=0", "MP > 0", "AP = 0", "AP > 0"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Economics",
+      "question": "Table: Price(₦) 1(60), 2(120). From that table above, the price elasticity of supply is",
+      "options": ["4", "25", "1", "2"],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Economics",
+      "question": "When a consumer is at equilibrium, the MRSxy is equal to the",
+      "options": [
+        "sum of the prices",
+        "product of the two prices",
+        "ratio of the two prices",
+        "difference of the two prices"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Economics",
+      "question": "Minimum price legislation by government will",
+      "options": [
+        "reduce supply",
+        "increase supply",
+        "reduce demand and create surplus",
+        "increase demand and create scarcity"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Economics",
+      "question": "Ranking is the method use in measuring",
+      "options": ["marginal utility", "ordinal utility", "cardinal utility", "total utility"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Economics",
+      "question": "If a firm is faced with an elastic supply curve, its revenue will",
+      "options": [
+        "be supplied at a higher price",
+        "double at a higher price",
+        "increase by more than the percentage increase in price",
+        "equal percentage change in price"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Economics",
+      "question": "The optimal range of output for a perfectly competitive firm is",
+      "options": ["AC is lowest", "AVC is lowest", "MC is rising", "MC is falling"],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Economics",
+      "question": "A firm will experience diseconomies of scale when",
+      "options": [
+        "there are difficulties in coordinating production",
+        "there is shortage in labour supply",
+        "the size of market is small",
+        "there is an increase in the price of raw materials"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Economics",
+      "question": "The law of variable proportions is applicable only",
+      "options": [
+        "in the long-run period",
+        "to large-scale enterprises",
+        "to small-scale enterprises",
+        "in the short-run period"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 20,
+      "category": "Economics",
+      "question": "From the Diagram above, the optimal point of production is",
+      "options": ["R", "T", "U", "S"],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Economics",
+      "question": "If real income increases while nominal income remains the same, it can be inferred that",
+      "options": [
+        "Unemployment rate has decreased",
+        "General prices have fallen",
+        "Employment rate has risen",
+        "General prices have risen"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Economics",
+      "question": "One of the characteristics of oligopoly is the availability of",
+      "options": ["few sellers", "few buyers", "many sellers", "a single seller"],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Economics",
+      "question": "The average total cost when 20 units are produced is",
+      "options": ["N20.00", "N23.00", "N13.00", "N15.00"],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Economics",
+      "question": "When 20 units of output is produced, TC will be",
+      "options": ["N360", "N300", "N460", "N400"],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Economics",
+      "question": "The profit of a monopolist can be eliminated where price equals",
+      "options": ["AFC", "MC", "AC", "AVC"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Economics",
+      "question": "Bank consolidation policy in Nigeria is a measure to increase",
+      "options": [
+        "the capital base of banks",
+        "employment opportunities in banks",
+        "the number of shareholders",
+        "the number of branches"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "category": "Economics",
+      "question": "An increase in the circulation of money without a corresponding increase in output will lead to",
+      "options": [
+        "a rise in income levels",
+        "stagflation",
+        "inflation",
+        "deflation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "category": "Economics",
+      "question": "In national income accounts, an item counted as part of government spending is",
+      "options": ["salaries and wages", "pension", "scholarship", "social welfare"],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Economics",
+      "question": "If aggregate demand is lower than total output in an economy national income will",
+      "options": ["be constant", "be at equilibrium", "increase", "fall"],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Economics",
+      "question": "During the era of barter, money was generally in the form of",
+      "options": ["notes", "precious metals", "coins", "commodities"],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Economics",
+      "question": "A country achieves economic development when there is",
+      "options": [
+        "an increase in military expenditure",
+        "an increase in capacity utilization",
+        "a sustained increase in per capital income",
+        "an even distribution of goods and services"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Economics",
+      "question": "An indicator of growth in an economy over a period of time is the",
+      "options": ["GDP gap", "GDP at factor cost", "GDP at market price", "GDP deflator"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Economics",
+      "question": "A country embarks on deficit financing in order to",
+      "options": [
+        "increase revenue",
+        "reduce aggregate demand",
+        "curb inflation",
+        "stimulate investment"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "category": "Economics",
+      "question": "The deflationary gap is defined by",
+      "options": ["X", "K", "X + K", "X - K"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Economics",
+      "question": "What does X represent?",
+      "options": ["recessionary gap", "GNP gap", "inflationary gap", "deflationary gap"],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Economics",
+      "question": "The import-substitution strategy of industrialization is to encourage",
+      "options": ["domestic production", "large-scale production", "importation", "exportation"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Economics",
+      "question": "Upstream oil activities involve the",
+      "options": [
+        "management of pollution",
+        "marketing of refined products",
+        "exploration of crude oil",
+        "refining of crude oil"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Economics",
+      "question": "Agricultural production in Nigeria is constrained by",
+      "options": [
+        "ineffective use of stabilization measures",
+        "inadequate demand",
+        "poor implementation of policies",
+        "balance of payments deficits"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Economics",
+      "question": "The main function of NNPC is to",
+      "options": [
+        "oversee the development of the oil sector",
+        "develop the oil producing area",
+        "fix the price of products",
+        "ensure regular supply of products"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Economics",
+      "question": "Investing heavily in the agricultural sector will lead to",
+      "options": [
+        "sufficient food production",
+        "a vibrant commodity market",
+        "capital inflow",
+        "stable export prices"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "category": "Economics",
+      "question": "Industrial development in Nigeria can be encouraged through",
+      "options": [
+        "signing WTO treaty",
+        "granting subsidies",
+        "the provision of efficient infrastructure",
+        "direct government participation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Economics",
+      "question": "The record of a country's transactions in international trade is her",
+      "options": [
+        "capital account",
+        "balance of payments",
+        "current account",
+        "balance of trade"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "category": "Economics",
+      "question": "The transfer to public shareholding corporations to private enterprises is",
+      "options": ["concession", "incorporation", "commercialization", "privatization"],
+      "answer": "D"
+    },
+    {
+      "id": 44,
+      "category": "Economics",
+      "question": "A condition in which official and autonomous exchange rate coexist is",
+      "options": [
+        "dual exchange rate system",
+        "managed floating rate system",
+        "market determined exchange rate system",
+        "multiple exchange rate system"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Economics",
+      "question": "In modern economies, the Malthusian theory of population is ineffective because of",
+      "options": [
+        "birth control measures",
+        "technical progress",
+        "government policies",
+        "natural disasters"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 46,
+      "category": "Economics",
+      "question": "Optimum population enables an economy to attain the highest level of",
+      "options": [
+        "Industrial development",
+        "Income per head",
+        "Revenue generation",
+        "Economic development"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "category": "Economics",
+      "question": "A change from one industry to another by a worker is an example of",
+      "options": [
+        "geographical mobility",
+        "horizontal mobility",
+        "professional advancement",
+        "vertical mobility"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "category": "Economics",
+      "question": "The money paid per hour for work done is",
+      "options": ["salary", "wage rate", "cost", "bonus"],
+      "answer": "B"
+    },
+    {
+      "id": 49,
+      "category": "Economics",
+      "question": "Trade takes place because of",
+      "options": [
+        "marginal utility",
+        "inefficiency in production",
+        "opportunity cost",
+        "comparative advantage"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 50,
+      "category": "Economics",
+      "question": "The World Trade Organization is responsible for",
+      "options": [
+        "stabilizing and harmonization oil prices",
+        "ensuring equal participation of countries in trade",
+        "modernising world economies",
+        "minimizing obstacles to international trade and investment"
+      ],
+      "answer": "D"
+    }
+  ]
+}

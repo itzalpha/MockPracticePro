@@ -1,0 +1,417 @@
+{
+  "quizId": "jamb_commerce_2015",
+  "title": "JAMB Commerce 2015",
+     "questions": [
+    {
+      "id": 1,
+      "category": "Commerce",
+      "question": "A proforma invoice is not required when",
+      "options": [
+        "dealing regularly with a customer",
+        "quoting for the supply of goods",
+        "goods are sent on approval",
+        "final prices are uncertain"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Commerce",
+      "question": "A distinguishing characteristic of a limited liability company is that",
+      "options": [
+        "is a collection of many sole proprietors",
+        "can sue and be sued",
+        "is a multiple partnership",
+        "has limited resources"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Commerce",
+      "question": "Construction activities include the building of houses and roads as well as",
+      "options": ["shoe-making", "black smiting", "brick laying", "car assembling"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Commerce",
+      "question": "Which of the following information is contained in the Articles of Association of a limited liability company?",
+      "options": [
+        "Objectives of the company",
+        "Rights and obligations of directors",
+        "Amount of share capital",
+        "Limitation of liability of shareholders"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "category": "Commerce",
+      "question": "Which of the following contributed least to the evolution of commercial activities in Nigeria?",
+      "options": [
+        "Development of banks",
+        "Development of transportation",
+        "Development of currencies",
+        "Development of trader's union"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Commerce",
+      "question": "One of the factors which critically determines the choice of occupation is",
+      "options": ["skill", "training", "interest", "aptitude"],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Commerce",
+      "question": "Tourists with no fixed address in a town may receive letters from the post office through",
+      "options": ["poste restante", "recorded delivery", "post master", "parcel post"],
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "category": "Commerce",
+      "question": "On liquidation of a public limited liability company, the residual owners are the",
+      "options": [
+        "debenture holders",
+        "creditors",
+        "preference shareholders",
+        "ordinary shareholders"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "category": "Commerce",
+      "question": "The major factors that facilitate merchandising are",
+      "options": [
+        "banking, insurance and transportation",
+        "management, insurance and advertising",
+        "communication, advertising and banking",
+        "trading, warehousing and production"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Commerce",
+      "question": "The pivot on which the wheel of commerce rotates is",
+      "options": ["tariff", "taxation", "price", "trade"],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Commerce",
+      "question": "The major procedures in the purchase and sale of goods are",
+      "options": [
+        "order, sale and invoice",
+        "quotation, order and invoice",
+        "placement, order and invoice",
+        "bargain, order and invoice"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Commerce",
+      "question": "An advantage of hire purchase to the customer is the",
+      "options": [
+        "low interest rate chargeable",
+        "increase in turnover and profits",
+        "economies of scale in production",
+        "possession of goods before payment"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Commerce",
+      "question": "The agency in Nigeria which ensures that products conform to government quality specifications is the",
+      "options": [
+        "Nigerian Association of Consumers",
+        "Standards Organization of Nigeria",
+        "Nigerian Chamber of Commerce",
+        "Manufacturer's Association of Nigeria"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Commerce",
+      "question": "The most widely used computer language that focuses on solving science oriented problems is",
+      "options": ["COBOL", "ADA", "BASIC", "FORTRAN"],
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "category": "Commerce",
+      "question": "An essential factor for evaluating the different sources of funds for a business is the",
+      "options": [
+        "ownership structure of the business concern",
+        "burden of cost and repayment",
+        "size and the type of the business",
+        "decree establishing the business"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Commerce",
+      "question": "In the primary market, new shares are issued through",
+      "options": [
+        "personal selling, publicity and advertising",
+        "advertising, a prospectus and a bill of exchange",
+        "a prospectus, an offer for sale and placing",
+        "a prospectus, offer for sale and a bill of exchange"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "category": "Commerce",
+      "question": "One of the advantages of commercialization is that it",
+      "options": [
+        "increases the salaries of workers",
+        "encourages entrepreneurship",
+        "gives workers on-the-job training",
+        "motivates government to establish more business"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Commerce",
+      "question": "Given: Sales ₦15,000, Opening stock ₦5,600, Purchases ₦9,700, Closing stock ₦4,400, Gross profit ₦4,500, Net profit ₦2,000. From the above data, calculate the rate of turnover",
+      "options": ["2.18 times", "3.50 times", "3.00 times", "2.00 times"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Commerce",
+      "question": "Which of the following confirms the accuracy of the duty charged on imported goods?",
+      "options": ["Consular invoice", "An indent", "Shipping note"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Commerce",
+      "question": "The type of communication from a superior to a subordinate in an organization is referred to as",
+      "options": [
+        "downward communication",
+        "horizontal communication",
+        "lateral communication",
+        "upward communication"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Commerce",
+      "question": "The safety and quality of products are the social responsibility of",
+      "options": [
+        "the Manufacturer's Association of Nigeria",
+        "the Corporate Affairs Commission",
+        "business organization",
+        "the Standard Organization of Nigeria"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Commerce",
+      "question": "The members of ECOWAS include?",
+      "options": [
+        "Togo, Nigeria and Ghana",
+        "Burkina Faso, Nigeria, Niger and Mauritania",
+        "Guinea, Mali, Cameroon and Nigeria",
+        "Nigeria, Chad, Gabon and Cape Verde"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "category": "Commerce",
+      "question": "One of the functions of Nigeria Ports Authority is the provision of",
+      "options": [
+        "facilities to ensure that goods get to their destinations",
+        "courier services to ensure specific delivery",
+        "shelter for operators of cargoes",
+        "facilities to enhance the speedy loading and offloading of cargoes"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "category": "Commerce",
+      "question": "A document which advertises the shares of a company is known as",
+      "options": ["deed", "prospectus", "dividend warrant", "memorandum of satisfaction"],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Commerce",
+      "question": "An association to which all Chambers of Commerce in Nigeria are affiliated is the",
+      "options": [
+        "Nigeria National Chambers of Commerce",
+        "Nigeria Labour Congress",
+        "Nigeria Stock Exchange",
+        "Nigeria Association of Chambers of Commerce, Industry, Mines and Agriculture"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Commerce",
+      "question": "An aspect of commerce that facilitates the distribution of product is",
+      "options": ["advertising", "branding", "transportation", "trading"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Commerce",
+      "question": "Unresolved disputes between the employer and employees are usually referred to the",
+      "options": [
+        "industrial arbitration tribunal",
+        "disciplinary committee",
+        "code of conduct bureau",
+        "personal unit"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "category": "Commerce",
+      "question": "A chain store usually combines the features of",
+      "options": [
+        "hyper markets and stalls",
+        "multiple shops and hyper markets",
+        "multiple shops and departmental shops",
+        "mail order business and multiple shop"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Commerce",
+      "question": "Which of the following is a matter of personal preference on the part of a superior officer?",
+      "options": [
+        "Delegation of authority",
+        "Unity of direction",
+        "Span of control",
+        "Unity of command"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Commerce",
+      "question": "Manufacturing and constructive activities are classified under",
+      "options": [
+        "direct-service",
+        "primary production",
+        "tertiary production",
+        "secondary production"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Commerce",
+      "question": "From the diagram above (Commerce → Trade → I → II → Foreign → Retailer → Wholesaler → Export → Import), what does I stand for?",
+      "options": ["Publicity", "Home trade", "Aids to trade", "Advertising"],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "category": "Commerce",
+      "question": "The three main classification of occupation are",
+      "options": [
+        "industry, commerce and services",
+        "manufacturing, industry and trading",
+        "farming, banking and trading",
+        "construction, trade and services"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Commerce",
+      "question": "The person who undertakes life assurance is said to be an",
+      "options": ["assurer", "insurer", "insured", "assured"],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Commerce",
+      "question": "A business organization must always consider the overall effect of its actions on the",
+      "options": ["profit", "society", "product", "competitor"],
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "category": "Commerce",
+      "question": "An undertaking given by a person to another assuring his integrity is",
+      "options": [
+        "subrogation",
+        "insurable interest",
+        "proximate cause",
+        "fidelity guarantee"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Commerce",
+      "question": "Which of the following is a quality of money?",
+      "options": ["scarcity", "availability", "convertibility", "indivisibility"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Commerce",
+      "question": "The distribution of petroleum products in Nigeria is through",
+      "options": ["the bank", "air", "sea", "road"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Commerce",
+      "question": "The business that focuses attention on the quality of the goods produced by precisely knowing what the consumers desire is said to be operating the",
+      "options": [
+        "marketing concept",
+        "promotion mix",
+        "product orientation",
+        "product mix"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "category": "Commerce",
+      "question": "A floating policy is an example of",
+      "options": [
+        "marine insurance",
+        "motor insurance",
+        "fire insurance",
+        "actuaries insurance"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Commerce",
+      "question": "The art of soap making is an example of a",
+      "options": [
+        "construction occupation",
+        "tertiary occupation",
+        "primary occupation",
+        "secondary occupation"
+      ],
+      "answer": "B"
+    }
+  ]
+
+}

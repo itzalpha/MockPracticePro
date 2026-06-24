@@ -1,0 +1,401 @@
+{
+  "quizId": "jamb_commerce_2018",
+  "title": "JAMB Commerce 2018",
+    "questions": [
+    {
+      "id": 1,
+      "category": "Commerce",
+      "question": "Which of the following regulates and controls the activities in the Nigeria Stock Exchange?",
+      "options": ["SEC", "BPE", "CBN", "NDIC"],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Commerce",
+      "question": "The payment made by a speculator to the buyer when he is unable to deliver stocks on the agreed date is",
+      "options": ["backwardation", "franco", "arbitrage", "contango"],
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "category": "Commerce",
+      "question": "Part payments made on allotted shares by subscribers is usually the",
+      "options": ["issued capital", "subscribed capital", "called-up capital", "authorized capital"],
+      "answer": "C"
+    },
+    {
+      "id": 4,
+      "category": "Commerce",
+      "question": "A loan to a customer with a cheque account at a bank in which the account is allowed to go into debit is",
+      "options": ["advance", "overdraft", "commission", "interest"],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "category": "Commerce",
+      "question": "Money is generally acceptable for transaction due to",
+      "options": [
+        "the rule of the law",
+        "its acceptability in the global market",
+        "the legal backing",
+        "the Central Bank Governor's signature"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "category": "Commerce",
+      "question": "Trade fairs in Nigeria are organized by",
+      "options": [
+        "Ministry of commerce and industry",
+        "chambers of commerce",
+        "The federal Government",
+        "Manufacturer's Association of Nigeria"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Commerce",
+      "question": "Goods and services are made available to consumers through",
+      "options": [
+        "the advertising agency",
+        "sales promotion",
+        "the channel of distribution",
+        "the middle men"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Commerce",
+      "question": "An organization which focuses on consumer satisfaction is practising",
+      "options": ["marketing concept", "selling concept", "consumerism", "market segmentation"],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Commerce",
+      "question": "One of the major disadvantages of pipeline transportation is its",
+      "options": [
+        "high maintenance cost",
+        "high cost of construction",
+        "limitation in scope",
+        "vulnerability to climate changes"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "category": "Commerce",
+      "question": "The business organization that can effectively combine management with control is",
+      "options": [
+        "co-operation society",
+        "public limited liability company",
+        "private limited liability company",
+        "sole proprietorship"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Commerce",
+      "question": "An arrangement by independent firms to share the market of their products on quota basis is referred to as",
+      "options": ["cartel", "syndicate", "trust", "integration"],
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "category": "Commerce",
+      "question": "The warehouse that is owned and controlled by the government is a",
+      "options": [
+        "state warehouse",
+        "wholesalers' warehouse",
+        "public warehouse",
+        "manufacturers' warehouse"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Commerce",
+      "question": "In a public limited liability company, planning is carried out by",
+      "options": [
+        "employees",
+        "the chairman of the board",
+        "shareholders",
+        "manufacturers' warehouse"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "category": "Commerce",
+      "question": "One of the major problems of a sole proprietor is sourcing for",
+      "options": ["funds", "labour", "raw materials", "machineries"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Commerce",
+      "question": "Balance of payments is made up of",
+      "options": [
+        "currency and capital items",
+        "visible and current items",
+        "visible and invisible items",
+        "visible and capital items"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "category": "Commerce",
+      "question": "The four P's of marketing are:",
+      "options": [
+        "Price, product, property and place",
+        "Product, place, process and promotion",
+        "Price, production, place and property",
+        "Price, product, place and promotion"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Commerce",
+      "question": "The internet is a system of telecommunications used for",
+      "options": [
+        "sending electronic messages",
+        "communicating long-distance messages",
+        "sending and receiving text messages",
+        "communicating messages through telegrams"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Commerce",
+      "question": "The major determinant of fire insurance premium is the",
+      "options": [
+        "usefulness of the property to the owner",
+        "type and structure of the property to be insured",
+        "extent of fixed damage anticipated",
+        "owner of the property to be insured"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "category": "Commerce",
+      "question": "Capital to a business is technically",
+      "options": ["an asset", "a project", "a liability", "an expense"],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Commerce",
+      "question": "The factor which critically determines the choice of occupation is",
+      "options": ["skill", "training", "aptitude", "interest"],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Commerce",
+      "question": "From which of the following source can partnerships increase their capital?",
+      "options": [
+        "Sales of shares",
+        "Admission of new partners",
+        "Discharge of mortgage",
+        "Grants from relations"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Commerce",
+      "question": "In Nigeria, the ministry in charge of registering trade associations is that of",
+      "options": ["culture and tourism", "finance", "industries", "commerce"],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "category": "Commerce",
+      "question": "The shares of a company listed on the stock exchange for sale are referred to as",
+      "options": ["quoted shares", "issued shares", "deferred shares", "registered shares"],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Commerce",
+      "question": "Charges for loans paid by commercial banks to the central bank of Nigeria are called",
+      "options": ["credit charges", "bank rates", "bank charges", "interest rates"],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "category": "Commerce",
+      "question": "The act of a person employing another to enter into contract on his behalf is known as",
+      "options": ["agency", "bilateral agreement", "business", "sale of goods"],
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "category": "Commerce",
+      "question": "Social responsibility is the ability of organization to",
+      "options": [
+        "operate without disrupting the very essence of the environment",
+        "tackle the socio-economic problems of its community",
+        "meet the needs of its community",
+        "contribute to sustaining and developing its community"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "category": "Commerce",
+      "question": "An author's exclusive right to his published and unpublished works is known as",
+      "options": ["constitutional right", "copyright", "author right", "patent right"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Commerce",
+      "question": "Awarding scholarships and sponsoring sports by a business organization are examples of",
+      "options": [
+        "social responsibility",
+        "advertising strategy",
+        "marketing strategy",
+        "economic responsibility"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "category": "Commerce",
+      "question": "One way by which government reduces the repatriation of capital is through",
+      "options": ["divestiture", "naturalization", "nationalization", "indigenization"],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "category": "Commerce",
+      "question": "The maximum number of shareholders in a public liability company is",
+      "options": ["one hundred", "unlimited", "fifty", "twenty"],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "category": "Commerce",
+      "question": "Bank overdraft as a short-term source of fund is",
+      "options": [
+        "a current liability",
+        "an overdrawn account",
+        "a grant to a newly opened account",
+        "repayable after more than a year"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Commerce",
+      "question": "Price, Product, Customer, Place, Promotion. The above chart represents the",
+      "options": [
+        "marketing mix relationship",
+        "product mix relationship",
+        "advertising mix relationship",
+        "promotion mix relationship"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Commerce",
+      "question": "The main documents sent to an importer of goods by the exporter are",
+      "options": [
+        "indent, bill of exchange, invoice and bill of lading",
+        "certificate of origin, bill of exchange, invoice and bill of lading",
+        "bill of lading, invoice, insurance policy, consular invoice, certificate of origin and bill of exchange",
+        "invoice, consular invoice, certificate of origin, freight note, indent and insurance policy"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "category": "Commerce",
+      "question": "A company which issues a promissory note in lieu of payment for goods purchased",
+      "options": [
+        "is not bound to renew the note before payment",
+        "can return the goods purchased and refuse to pay",
+        "can refuse to pay on due date since it is only a promise",
+        "is bound to redeem the note for cash on due date"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Commerce",
+      "question": "Insurance companies operate on the principle of indemnity. This means that an insured person or firm collects",
+      "options": [
+        "double the value of loss suffered",
+        "only half of the loss suffered",
+        "the total sum of the premiums paid prior to the loss",
+        "an amount not exceeding the value of loss suffered"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Commerce",
+      "question": "The two main categories under which marine losses fall into are",
+      "options": [
+        "total loss and partial loss",
+        "voyage policy loss and time policy loss",
+        "particular loss and average loss",
+        "actual loss and general loss"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Commerce",
+      "question": "Chinyere agreed to make a dress for Halima with September 20,1995 as the delivery date. If the dress was not ready on that date, Halima could",
+      "options": [
+        "seize another gown from Chinyere's shop",
+        "regard the contract between them as terminated",
+        "sue Chinyere for specific performance",
+        "sue Chinyere for damages"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Commerce",
+      "question": "A disadvantage of personal selling is that it",
+      "options": [
+        "increases a company's number of customers",
+        "reduces a company's area of patronage",
+        "increases a company's operating costs",
+        "decreases a company's operating costs"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Commerce",
+      "question": "Which of the following has powers to order withdrawal of a particular food item from circulation?",
+      "options": [
+        "Food and Drugs Department of the Federal Ministry of Health",
+        "Federal High Courts in Nigeria",
+        "Standard Organization of Nigeria",
+        "Local Government Health Inspectors"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "category": "Commerce",
+      "question": "Nationalization of an industry means that its ownership becomes that of",
+      "options": ["tax payers", "indigenes", "government", "shareholders"],
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "quizId": "jamb_physics_2017",
+  "year": 2017,
+  "title": "2017 JAMB Physics Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Physics",
+      "question": "The focal length of a concave mirror is 2.0 cm. If an object is placed 8.0 cm from it, the image is at",
+      "options": ["2.7 cm", "2.3 cm", "2.5 cm", "2.0 cm"],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Physics",
+      "question": "PHCN measures its electrical energy in",
+      "options": ["Wh", "kWh", "J", "W"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Physics",
+      "question": "The resultant of two forces is 50 N. If the forces are perpendicular to each other and one of them makes an angle 30° with the resultant, find its magnitude.",
+      "options": ["100.0 N", "57.7 N", "25.0 N", "43.3 N"],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "category": "Physics",
+      "question": "A piece of radioactive material contains 1000 atoms. If its half-life is 20 seconds, the time taken for 125 atoms to remain is",
+      "options": ["20 seconds", "40 seconds", "60 seconds", "80 seconds"],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Physics",
+      "question": "The correct expression for the potential at a point, distance r from a charge q, in an electric field is",
+      "options": [
+        "V = q/(4πε₀r)",
+        "V = q/(4πε₀r²)",
+        "V = q²/(4πε₀r)",
+        "V = 4πε₀q/r"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "category": "Physics",
+      "question": "A typical transistor characteristic is represented as",
+      "options": ["A", "B", "C", "D"],
+      "answer": "B"
+    },
+    {
+      "id": 7,
+      "category": "Physics",
+      "question": "In a discharge tube, most of the gas is pumped out so that electricity is conducted at",
+      "options": ["steady voltage", "high pressure", "low pressure", "low voltage"],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Physics",
+      "question": "I. Moon II. Sun III. Street light IV. Stars. Which of the above is a natural source of light?",
+      "options": ["I, II and IV only", "I, II and III only", "III and IV only", "II and IV only"],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Physics",
+      "question": "An object placed at the bottom of a well full of clear water appears closer to the surface due to",
+      "options": ["refraction", "reflection", "an inverter", "a magnifier"],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "category": "Physics",
+      "question": "A boy drags a bag of rice along a smooth horizontal floor with a force of 2 N applied at an angle of 60° to the floor. The work done after a distance of 3 m is",
+      "options": ["6 J", "4 J", "5 J", "3 J"],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Physics",
+      "question": "Two spheres of masses 5.0 kg and 10.0 kg are 0.3 m apart. Calculate the force of attraction between them. [G = 6.67 × 10⁻¹¹ Nm²kg⁻²]",
+      "options": ["3.57 × 10⁻⁸ N", "3.71 × 10⁻⁸ N", "4.00 × 10⁻⁸ N", "3.50 × 10⁻⁸ N"],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "category": "Physics",
+      "question": "When very hot water is poured into two identical thin and thick glass tumblers in equal volumes, the thick one cracks because",
+      "options": [
+        "of the even expansion of glass",
+        "glass is a good conductor of heat",
+        "glass is a crystal",
+        "of the uneven expansion of glass"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "category": "Physics",
+      "question": "The diagram above represents the stress-strain graph for a typical metal rod. What does X represent?",
+      "options": ["yield point", "breaking point", "elastic limit", "proportional limit"],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "category": "Physics",
+      "question": "Transverse waves can be distinguished from longitudinal waves using the characteristic of",
+      "options": ["diffraction", "reflection", "polarization", "refraction"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Physics",
+      "question": "Which of the following pairs of light rays shows the widest separation in the spectrum of white light?",
+      "options": ["green and yellow", "blue and red", "indigo and violet", "orange and red"],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "category": "Physics",
+      "question": "Which of the following graphs shows the correct vector diagram for the circuit above?",
+      "options": ["A", "B", "C", "D"],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "category": "Physics",
+      "question": "A transistor functions mainly as a",
+      "options": [
+        "switch and an amplifier",
+        "rectifier and an amplifier",
+        "charge storer and a switch",
+        "charge storer and an amplifier"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "category": "Physics",
+      "question": "A thin wire with heavy weights attached to both ends is hung over a block of ice resting on two supports. If the wire cuts through the ice block while the block remains solid behind the wire, the process is called",
+      "options": ["fusion", "sublimation", "regelation", "condensation"],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Physics",
+      "question": "The inner diameter of a small test tube can be measured accurately using a",
+      "options": ["micrometer screw gauge", "pair of vernier callipers", "metre rule", "pair of dividers"],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Physics",
+      "question": "A platinum resistance thermometer records 3.0 Ω at 0°C and 8.0 Ω at 100°C. If it records 6.0 Ω in a certain environment, the temperature of the medium is",
+      "options": ["60°C", "80°C", "50°C", "30°C"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Physics",
+      "question": "In the diagram above, which of the angles θ₁, θ₂, θ₃, and θ₄ is the angle of deviation of a ray of light passing through XYZ?",
+      "options": ["θ₂", "θ₃", "θ₁", "θ₄"],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Physics",
+      "question": "Which of the following is the dimension of pressure?",
+      "options": ["ML²T⁻³", "ML⁻¹T⁻²", "ML²T⁻²", "MLT⁻²"],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Physics",
+      "question": "A capacitor of 8 μF is charged to a potential difference of 100 V. The energy stored by the capacitor is",
+      "options": ["1.0 × 10⁴ J", "4.0 × 10⁻² J", "1.25 × 10⁻² J", "8.0 × 10⁻⁴ J"],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Physics",
+      "question": "Which of the following statements correctly describe(s) cathode rays? I. They consist of tiny particles carrying negative electric charges II. They are deflected in a magnetic field but not in an electric field III. They consist of fast-moving neutrons and are deflected in an electric field.",
+      "options": ["I only", "III only", "I and II only", "II and III only"],
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "category": "Physics",
+      "question": "A concave mirror has a radius of curvature of 36 cm. At what distance from the mirror should an object be placed to give a real image three times the size of the object?",
+      "options": ["12 cm", "24 cm", "48 cm", "108 cm"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Physics",
+      "question": "The net capacitance in the circuit shown above is",
+      "options": ["8.0 μF", "6.0 μF", "2.0 μF", "4.0 μF"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Physics",
+      "question": "A sonometer wire of length 100 cm under a tension of 10 N, has a frequency of 250 Hz. Keeping the length of the wire constant, the tension is adjusted to produce a new frequency of 350 Hz. The new tension is",
+      "options": ["5.1 N", "19.6 N", "14.0 N", "7.1 N"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Physics",
+      "question": "In a sound wave in air, the adjacent rarefactions and compressions are separated by a distance of 17 cm. If the velocity of the sound wave is 340 ms⁻¹, determine the frequency.",
+      "options": ["10 Hz", "20 Hz", "5780 Hz", "1000 Hz"],
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "category": "Physics",
+      "question": "A note is called an octave of another note when",
+      "options": [
+        "the notes have the same fundamental frequency",
+        "its frequency is half of the first note",
+        "its frequency is twice that of the first note",
+        "its periodic time is twice that of the first note"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Physics",
+      "question": "A metallic strip of iron and brass was heated. Which of the following diagrams accurately illustrated the shape of the strip after heating?",
+      "options": ["A", "B", "C", "D"],
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "category": "Physics",
+      "question": "Which of the following is in a neutral equilibrium?",
+      "options": [
+        "a heavy weight suspended on a string",
+        "the beam of a balance in use",
+        "a heavy-based table lamp",
+        "a cone resting on its slant edge"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Physics",
+      "question": "A convex mirror is used as a driving mirror because I. Its image is erect II. It has a large field of view III. It has a long focal length. Identify the CORRECT statement(s).",
+      "options": ["I and III only", "I and II only", "II and III only", "I, II and III only"],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "category": "Physics",
+      "question": "What is the cost of running five 50 W lamps and four 100 W lamps for 10 hours if electrical energy costs 2 kobo per kWh?",
+      "options": ["₦0.13", "₦0.65", "₦3.90", "₦39.00"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Physics",
+      "question": "The specific latent heat of vaporization of a substance is always",
+      "options": [
+        "less than its specific latent heat of fusion",
+        "equal to its specific latent heat of fusion",
+        "greater than its specific latent heat of fusion",
+        "all of the above depending on the nature of the substance"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Physics",
+      "question": "A hydrometer is an instrument for measuring the",
+      "options": [
+        "depth of water in a vessel",
+        "relative humidity of the air",
+        "relative density of a liquid by finding the apparent loss in weight",
+        "relative density of a liquid by the method of flotation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "category": "Physics",
+      "question": "A transformer has 300 turns of wire in the primary coil and 30 turns in the secondary coil. If the input voltage is 100 volts, the output voltage is",
+      "options": ["10 volts", "5 volts", "15 volts", "20 volts"],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Physics",
+      "question": "The activity of a radioactive substance depends on",
+      "options": [
+        "temperature and purity",
+        "purity and age",
+        "temperature and age",
+        "age, purity and temperature"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Physics",
+      "question": "The speed of light in air is 3 × 10⁸ ms⁻¹. If the refractive index of light from air to water is 4/3, then which of the following is the correct value of the speed of light in water?",
+      "options": ["4 × 10⁸ ms⁻¹", "2.25 × 10⁸ ms⁻¹", "2.25 × 10⁸ ms⁻¹", "4/9 × 10⁸ ms⁻¹"],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Physics",
+      "question": "A magnet is moved through a coil of wire. The e.m.f. produced in the wire depends on",
+      "options": [
+        "the number of turns in the coil",
+        "the strength of magnet",
+        "the speed at which the magnet is moved",
+        "all of the above"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "category": "Physics",
+      "question": "A charge of one coulomb liberated 0.0033 g of copper in an electrolytic process. How long will it take a current of 2 A to liberate 1.98 g of copper in such a process?",
+      "options": ["30 minutes", "5 minutes", "50 minutes", "60 minutes"],
+      "answer": "B"
+    }
+  ]
+}

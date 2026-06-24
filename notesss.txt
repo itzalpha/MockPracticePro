@@ -1,0 +1,15 @@
+"site": "jamb-mock-practice-pro",
+
+firebase deploy --only hosting:jamb-mock-practice-pro
+
+{
+  "hosting": {
+    "site": "jamb-mock-practice-pro",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

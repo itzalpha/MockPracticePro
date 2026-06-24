@@ -1,0 +1,482 @@
+{
+  "quizId": "jamb_government_2011",
+  "year": 2011,
+  "title": "2011 JAMB Government Questions",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Government",
+      "question": "Which Government Question Paper Type is given to you?",
+      "options": ["Type A", "Type B", "Type C", "Type D"],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "Government",
+      "question": "The development of attitudes and beliefs about a political system is----",
+      "options": [
+        "political emancipation",
+        "political socialization",
+        "political participation",
+        "political orientation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "category": "Government",
+      "question": "Political behavior is governed by",
+      "options": [
+        "political socialization",
+        "political ideology",
+        "political economy",
+        "political culture"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Government",
+      "question": "In a nation, sovereignty is vested in the--",
+      "options": ["community", "state", "elite", "electorate"],
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "category": "Government",
+      "question": "Which of the following is a feature of democracy?",
+      "options": [
+        "interdependence of states",
+        "state responsibilities to society",
+        "power vested in minority parties",
+        "popular consultation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Government",
+      "question": "Private ownership of the means of production is central to",
+      "options": ["fascism", "feudalism", "capitalism", "communism"],
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "category": "Government",
+      "question": "A system based on hierarchies of land ownership is--",
+      "options": ["feudalism", "totalitarianism", "communism", "fascism"],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Government",
+      "question": "Which of the following performs quasi-legislative functions?",
+      "options": ["The Judiciary", "The Traditional Institutions", "The Civil Service", "The Executive"],
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "category": "Government",
+      "question": "A major weakness of confederation is",
+      "options": [
+        "over-concentration of authority",
+        "tendency towards secession",
+        "lack of local independence",
+        "lack of common currency"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "Government",
+      "question": "Members of a parliament are required to report the proceedings of the house to their ---",
+      "options": ["constituencies", "local government chairmen", "traditional rulers", "political parties"],
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "category": "Government",
+      "question": "Which of the following Country is a unitary state?",
+      "options": ["Nigeria", "India", "United States of America", "Ghana"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Government",
+      "question": "Ending a session of parliament by royal proclamation means the",
+      "options": [
+        "expiration of parliament",
+        "prorogation of parliament",
+        "adjournment of parliament",
+        "dissolution of parliament"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "category": "Government",
+      "question": "A main feature of the parliamentary system is that",
+      "options": [
+        "the executive consists of all party members",
+        "judges are drawn from the ruling party",
+        "electoral commissioners leave at the end of their tenure",
+        "the executive is appointed by the legislature"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "category": "Government",
+      "question": "In a socialist economy, private accumulation of wealth is",
+      "options": ["prohibited", "regulated", "limited", "encouraged"],
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "category": "Government",
+      "question": "The earliest classification of constitutions was the work of",
+      "options": ["Aristotle", "J.J. Rousseau", "K.C. Wheare", "Plato"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Government",
+      "question": "Constitutionalism refers to ---",
+      "options": [
+        "the process of drafting a constitution",
+        "amendment of an existing constitution",
+        "the process of operating a constitution",
+        "strict adherence to a constitution"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "category": "Government",
+      "question": "An advantage of delegated legislation is that",
+      "options": [
+        "much time is saved in the process",
+        "technical issues are handled by experts",
+        "ministers and lawmakers work together",
+        "it hastens the implementation of policy"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "category": "Government",
+      "question": "One essential duty of a citizen to his state is to",
+      "options": [
+        "support the government in power",
+        "recite the pledge",
+        "pay his tax",
+        "encourage other citizens"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "category": "Government",
+      "question": "Franchise in an electoral process means the –",
+      "options": [
+        "right to vote",
+        "ownership of means of production",
+        "the sovereignty of a nation",
+        "rights and duties of a citizen"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "category": "Government",
+      "question": "The type of party system in practice is defined by the ---",
+      "options": [
+        "relationship between the parties and electorate",
+        "structure of the political parties",
+        "manner in which the parties operate",
+        "number of political parties in a country"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "category": "Government",
+      "question": "Pressure groups harmonize different individual concerns through",
+      "options": [
+        "interest formulation",
+        "interest manipulation",
+        "interest mobilisation",
+        "interest aggregation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "category": "Government",
+      "question": "Opinion polls are organized to find out the –",
+      "options": [
+        "benefits derived by people from government",
+        "people's thought about a particular government policy",
+        "people's expectations from the government",
+        "feelings of people about particular issues and policies"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "category": "Government",
+      "question": "In pre-colonial Igboland, autocratic rule was made difficult by the ---",
+      "options": [
+        "fear of dethronement",
+        "absence of a centralized system of authority",
+        "pressure from age grades",
+        "activities of cult societies"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "category": "Government",
+      "question": "The Yoruba traditional system of government was—",
+      "options": ["republican", "democratic", "monarchical", "egalitarian"],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "category": "Government",
+      "question": "Under the pre-colonial Sokoto Caliphate system, the next in command to the sultan was the",
+      "options": ["Alkali", "Galadima", "Madaki", "Waziri"],
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "category": "Government",
+      "question": "Which of the following societies was classified as acephalous?",
+      "options": ["Benin", "Ibibio", "Igbo", "Ijaw"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Government",
+      "question": "Indirect rule encouraged",
+      "options": [
+        "communal integration",
+        "exploitation and oppression",
+        "inter-communal cooperation",
+        "the rise of nationalism"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "category": "Government",
+      "question": "The main achievement of the nationalists in Nigeria was",
+      "options": [
+        "registration of political parties",
+        "economic liberation of the nation",
+        "political liberation of the nation",
+        "building the nation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Government",
+      "question": "The major external factor that promoted nationalism in Nigeria was",
+      "options": [
+        "Pan-Africanism",
+        "the Yom-Kippur War",
+        "the Second World War",
+        "Anti-apartheid Movement"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "category": "Government",
+      "question": "The presidential system of government was introduced in Nigeria with the Constitution of",
+      "options": ["1989", "1999", "1960", "1979"],
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "category": "Government",
+      "question": "The Action Group crisis of 1963 led to the formation of",
+      "options": ["UPP", "NEPU", "NPC", "NCNC"],
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "category": "Government",
+      "question": "Under the 1963 Republican Constitution, the power of judicial review was vested in the",
+      "options": ["President", "Chief Justice", "Supreme Court", "Parliament"],
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "category": "Government",
+      "question": "The rules and regulations of the civil service are called?",
+      "options": ["General Order", "Bureaucratic Order", "Service Order", "Administrative Order"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Government",
+      "question": "The Code of Conduct Bureau was essentially established to",
+      "options": [
+        "reduce corruption in public life",
+        "protect the rights of public servants",
+        "enhance probity and accountability in public service",
+        "ensure the independence of the public service"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "category": "Government",
+      "question": "Which of the following political parties was the first to be formed when the ban on politics was lifted in 1978?",
+      "options": ["NPP", "PRP", "NPN", "UPN"],
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "category": "Government",
+      "question": "The principle of federal character was adopted in order to promote equitable allocation of",
+      "options": [
+        "positions and appointments among people of various regions",
+        "appointments between the North and the South",
+        "opportunities between the males and females",
+        "revenue between groups in the country"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Government",
+      "question": "The component units of the Nigerian Federation comprise",
+      "options": [
+        "national assembly, military, police and civil service",
+        "constituency, ward, emirate and chiefdom",
+        "federal, state, local government and federal capital territory",
+        "federal capital territory, national assembly, supreme court and civil service"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "category": "Government",
+      "question": "In Nigeria, privatization and commercialization policies were introduced to",
+      "options": [
+        "hand over the control of commercial ventures to citizens",
+        "increase the asset base of government",
+        "divest government major control of commercial ventures",
+        "allow government control of the private sector"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "category": "Government",
+      "question": "An example of a public corporation in Nigeria is",
+      "options": [
+        "National Universities Commission",
+        "Nigerian Television Authority",
+        "National Population Commission",
+        "First Bank of Nigeria"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Government",
+      "question": "Following the reform of the Native Authority system in Northern Nigeria, traditional rulers became",
+      "options": ["Council", "Chief-and-Council", "Prefects", "Chief-in-Council"],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Government",
+      "question": "Under whose regime were Akwa-Ibom and Katsina States created?",
+      "options": [
+        "Gen Murtala Muhammed",
+        "Gen Ibrahim Babangida",
+        "Gen Sani Abacha",
+        "Gen Yakubu Gowon"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 42,
+      "category": "Government",
+      "question": "Under the 1999 Constitutions of the Federal Republic of Nigeria, the appointment and posting of members of election tribunal on the elections conducted by INEC is the responsibility of the",
+      "options": [
+        "Chairman, Independent National Electoral Commission",
+        "President of Nigeria",
+        "Chief Justice of Nigeria",
+        "President, Court of Appeal"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "category": "Government",
+      "question": "Rhodesia was the former name of",
+      "options": ["Zimbabwe", "Swaziland", "Zambia", "Namibia"],
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "category": "Government",
+      "question": "The adoption of non-alignment as a principle of Nigeria's foreign policy was aimed at",
+      "options": [
+        "promoting Nigeria's leadership aspiration in Africa",
+        "attaining equal status with the world powers",
+        "fulfilling a basic requirement for acceptance in the UN Security Council",
+        "insulating Nigeria against having to take side in the Cold War"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "category": "Government",
+      "question": "In 1979, the non-aligned member states were",
+      "options": ["21", "27", "37", "19", "none of the above"],
+      "answer": "E"
+    },
+    {
+      "id": 46,
+      "category": "Government",
+      "question": "Which of the following was the secretary general of OPEC?",
+      "options": ["Jibril Aminu", "Aret Adams", "Dalhatu Bayero", "Rilwan Lukwan"],
+      "answer": "D"
+    },
+    {
+      "id": 47,
+      "category": "Government",
+      "question": "Which of the following countries pioneered the idea of ECOWAS alongside Nigeria?",
+      "options": ["Liberia", "Togo", "Cote d'Ivoire", "Mali"],
+      "answer": "B"
+    },
+    {
+      "id": 48,
+      "category": "Government",
+      "question": "Which of the following international organizations were in existence before the Second World War?",
+      "options": ["The UNO", "The OAU", "The League of Nations", "The ECOWAS"],
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "category": "Government",
+      "question": "The organ of the United Nations responsible for the approval of its annual budget is the",
+      "options": ["Secretariat", "Security Council", "General Assembly", "Economic and Social Council"],
+      "answer": "C"
+    },
+    {
+      "id": 50,
+      "category": "Government",
+      "question": "Each member state is represented on the Board of Governors of OPEC for a period of",
+      "options": ["2 years", "3 years", "4 years", "1 year"],
+      "answer": "A"
+    }
+  ]
+}

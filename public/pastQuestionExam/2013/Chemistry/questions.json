@@ -1,0 +1,397 @@
+{
+  "quizId": "jamb_chemistry_2013",
+  "year": 2013,
+  "title": "2013 JAMB Chemistry Questions - Paper Type I",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Chemistry",
+      "question": "Which Question Paper Type of Chemistry is given to you?",
+      "options": ["Type D", "Type I", "Type B", "Type U"],
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "category": "Chemistry",
+      "question": "The presence of an impurity in a substance will cause the melting point to",
+      "options": ["be zero", "reduce", "increase", "be stable"],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "Chemistry",
+      "question": "What volume of carbon (II) oxide is produced by reacting excess carbon with 10 dm³ of oxygen?",
+      "options": ["5 dm³", "20 dm³", "15 dm³", "10 dm³"],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Chemistry",
+      "question": "From the diagram above, an ideal gas is represented by",
+      "options": ["M", "N", "K", "L"],
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "category": "Chemistry",
+      "question": "The rate of diffusion of a gas Y is twice that of Z. If the relative molecular mass of Y is 64 and the two gases diffuse under the same conditions, find the relative molecular mass of Z",
+      "options": ["32", "4", "8", "16"],
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "category": "Chemistry",
+      "question": "The radioisotope used in industrial radiography for the rapid checking of faults in welds and casting is",
+      "options": ["Carbon-14", "phosphorus-32", "cobalt-60", "iodine-131"],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "Chemistry",
+      "question": "How many unpaired electrons are in the p-orbitals of a fluorine atom?",
+      "options": ["3", "0", "1", "2"],
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "category": "Chemistry",
+      "question": "The radioactive emission with the least ionization power is",
+      "options": ["α-particles", "X-rays", "γ-rays", "β-particles"],
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "category": "Chemistry",
+      "question": "The shape of the carbon (IV) oxide molecule is",
+      "options": ["pyramidal", "linear", "angular", "tetrahedral"],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "Chemistry",
+      "question": "Which of the following molecules is held together by hydrogen bond?",
+      "options": ["CH₄", "HBr", "H₂SO₄", "HF"],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "category": "Chemistry",
+      "question": "The bond formed between two elements with electron configurations 1s² 2s² 2p⁶ 3s² and 1s² 2s² 2p⁴ is",
+      "options": ["metallic", "covalent", "dative", "ionic"],
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "category": "Chemistry",
+      "question": "The constituent of air that acts as a diluent is",
+      "options": ["nitrogen", "carbon (IV) oxide", "noble gases", "oxygen"],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "category": "Chemistry",
+      "question": "Steam changes the colour of anhydrous cobalt (II) chloride from",
+      "options": ["white to red", "blue to white", "blue to pink", "white to blue"],
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "category": "Chemistry",
+      "question": "An example of a hygroscopic substance is",
+      "options": ["CuO(s)", "MgCl₂(s)", "CaCl₂(s)", "NaOH(s)"],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "category": "Chemistry",
+      "question": "If 24.4g of lead (II) trioxonitrate (V) were dissolved in 42 g of distilled water at 20°C; calculate the solubility of the solute in g dm⁻³.",
+      "options": ["581.000", "0.581", "5.810", "58.100"],
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "category": "Chemistry",
+      "question": "The solvent used for removing grease stain is",
+      "options": ["turpentine", "ammonia solution", "ethanol", "solution of borax in water"],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "category": "Chemistry",
+      "question": "In a water body, too much sewage leads to",
+      "options": [
+        "a decrease in the temperature of the water which causes death of aquatic animals",
+        "an increase in the number of aquatic animals in the water",
+        "an increase in the bacterial population which reduces the level of oxygen in the water",
+        "a decrease in the bacterial population which increases the level of oxygen in the water"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "category": "Chemistry",
+      "question": "10.0 dm³ of water was added to 2.0 mol dm⁻³ of 2.5 dm³ solution of HCl. What is the concentration of the final solution in mol dm⁻³?",
+      "options": ["0.4", "8.0", "2.0", "0.5"],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "category": "Chemistry",
+      "question": "Three drops of a 1.0 mol dm⁻³ solution of HCl was added to 20 cm³ of a solution of pH 6.4. The pH of the resulting solution will be",
+      "options": [
+        "close to that of pure water",
+        "less than 6.4",
+        "greater than 6.4",
+        "unaltered"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "category": "Chemistry",
+      "question": "Which of the following substances is not a salt?",
+      "options": ["Aluminium oxide", "Sodium trioxosulphate (V)", "Sodium trioxocarbonate (V)", "Zinc chloride"],
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "category": "Chemistry",
+      "question": "An insoluble salt can be prepared by",
+      "options": [
+        "the reaction of trioxocarbonate (V) with an acid",
+        "double decomposition",
+        "the action of dilute acid on an insoluble base",
+        "the reaction of metals with an acid"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "category": "Chemistry",
+      "question": "2H₂O(l) + 2F₂(g) → 4HF(aq) + O₂(g). In the reaction above, the substance that is being reduced is",
+      "options": ["O₂(g)", "H₂O(l)", "F₂(g)", "HF(aq)"],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "category": "Chemistry",
+      "question": "Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s). In the reaction above, the oxidizing agent is",
+      "options": ["CuSO₄(aq)", "ZnSO₄(aq)", "Cu(s)", "Zn(s)"],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "category": "Chemistry",
+      "question": "In an electrochemical cell, polarization is caused by",
+      "options": ["chlorine", "oxygen", "tetraoxosulphate (VI) acid", "hydrogen"],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "category": "Chemistry",
+      "question": "Calculate the volume in dm³ of oxygen evolved at s.t.p. when a current of 5 A is passed through acidified water for 193 s [F = 96500 C mol⁻¹, Molar volume of a gas at s.t.p. = 22.4 dm³]",
+      "options": ["224.000 dm³", "0.056 dm³", "0.224 dm³", "56.000 dm³"],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "category": "Chemistry",
+      "question": "In an endothermic reaction, if there is a loss in entropy the reaction will",
+      "options": ["be indeterminate", "be spontaneous", "not be spontaneous", "be at equilibrium"],
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "category": "Chemistry",
+      "question": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g) ΔH = -395.7 kJ mol⁻¹. The concentration of SO₃(g) can be increased by",
+      "options": ["decreasing the pressure", "decreasing the temperature", "increasing the temperature", "the addition of catalyst"],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "category": "Chemistry",
+      "question": "The minimum amount of energy required for a reaction to take place is",
+      "options": ["lattice energy", "ionization energy", "activation energy", "kinetic energy"],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "category": "Chemistry",
+      "question": "In the graph above, the activation energy of the catalyzed reaction is",
+      "options": ["100 kJ", "300 kJ", "250 kJ", "200 kJ"],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "category": "Chemistry",
+      "question": "3Fe(s) + 4H₂O(g) ⇌ Fe₃O₄(s) + 4H₂(g). The equilibrium constant, K, of the reaction above is represented as",
+      "options": [
+        "K = [Fe₃O₄][H₂]⁴ / [Fe]³[H₂O]⁴",
+        "K = [H₂]⁴ / [H₂O]⁴",
+        "K = [H₂O]⁴ / [H₂]⁴",
+        "K = [Fe₃O₄][H₂]⁴ / [Fe]³[H₂O]⁴"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "category": "Chemistry",
+      "question": "Which of the following compounds is a neutral oxide?",
+      "options": ["Carbon (IV) oxide", "Sulphur (VI) oxide", "Sulphur (IV) oxide", "Carbon (II) oxide"],
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "category": "Chemistry",
+      "question": "In the laboratory preparation of ammonia, the flask is placed in a slanting position so as to",
+      "options": [
+        "prevent condensed water from breaking the reaction flask",
+        "enable the proper mixing of the reactants in the flask",
+        "enhance the speed of the reaction",
+        "prevent formation of precipitate"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "category": "Chemistry",
+      "question": "Which of the gases is employed as an anaesthetic?",
+      "options": ["N₂O", "NO₂", "NH₃", "NO"],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "category": "Chemistry",
+      "question": "Sulphur (IV) oxide is a strong reducing agent in the presence of water due to the formation of",
+      "options": ["hydroxide ion", "sulphur (VI) oxide", "hydrogen sulphide", "trioxosulphate (IV) salt"],
+      "answer": "D"
+    },
+    {
+      "id": 35,
+      "category": "Chemistry",
+      "question": "A metal that forms soluble trioxosulphate (IV) ion is",
+      "options": ["barium", "potassium", "manganese", "aluminium"],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "category": "Chemistry",
+      "question": "Copper is displaced from the solution of its salts by most metals because it",
+      "options": [
+        "is a transition element",
+        "is at the bottom of the activity series",
+        "is very reactive",
+        "has completely filled 3d orbitals"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "category": "Chemistry",
+      "question": "The coloured nature of transition metal ions is associated with their partially filled",
+      "options": ["f-orbital", "s-orbital", "p-orbital", "d-orbital"],
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "category": "Chemistry",
+      "question": "Aluminium containers are frequently used to transport aluminium trioxonitrate (V) acid because aluminium",
+      "options": [
+        "has a silvery-white appearance",
+        "has a low density",
+        "does not react with the acid",
+        "does not corrode"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "category": "Chemistry",
+      "question": "2-methylbutan-2-ol is an example of a",
+      "options": ["dihydric alkanol", "tertiary alkanol", "secondary alkanol", "primary alkanol"],
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "category": "Chemistry",
+      "question": "The reaction between ammonia and ethyl ethanoate produces",
+      "options": ["propanol and ethanamide", "propanol and propanamide", "ethanol and propanamide", "ethanol and ethanamide"],
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "category": "Chemistry",
+      "question": "The decarboxylation of ethanoic acid will produce carbon (IV) oxide and",
+      "options": ["methane", "ethane", "propane", "butane"],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "category": "Chemistry",
+      "question": "The compound above is an",
+      "options": ["alkanone", "alkanoate", "alkanal", "alkanol"],
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "category": "Chemistry",
+      "question": "The compound that will react with sodium hydroxide to form salt and water is",
+      "options": ["C₆H₁₂O₆", "(CH₃)₃COH", "CH₃CH=CH₂", "CH₃CH₂COOH"],
+      "answer": "D"
+    },
+    {
+      "id": 44,
+      "category": "Chemistry",
+      "question": "Which of the following compounds in solution will turn red litmus paper blue?",
+      "options": ["CH₃COONa", "CH₃OH", "C₂H₅OH", "CH₃COOH"],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "category": "Chemistry",
+      "question": "The dehydration of ammonium salt of alkanoic acids produces a compound with the general formula",
+      "options": ["RCONH₂", "RCN", "RNH₂", "RNO₂"],
+      "answer": "B"
+    },
+    {
+      "id": 46,
+      "category": "Chemistry",
+      "question": "Which of the following fractions is used as raw material for the cracking process?",
+      "options": ["kerosene", "lubricating oil", "bitumen", "diesel oils"],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "category": "Chemistry",
+      "question": "An organic compound with a pleasant smell is likely to have a general formula",
+      "options": [
+        "CₙH₂ₙ₊₁CHO",
+        "CₙH₂ₙ₊₁COOH",
+        "CₙH₂ₙ₊₁COOCₙH₂ₙ₊₁",
+        "CₙH₂ₙ₊₁COCₙH₂ₙ₊₁"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "category": "Chemistry",
+      "question": "A primary amide is generally represented by the formula",
+      "options": ["RCOOR", "RCONH₂", "RCONHR", "RCONR₂"],
+      "answer": "B"
+    },
+    {
+      "id": 49,
+      "category": "Chemistry",
+      "question": "The IUPAC nomenclature for the compound above is",
+      "options": ["4-methylpent-1-ene", "3-methylpent-2-ene", "2-methylpent-1-ene", "2-methylpent-4-ene"],
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "category": "Chemistry",
+      "question": "An organic compound contains 60% carbon, 13.3% hydrogen and 26.7% oxygen. Calculate the empirical formula (C=12, H=1, O=16)",
+      "options": ["C₅H₁₂O", "C₃H₈O", "C₆H₁₃O₂", "C₄H₉O"],
+      "answer": "B"
+    }
+  ]
+}
