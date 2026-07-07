@@ -1,0 +1,8 @@
+git status
+
+git add .
+
+git commit -m "Updated nameof the push"
+
+
+git push
