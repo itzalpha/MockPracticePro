@@ -40,14 +40,26 @@
     let timerInterval= null;
 
     // ── Helpers ────────────────────────────────────────────────────────────
-    async function tryFetch(url) {
-        try {
-            const r = await fetch(url);
-            if (!r.ok) return null;
-            return await r.json();
-        } catch { return null; }
-    }
+async function tryFetch(url) {
+    try {
+        console.log("Trying to fetch:", url);
 
+        const r = await fetch(url);
+
+        console.log("Status:", r.status);
+
+        if (!r.ok) {
+            console.log("Failed:", url);
+            return null;
+        }
+
+        return await r.json();
+
+    } catch (e) {
+        console.error("ERROR:", e);
+        return null;
+    }
+}
     function formatTime(s) {
         const m = Math.floor(s / 60);
         return `${m}:${(s % 60).toString().padStart(2, '0')}`;
