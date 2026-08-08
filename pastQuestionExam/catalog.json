@@ -1,0 +1,38 @@
+{
+  "subjects": [
+    {
+      "name": "Account",
+      "years": [
+        { "year": 2018, "path": "2018/Account/" }
+      ]
+    },
+    {
+      "name": "Biology",
+      "years": []
+    },
+    {
+      "name": "Chemistry",
+      "years": []
+    },
+    {
+      "name": "Commerce",
+      "years": []
+    },
+    {
+      "name": "Economics",
+      "years": []
+    },
+    {
+      "name": "Government",
+      "years": []
+    },
+    {
+      "name": "Literature",
+      "years": []
+    },
+    {
+      "name": "Physics",
+      "years": []
+    }
+  ]
+}

@@ -3,25 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster — Past Questions</title>
 
-    <!-- ╔══════════════════════════════════════════════╗
-         ║   CHANGE ONLY THESE 4 LINES FOR EACH YEAR   ║
-         ╚══════════════════════════════════════════════╝ -->
-    <meta name="quiz-title"    content="JAMB Biology — 2021">
-    <meta name="quiz-subject"  content="Biology">
-    <meta name="quiz-year"     content="2021">
-    <meta name="quiz-data"     content="questions.json">
-
-    <!-- Points to the shared student list one level up -->
-    <meta name="students-data" content="../students.json">
-
-    <title>JAMB Biology 2021 — QuizMaster</title>
-
-    <!-- Shared stylesheet (never edit this path) -->
-    <link rel="stylesheet" href="../quiz.css">
+    <!-- Shared theme (never edit) + hub-only additions -->
+    <link rel="stylesheet" href="quiz.css">
+    <link rel="stylesheet" href="hub.css">
 </head>
 <body>
-    <!-- Shared logic reads the meta tags above and builds everything -->
-    <script src="../quiz.js"></script>
+    <div class="page">
+
+        <header class="masthead">
+            <div class="masthead-rule">
+                <span class="masthead-ornament">✦ ✦ ✦</span>
+            </div>
+            <h1>Quiz<em>Master</em></h1>
+            <p class="masthead-sub">Past Question Bank</p>
+        </header>
+
+        <div class="card">
+            <h2 class="section-title" id="hubSubtitle">Choose a Subject</h2>
+
+            <button class="hub-back hidden" id="hubBackBtn">← Back to Subjects</button>
+
+            <div id="hubBody">
+                <div class="loading-state">
+                    <div class="spinner"></div>
+                    <div class="loading-text">Loading subjects…</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="hub.js"></script>
 </body>
 </html>
