@@ -3,36 +3,330 @@
     {
       "name": "Account",
       "years": [
-        { "year": 2018, "path": "2018/Account/" }
+        {
+          "year": 2010,
+          "path": "2010/Account/"
+        },
+        {
+          "year": 2011,
+          "path": "2011/Account/"
+        },
+        {
+          "year": 2012,
+          "path": "2012/Account/"
+        },
+        {
+          "year": 2013,
+          "path": "2013/Account/"
+        },
+        {
+          "year": 2014,
+          "path": "2014/Account/"
+        },
+        {
+          "year": 2015,
+          "path": "2015/Account/"
+        },
+        {
+          "year": 2016,
+          "path": "2016/Account/"
+        },
+        {
+          "year": 2017,
+          "path": "2017/Account/"
+        },
+        {
+          "year": 2018,
+          "path": "2018/Account/"
+        }
       ]
     },
     {
       "name": "Biology",
-      "years": []
+      "years": [
+        {
+          "year": 2010,
+          "path": "2010/Biology/"
+        },
+        {
+          "year": 2011,
+          "path": "2011/Biology/"
+        },
+        {
+          "year": 2012,
+          "path": "2012/Biology/"
+        },
+        {
+          "year": 2013,
+          "path": "2013/Biology/"
+        },
+        {
+          "year": 2014,
+          "path": "2014/Biology/"
+        },
+        {
+          "year": 2015,
+          "path": "2015/Biology/"
+        },
+        {
+          "year": 2016,
+          "path": "2016/Biology/"
+        },
+        {
+          "year": 2017,
+          "path": "2017/Biology/"
+        },
+        {
+          "year": 2018,
+          "path": "2018/Biology/"
+        }
+      ]
     },
     {
       "name": "Chemistry",
-      "years": []
+      "years": [
+        {
+          "year": 2010,
+          "path": "2010/Chemistry/"
+        },
+        {
+          "year": 2011,
+          "path": "2011/Chemistry/"
+        },
+        {
+          "year": 2012,
+          "path": "2012/Chemistry/"
+        },
+        {
+          "year": 2013,
+          "path": "2013/Chemistry/"
+        },
+        {
+          "year": 2014,
+          "path": "2014/Chemistry/"
+        },
+        {
+          "year": 2015,
+          "path": "2015/Chemistry/"
+        },
+        {
+          "year": 2016,
+          "path": "2016/Chemistry/"
+        },
+        {
+          "year": 2017,
+          "path": "2017/Chemistry/"
+        },
+        {
+          "year": 2018,
+          "path": "2018/Chemistry/"
+        }
+      ]
     },
     {
       "name": "Commerce",
-      "years": []
+      "years": [
+        {
+          "year": 2010,
+          "path": "2010/Commerce/"
+        },
+        {
+          "year": 2011,
+          "path": "2011/Commerce/"
+        },
+        {
+          "year": 2012,
+          "path": "2012/Commerce/"
+        },
+        {
+          "year": 2013,
+          "path": "2013/Commerce/"
+        },
+        {
+          "year": 2014,
+          "path": "2014/Commerce/"
+        },
+        {
+          "year": 2015,
+          "path": "2015/Commerce/"
+        },
+        {
+          "year": 2016,
+          "path": "2016/Commerce/"
+        },
+        {
+          "year": 2017,
+          "path": "2017/Commerce/"
+        },
+        {
+          "year": 2018,
+          "path": "2018/Commerce/"
+        }
+      ]
     },
     {
       "name": "Economics",
-      "years": []
+      "years": [
+        {
+          "year": 2010,
+          "path": "2010/Economics/"
+        },
+        {
+          "year": 2011,
+          "path": "2011/Economics/"
+        },
+        {
+          "year": 2012,
+          "path": "2012/Economics/"
+        },
+        {
+          "year": 2013,
+          "path": "2013/Economics/"
+        },
+        {
+          "year": 2014,
+          "path": "2014/Economics/"
+        },
+        {
+          "year": 2015,
+          "path": "2015/Economics/"
+        },
+        {
+          "year": 2016,
+          "path": "2016/Economics/"
+        },
+        {
+          "year": 2017,
+          "path": "2017/Economics/"
+        },
+        {
+          "year": 2018,
+          "path": "2018/Economics/"
+        }
+      ]
     },
     {
       "name": "Government",
-      "years": []
+      "years": [
+        {
+          "year": 2010,
+          "path": "2010/Government/"
+        },
+        {
+          "year": 2011,
+          "path": "2011/Government/"
+        },
+        {
+          "year": 2012,
+          "path": "2012/Government/"
+        },
+        {
+          "year": 2013,
+          "path": "2013/Government/"
+        },
+        {
+          "year": 2014,
+          "path": "2014/Government/"
+        },
+        {
+          "year": 2015,
+          "path": "2015/Government/"
+        },
+        {
+          "year": 2016,
+          "path": "2016/Government/"
+        },
+        {
+          "year": 2017,
+          "path": "2017/Government/"
+        },
+        {
+          "year": 2018,
+          "path": "2018/Government/"
+        }
+      ]
     },
     {
       "name": "Literature",
-      "years": []
+      "years": [
+        {
+          "year": 2010,
+          "path": "2010/Literature/"
+        },
+        {
+          "year": 2011,
+          "path": "2011/Literature/"
+        },
+        {
+          "year": 2012,
+          "path": "2012/Literature/"
+        },
+        {
+          "year": 2013,
+          "path": "2013/Literature/"
+        },
+        {
+          "year": 2014,
+          "path": "2014/Literature/"
+        },
+        {
+          "year": 2015,
+          "path": "2015/Literature/"
+        },
+        {
+          "year": 2016,
+          "path": "2016/Literature/"
+        },
+        {
+          "year": 2017,
+          "path": "2017/Literature/"
+        },
+        {
+          "year": 2018,
+          "path": "2018/Literature/"
+        }
+      ]
     },
     {
       "name": "Physics",
-      "years": []
+      "years": [
+        {
+          "year": 2010,
+          "path": "2010/Physics/"
+        },
+        {
+          "year": 2011,
+          "path": "2011/Physics/"
+        },
+        {
+          "year": 2012,
+          "path": "2012/Physics/"
+        },
+        {
+          "year": 2013,
+          "path": "2013/Physics/"
+        },
+        {
+          "year": 2014,
+          "path": "2014/Physics/"
+        },
+        {
+          "year": 2015,
+          "path": "2015/Physics/"
+        },
+        {
+          "year": 2016,
+          "path": "2016/Physics/"
+        },
+        {
+          "year": 2017,
+          "path": "2017/Physics/"
+        },
+        {
+          "year": 2018,
+          "path": "2018/Physics/"
+        }
+      ]
     }
   ]
 }
