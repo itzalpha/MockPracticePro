@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mock Practice Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'DM Mono', monospace;
+            background: #f5f0e8;
+            color: #1c1a17;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .wrap { max-width: 480px; width: 100%; text-align: center; }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 6vw, 3rem);
+            font-weight: 900;
+            margin-bottom: 12px;
+        }
+
+        h1 em { font-style: italic; color: #c8832a; }
+
+        p.sub {
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #8c8378;
+            margin-bottom: 40px;
+        }
+
+        .projects { display: flex; flex-direction: column; gap: 14px; }
+
+        .project-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 24px;
+            background: #faf7f2;
+            border: 1.5px solid rgba(28,26,23,0.12);
+            border-radius: 4px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.2s ease;
+        }
+
+        .project-link:hover {
+            border-color: #c8832a;
+            background: rgba(200,131,42,0.04);
+            transform: translateY(-1px);
+        }
+
+        .project-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+
+        .project-arrow { color: #c8832a; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <h1>Mock Practice <em>Pro</em></h1>
+        <p class="sub">Choose a project</p>
+
+        <div class="projects">
+            <a class="project-link" href="/pastQuestionExam/">
+                <span class="project-name">Past Question Exam</span>
+                <span class="project-arrow">→</span>
+            </a>
+            <a class="project-link" href="/myQuestionExam/">
+                <span class="project-name">My Question Exam</span>
+                <span class="project-arrow">→</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
