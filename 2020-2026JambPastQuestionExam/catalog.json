@@ -1,0 +1,268 @@
+{
+  "subjects": [
+    {
+      "name": "Account",
+      "years": [
+        {
+          "year": 2020,
+          "path": "Account/?year=2020"
+        },
+        {
+          "year": 2021,
+          "path": "Account/?year=2021"
+        },
+        {
+          "year": 2022,
+          "path": "Account/?year=2022"
+        },
+        {
+          "year": 2023,
+          "path": "Account/?year=2023"
+        },
+        {
+          "year": 2024,
+          "path": "Account/?year=2024"
+        },
+        {
+          "year": 2025,
+          "path": "Account/?year=2025"
+        },
+        {
+          "year": 2026,
+          "path": "Account/?year=2026"
+        }
+      ]
+    },
+    {
+      "name": "Biology",
+      "years": [
+        {
+          "year": 2020,
+          "path": "Biology/?year=2020"
+        },
+        {
+          "year": 2021,
+          "path": "Biology/?year=2021"
+        },
+        {
+          "year": 2022,
+          "path": "Biology/?year=2022"
+        },
+        {
+          "year": 2023,
+          "path": "Biology/?year=2023"
+        },
+        {
+          "year": 2024,
+          "path": "Biology/?year=2024"
+        },
+        {
+          "year": 2025,
+          "path": "Biology/?year=2025"
+        },
+        {
+          "year": 2026,
+          "path": "Biology/?year=2026"
+        }
+      ]
+    },
+    {
+      "name": "Chemistry",
+      "years": [
+        {
+          "year": 2020,
+          "path": "Chemistry/?year=2020"
+        },
+        {
+          "year": 2021,
+          "path": "Chemistry/?year=2021"
+        },
+        {
+          "year": 2022,
+          "path": "Chemistry/?year=2022"
+        },
+        {
+          "year": 2023,
+          "path": "Chemistry/?year=2023"
+        },
+        {
+          "year": 2024,
+          "path": "Chemistry/?year=2024"
+        },
+        {
+          "year": 2025,
+          "path": "Chemistry/?year=2025"
+        },
+        {
+          "year": 2026,
+          "path": "Chemistry/?year=2026"
+        }
+      ]
+    },
+    {
+      "name": "Commerce",
+      "years": [
+        {
+          "year": 2020,
+          "path": "Commerce/?year=2020"
+        },
+        {
+          "year": 2021,
+          "path": "Commerce/?year=2021"
+        },
+        {
+          "year": 2022,
+          "path": "Commerce/?year=2022"
+        },
+        {
+          "year": 2023,
+          "path": "Commerce/?year=2023"
+        },
+        {
+          "year": 2024,
+          "path": "Commerce/?year=2024"
+        },
+        {
+          "year": 2025,
+          "path": "Commerce/?year=2025"
+        },
+        {
+          "year": 2026,
+          "path": "Commerce/?year=2026"
+        }
+      ]
+    },
+    {
+      "name": "Economics",
+      "years": [
+        {
+          "year": 2020,
+          "path": "Economics/?year=2020"
+        },
+        {
+          "year": 2021,
+          "path": "Economics/?year=2021"
+        },
+        {
+          "year": 2022,
+          "path": "Economics/?year=2022"
+        },
+        {
+          "year": 2023,
+          "path": "Economics/?year=2023"
+        },
+        {
+          "year": 2024,
+          "path": "Economics/?year=2024"
+        },
+        {
+          "year": 2025,
+          "path": "Economics/?year=2025"
+        },
+        {
+          "year": 2026,
+          "path": "Economics/?year=2026"
+        }
+      ]
+    },
+    {
+      "name": "Government",
+      "years": [
+        {
+          "year": 2020,
+          "path": "Government/?year=2020"
+        },
+        {
+          "year": 2021,
+          "path": "Government/?year=2021"
+        },
+        {
+          "year": 2022,
+          "path": "Government/?year=2022"
+        },
+        {
+          "year": 2023,
+          "path": "Government/?year=2023"
+        },
+        {
+          "year": 2024,
+          "path": "Government/?year=2024"
+        },
+        {
+          "year": 2025,
+          "path": "Government/?year=2025"
+        },
+        {
+          "year": 2026,
+          "path": "Government/?year=2026"
+        }
+      ]
+    },
+    {
+      "name": "Literature",
+      "years": [
+        {
+          "year": 2020,
+          "path": "Literature/?year=2020"
+        },
+        {
+          "year": 2021,
+          "path": "Literature/?year=2021"
+        },
+        {
+          "year": 2022,
+          "path": "Literature/?year=2022"
+        },
+        {
+          "year": 2023,
+          "path": "Literature/?year=2023"
+        },
+        {
+          "year": 2024,
+          "path": "Literature/?year=2024"
+        },
+        {
+          "year": 2025,
+          "path": "Literature/?year=2025"
+        },
+        {
+          "year": 2026,
+          "path": "Literature/?year=2026"
+        }
+      ]
+    },
+    {
+      "name": "Physics",
+      "years": [
+        {
+          "year": 2020,
+          "path": "Physics/?year=2020"
+        },
+        {
+          "year": 2021,
+          "path": "Physics/?year=2021"
+        },
+        {
+          "year": 2022,
+          "path": "Physics/?year=2022"
+        },
+        {
+          "year": 2023,
+          "path": "Physics/?year=2023"
+        },
+        {
+          "year": 2024,
+          "path": "Physics/?year=2024"
+        },
+        {
+          "year": 2025,
+          "path": "Physics/?year=2025"
+        },
+        {
+          "year": 2026,
+          "path": "Physics/?year=2026"
+        }
+      ]
+    }
+  ]
+}
