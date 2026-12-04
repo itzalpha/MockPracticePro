@@ -1,5 +1,5 @@
 /* ============================================================
-   QuizMaster — Shared Logic
+   QuizMaster — Shared Logic (no login — quiz starts on open)
    Reads config from <meta> tags in each year's index.html
    ============================================================
 
@@ -8,7 +8,6 @@
      <meta name="quiz-subject"  content="Biology">
      <meta name="quiz-year"     content="2020">
      <meta name="quiz-data"     content="questions.json">
-     <meta name="students-data" content="../students.json">
 ============================================================ */
 
 (function () {
@@ -18,55 +17,42 @@
 
     // ── Read page config from <meta> tags ──────────────────────────────────
     function getMeta(name, fallback = '') {
-        const el = document.querySelector(`meta[name="${name}"]`);
-        return el ? el.getAttribute('content') : fallback;
+        const node = document.querySelector(`meta[name="${name}"]`);
+        return node ? node.getAttribute('content') : fallback;
     }
 
     const CONFIG = {
-        title:       getMeta('quiz-title',    'QuizMaster'),
-        subject:     getMeta('quiz-subject',  'General'),
-        year:        getMeta('quiz-year',     ''),
-        questionsUrl:getMeta('quiz-data',     'questions.json'),
-        studentsUrl: getMeta('students-data', '../students.json'),
+        title:        getMeta('quiz-title',   'QuizMaster'),
+        subject:      getMeta('quiz-subject', 'General'),
+        year:         getMeta('quiz-year',    ''),
+        questionsUrl: getMeta('quiz-data',    'questions.json'),
     };
 
     // ── State ──────────────────────────────────────────────────────────────
-    let studentsDB  = null;
-    let quizData    = null;
-    let currentStudent      = null;
+    let quizData             = null;
     let currentQuestionIndex = 0;
-    let userAnswers  = [];
-    let startTime    = null;
-    let timerInterval= null;
+    let userAnswers          = [];
+    let startTime            = null;
+    let timerInterval        = null;
 
     // ── Helpers ────────────────────────────────────────────────────────────
-async function tryFetch(url) {
-    try {
-        console.log("Trying to fetch:", url);
-
-        const r = await fetch(url);
-
-        console.log("Status:", r.status);
-
-        if (!r.ok) {
-            console.log("Failed:", url);
+    async function tryFetch(url) {
+        try {
+            const r = await fetch(url);
+            if (!r.ok) return null;
+            return await r.json();
+        } catch (e) {
+            console.error('ERROR fetching', url, e);
             return null;
         }
-
-        return await r.json();
-
-    } catch (e) {
-        console.error("ERROR:", e);
-        return null;
     }
-}
+
     function formatTime(s) {
         const m = Math.floor(s / 60);
         return `${m}:${(s % 60).toString().padStart(2, '0')}`;
     }
 
     function el(id) { return document.getElementById(id); }
-
     function show(id) { el(id).classList.remove('hidden'); }
     function hide(id) { el(id).classList.add('hidden'); }
 
@@ -102,38 +88,16 @@ async function tryFetch(url) {
                 <p class="masthead-sub" id="mastheadSub">Loading…</p>
             </header>
 
-            <!-- LOGIN -->
-            <div id="loginScreen" class="card">
-                <h2 class="section-title">
-                    Student Verification
-                    <small>Enter your credentials to begin</small>
-                </h2>
-                <div id="loginError" class="alert error hidden"></div>
-                <div class="field">
-                    <label for="studentId">Student ID</label>
-                    <input type="text" id="studentId" placeholder="e.g. STU2024001" autocomplete="off">
-                </div>
-                <button class="btn" id="loginBtn">Verify &amp; Begin Examination</button>
-            </div>
-
             <!-- LOADING -->
-            <div id="loadingScreen" class="card hidden">
+            <div id="loadingScreen" class="card">
                 <div class="loading-state">
-                    <div class="spinner"></div>
-                    <div class="loading-text" id="loadingText">Verifying credentials…</div>
+                    <div class="spinner" id="loadingSpinner"></div>
+                    <div class="loading-text" id="loadingText">Loading questions…</div>
                 </div>
             </div>
 
             <!-- QUIZ -->
             <div id="quizScreen" class="card hidden">
-                <div class="student-badge">
-                    <div class="student-avatar" id="studentAvatar">?</div>
-                    <div class="student-info-text">
-                        <div class="s-name" id="studentName">—</div>
-                        <div class="s-id"   id="studentIdDisplay">—</div>
-                    </div>
-                </div>
-
                 <div class="progress-wrap">
                     <div class="progress-meta">
                         <span class="progress-label" id="questionNumber">Question 1 of —</span>
@@ -167,14 +131,6 @@ async function tryFetch(url) {
 
             <!-- RESULTS -->
             <div id="resultScreen" class="card hidden">
-                <div class="student-badge">
-                    <div class="student-avatar" id="resultAvatar">?</div>
-                    <div class="student-info-text">
-                        <div class="s-name" id="resultStudentName">—</div>
-                        <div class="s-id"   id="resultStudentId">—</div>
-                    </div>
-                </div>
-
                 <div class="result-hero">
                     <div class="result-label">Final Score</div>
                     <div class="score-fraction pop-in">
@@ -211,8 +167,6 @@ async function tryFetch(url) {
         `;
 
         // Wire up events after DOM is built
-        el('studentId').addEventListener('keydown', e => { if (e.key === 'Enter') login(); });
-        el('loginBtn').addEventListener('click', login);
         el('nextBtn').addEventListener('click', nextQuestion);
         el('retakeBtn').addEventListener('click', restartQuiz);
         el('lightboxClose').addEventListener('click', hideLightbox);
@@ -224,75 +178,22 @@ async function tryFetch(url) {
     async function init() {
         buildShell();
 
-        // Set masthead subtitle from meta tags
         const parts = [CONFIG.subject, CONFIG.year].filter(Boolean);
         el('mastheadSub').textContent = parts.length
             ? `JAMB · ${parts.join(' · ')}`
             : 'Knowledge Assessment · Multi-Subject Edition';
 
-        // Pre-load data in background so login feels instant
-        studentsDB = await tryFetch(CONFIG.studentsUrl);
-        quizData   = await tryFetch(CONFIG.questionsUrl);
+        quizData = await tryFetch(CONFIG.questionsUrl);
 
-        if (!studentsDB) console.warn('students.json not found — add student data.');
-        if (!quizData)   console.warn('questions.json not found — add question data.');
-    }
-
-    // ── LOGIN ──────────────────────────────────────────────────────────────
-    async function login() {
-        const input     = el('studentId');
-        const studentId = input.value.trim();
-        const errDiv    = el('loginError');
-
-        errDiv.classList.add('hidden');
-
-        if (!studentId) {
-            errDiv.textContent = 'Please enter your Student ID to continue.';
-            errDiv.classList.remove('hidden');
-            shake('studentId');
+        if (!quizData || !Array.isArray(quizData.questions) || quizData.questions.length === 0) {
+            el('loadingSpinner').classList.add('hidden');
+            el('loadingText').textContent = 'No questions available yet.';
             return;
         }
 
-        hide('loginScreen');
-        show('loadingScreen');
-        el('loadingText').textContent = 'Verifying credentials…';
-
-        // Ensure data is loaded (in case pre-load hadn't finished)
-        if (!studentsDB) studentsDB = await tryFetch(CONFIG.studentsUrl);
-        if (!quizData)   quizData   = await tryFetch(CONFIG.questionsUrl);
-
-        if (!studentsDB || !quizData) {
-            hide('loadingScreen');
-            show('loginScreen');
-            errDiv.textContent = 'Could not load quiz data. Please check your setup and try again.';
-            errDiv.classList.remove('hidden');
-            return;
-        }
-
-        const student = studentsDB.students.find(s => s.id === studentId) || null;
-
-        if (!student) {
-            hide('loadingScreen');
-            show('loginScreen');
-            errDiv.textContent = 'Student ID not recognised. Please check and try again.';
-            errDiv.classList.remove('hidden');
-            input.focus();
-            return;
-        }
-
-        currentStudent = student;
-
-        setTimeout(() => {
-            hide('loadingScreen');
-            show('quizScreen');
-
-            const initial = student.name.charAt(0).toUpperCase();
-            el('studentAvatar').textContent    = initial;
-            el('studentName').textContent      = student.name;
-            el('studentIdDisplay').textContent = student.id;
-
-            startQuiz();
-        }, 600);
+        hide('loadingScreen');
+        show('quizScreen');
+        startQuiz();
     }
 
     // ── QUIZ ───────────────────────────────────────────────────────────────
@@ -300,6 +201,7 @@ async function tryFetch(url) {
         currentQuestionIndex = 0;
         userAnswers = [];
         startTime   = Date.now();
+        el('timer').textContent = '0:00';
         startTimer();
         displayQuestion();
     }
@@ -354,7 +256,6 @@ async function tryFetch(url) {
             ? 'Submit Examination ✓'
             : 'Next Question →';
 
-        // Hide warning on new question
         hide('answerWarning');
 
         // Transition animation
@@ -368,7 +269,6 @@ async function tryFetch(url) {
         el('optionsContainer').querySelectorAll('.option').forEach(o => o.classList.remove('selected'));
         el('optionsContainer').querySelectorAll('.option')[index].classList.add('selected');
         userAnswers[currentQuestionIndex] = index;
-        // Hide warning the moment user selects an answer
         hide('answerWarning');
     }
 
@@ -419,10 +319,6 @@ async function tryFetch(url) {
         const total = quizData.questions.length;
         const pct   = Math.round((score / total) * 100);
 
-        el('resultAvatar').textContent      = currentStudent.name.charAt(0).toUpperCase();
-        el('resultStudentName').textContent = currentStudent.name;
-        el('resultStudentId').textContent   = currentStudent.id;
-
         el('scoreNum').textContent    = score;
         el('scoreTotal').textContent  = total;
         el('scorePct').textContent    = pct + '%';
@@ -455,10 +351,8 @@ async function tryFetch(url) {
 
     function restartQuiz() {
         hide('resultScreen');
-        show('loginScreen');
-        el('studentId').value = '';
-        el('loginError').classList.add('hidden');
-        currentStudent = null;
+        show('quizScreen');
+        startQuiz();
     }
 
     // ── DIAGRAM ────────────────────────────────────────────────────────────
@@ -488,7 +382,6 @@ async function tryFetch(url) {
             `;
             area.appendChild(wrap);
 
-            // Events
             wrap.querySelector('#expandBtn').addEventListener('click', () => toggleDiagram());
             wrap.querySelector('.diagram-img').addEventListener('click', () => {
                 showLightbox(q.image, safeCaption);

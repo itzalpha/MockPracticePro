@@ -1,15 +1,13 @@
 /* ============================================================
-   QuizMaster — Shared Logic (Multi-Year, Single-Page-Per-Subject)
-   Used by: 2020-2026JambPastQuestionExam/<Subject>/index.html
+   QuizMaster — Shared Logic (no login — quiz starts on open)
+   Reads config from <meta> tags in each year's index.html
+   ============================================================
 
-   Each subject folder has ONE index.html. The YEAR is chosen via
-   a URL query parameter, e.g.  Account/?year=2022
-
-   Required meta tags in each subject's index.html:
+   Required meta tags in each page:
+     <meta name="quiz-title"    content="JAMB Biology — 2020">
      <meta name="quiz-subject"  content="Biology">
-     <meta name="students-data" content="../students.json">
-
-   Question files live at:  <subject>/questions/<year>.json
+     <meta name="quiz-year"     content="2020">
+     <meta name="quiz-data"     content="questions.json">
 ============================================================ */
 
 (function () {
@@ -17,32 +15,25 @@
 
     const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
-    // ── Read page config from <meta> tags + URL query param ────────────────
+    // ── Read page config from <meta> tags ──────────────────────────────────
     function getMeta(name, fallback = '') {
-        const el = document.querySelector(`meta[name="${name}"]`);
-        return el ? el.getAttribute('content') : fallback;
+        const node = document.querySelector(`meta[name="${name}"]`);
+        return node ? node.getAttribute('content') : fallback;
     }
 
-    const params  = new URLSearchParams(window.location.search);
-    const subject = getMeta('quiz-subject', 'General');
-    const year    = params.get('year') || '';
-
     const CONFIG = {
-        subject,
-        year,
-        title:        year ? `JAMB ${subject} — ${year}` : `JAMB ${subject}`,
-        questionsUrl: year ? `questions/${year}.json` : null,
-        studentsUrl:  getMeta('students-data', '../students.json'),
+        title:        getMeta('quiz-title',   'QuizMaster'),
+        subject:      getMeta('quiz-subject', 'General'),
+        year:         getMeta('quiz-year',    ''),
+        questionsUrl: getMeta('quiz-data',    'questions.json'),
     };
 
     // ── State ──────────────────────────────────────────────────────────────
-    let studentsDB  = null;
-    let quizData    = null;
-    let currentStudent      = null;
+    let quizData             = null;
     let currentQuestionIndex = 0;
-    let userAnswers  = [];
-    let startTime    = null;
-    let timerInterval= null;
+    let userAnswers          = [];
+    let startTime            = null;
+    let timerInterval        = null;
 
     // ── Helpers ────────────────────────────────────────────────────────────
     async function tryFetch(url) {
@@ -77,6 +68,7 @@
 
         document.body.innerHTML = `
 
+        <!-- LIGHTBOX -->
         <div id="lightbox" class="lightbox hidden">
             <div class="lightbox-inner">
                 <button class="lightbox-close" id="lightboxClose">✕</button>
@@ -87,6 +79,7 @@
 
         <div class="page">
 
+            <!-- Masthead -->
             <header class="masthead">
                 <div class="masthead-rule">
                     <span class="masthead-ornament">✦ ✦ ✦</span>
@@ -95,46 +88,16 @@
                 <p class="masthead-sub" id="mastheadSub">Loading…</p>
             </header>
 
-            <!-- NO-YEAR SCREEN (missing ?year= in URL) -->
-            <div id="noYearScreen" class="card hidden">
-                <h2 class="section-title">
-                    No Year Selected
-                    <small>This page needs a year to load</small>
-                </h2>
-                <div class="alert error">
-                    Please go back and choose a year from the subject list — this page can't load a quiz without one.
-                </div>
-            </div>
-
-            <div id="loginScreen" class="card hidden">
-                <h2 class="section-title">
-                    Student Verification
-                    <small>Enter your credentials to begin</small>
-                </h2>
-                <div id="loginError" class="alert error hidden"></div>
-                <div class="field">
-                    <label for="studentId">Student ID</label>
-                    <input type="text" id="studentId" placeholder="e.g. STU2024001" autocomplete="off">
-                </div>
-                <button class="btn" id="loginBtn">Verify &amp; Begin Examination</button>
-            </div>
-
-            <div id="loadingScreen" class="card hidden">
+            <!-- LOADING -->
+            <div id="loadingScreen" class="card">
                 <div class="loading-state">
-                    <div class="spinner"></div>
-                    <div class="loading-text" id="loadingText">Verifying credentials…</div>
+                    <div class="spinner" id="loadingSpinner"></div>
+                    <div class="loading-text" id="loadingText">Loading questions…</div>
                 </div>
             </div>
 
+            <!-- QUIZ -->
             <div id="quizScreen" class="card hidden">
-                <div class="student-badge">
-                    <div class="student-avatar" id="studentAvatar">?</div>
-                    <div class="student-info-text">
-                        <div class="s-name" id="studentName">—</div>
-                        <div class="s-id"   id="studentIdDisplay">—</div>
-                    </div>
-                </div>
-
                 <div class="progress-wrap">
                     <div class="progress-meta">
                         <span class="progress-label" id="questionNumber">Question 1 of —</span>
@@ -156,6 +119,7 @@
                     <div class="options" id="optionsContainer"></div>
                 </div>
 
+                <!-- Answer warning -->
                 <div id="answerWarning" class="alert error hidden" style="margin-top:16px;text-align:center;">
                     ⚠️ Please select an answer before continuing.
                 </div>
@@ -165,15 +129,8 @@
                 </div>
             </div>
 
+            <!-- RESULTS -->
             <div id="resultScreen" class="card hidden">
-                <div class="student-badge">
-                    <div class="student-avatar" id="resultAvatar">?</div>
-                    <div class="student-info-text">
-                        <div class="s-name" id="resultStudentName">—</div>
-                        <div class="s-id"   id="resultStudentId">—</div>
-                    </div>
-                </div>
-
                 <div class="result-hero">
                     <div class="result-label">Final Score</div>
                     <div class="score-fraction pop-in">
@@ -206,15 +163,14 @@
                 </div>
             </div>
 
-        </div>
+        </div><!-- /page -->
         `;
 
-        el('loginBtn')?.addEventListener('click', login);
-        el('studentId')?.addEventListener('keydown', e => { if (e.key === 'Enter') login(); });
-        el('nextBtn')?.addEventListener('click', nextQuestion);
-        el('retakeBtn')?.addEventListener('click', restartQuiz);
-        el('lightboxClose')?.addEventListener('click', hideLightbox);
-        el('lightbox')?.addEventListener('click', e => { if (e.target === el('lightbox')) hideLightbox(); });
+        // Wire up events after DOM is built
+        el('nextBtn').addEventListener('click', nextQuestion);
+        el('retakeBtn').addEventListener('click', restartQuiz);
+        el('lightboxClose').addEventListener('click', hideLightbox);
+        el('lightbox').addEventListener('click', e => { if (e.target === el('lightbox')) hideLightbox(); });
         document.addEventListener('keydown', e => { if (e.key === 'Escape') hideLightbox(); });
     }
 
@@ -222,78 +178,22 @@
     async function init() {
         buildShell();
 
-        el('mastheadSub').textContent = CONFIG.year
-            ? `JAMB · ${CONFIG.subject} · ${CONFIG.year}`
-            : `JAMB · ${CONFIG.subject}`;
+        const parts = [CONFIG.subject, CONFIG.year].filter(Boolean);
+        el('mastheadSub').textContent = parts.length
+            ? `JAMB · ${parts.join(' · ')}`
+            : 'Knowledge Assessment · Multi-Subject Edition';
 
-        if (!CONFIG.questionsUrl) {
-            show('noYearScreen');
+        quizData = await tryFetch(CONFIG.questionsUrl);
+
+        if (!quizData || !Array.isArray(quizData.questions) || quizData.questions.length === 0) {
+            el('loadingSpinner').classList.add('hidden');
+            el('loadingText').textContent = 'No questions available yet.';
             return;
         }
 
-        show('loginScreen');
-
-        studentsDB = await tryFetch(CONFIG.studentsUrl);
-        quizData   = await tryFetch(CONFIG.questionsUrl);
-
-        if (!studentsDB) console.warn('students.json not found.');
-        if (!quizData)   console.warn(`${CONFIG.questionsUrl} not found — add this year's questions.`);
-    }
-
-    // ── LOGIN ──────────────────────────────────────────────────────────────
-    async function login() {
-        const input     = el('studentId');
-        const studentId = input.value.trim();
-        const errDiv    = el('loginError');
-
-        errDiv.classList.add('hidden');
-
-        if (!studentId) {
-            errDiv.textContent = 'Please enter your Student ID to continue.';
-            errDiv.classList.remove('hidden');
-            shake('studentId');
-            return;
-        }
-
-        hide('loginScreen');
-        show('loadingScreen');
-        el('loadingText').textContent = 'Verifying credentials…';
-
-        if (!studentsDB) studentsDB = await tryFetch(CONFIG.studentsUrl);
-        if (!quizData)   quizData   = await tryFetch(CONFIG.questionsUrl);
-
-        if (!studentsDB || !quizData) {
-            hide('loadingScreen');
-            show('loginScreen');
-            errDiv.textContent = 'Could not load quiz data for this year. Please check that the questions file exists.';
-            errDiv.classList.remove('hidden');
-            return;
-        }
-
-        const student = studentsDB.students.find(s => s.id === studentId) || null;
-
-        if (!student) {
-            hide('loadingScreen');
-            show('loginScreen');
-            errDiv.textContent = 'Student ID not recognised. Please check and try again.';
-            errDiv.classList.remove('hidden');
-            input.focus();
-            return;
-        }
-
-        currentStudent = student;
-
-        setTimeout(() => {
-            hide('loadingScreen');
-            show('quizScreen');
-
-            const initial = student.name.charAt(0).toUpperCase();
-            el('studentAvatar').textContent    = initial;
-            el('studentName').textContent      = student.name;
-            el('studentIdDisplay').textContent = student.id;
-
-            startQuiz();
-        }, 600);
+        hide('loadingScreen');
+        show('quizScreen');
+        startQuiz();
     }
 
     // ── QUIZ ───────────────────────────────────────────────────────────────
@@ -301,6 +201,7 @@
         currentQuestionIndex = 0;
         userAnswers = [];
         startTime   = Date.now();
+        el('timer').textContent = '0:00';
         startTimer();
         displayQuestion();
     }
@@ -317,19 +218,24 @@
         const q     = quizData.questions[currentQuestionIndex];
         const total = quizData.questions.length;
 
+        // Progress
         el('progressFill').style.width = `${((currentQuestionIndex + 1) / total) * 100}%`;
         el('questionNumber').textContent = `Question ${currentQuestionIndex + 1} of ${total}`;
         el('qNum').textContent = `Q${currentQuestionIndex + 1}`;
 
+        // Category badge
         const cat   = (q.category || 'General').trim();
         const badge = el('categoryBadge');
         badge.textContent = cat;
         badge.className   = `cat-tag cat-${cat.toLowerCase()}`;
 
+        // Question text
         el('questionText').textContent = q.question;
 
+        // Diagram
         renderDiagram(q);
 
+        // Options
         const container = el('optionsContainer');
         container.innerHTML = '';
         q.options.forEach((opt, i) => {
@@ -340,19 +246,22 @@
             container.appendChild(div);
         });
 
+        // Restore previous selection
         if (userAnswers[currentQuestionIndex] !== undefined) {
             container.querySelectorAll('.option')[userAnswers[currentQuestionIndex]].classList.add('selected');
         }
 
+        // Next / Submit button label
         el('nextBtn').textContent = currentQuestionIndex === total - 1
             ? 'Submit Examination ✓'
             : 'Next Question →';
 
         hide('answerWarning');
 
+        // Transition animation
         const block = el('questionBlock');
         block.classList.remove('q-transition');
-        void block.offsetWidth;
+        void block.offsetWidth; // reflow
         block.classList.add('q-transition');
     }
 
@@ -391,6 +300,7 @@
             if (!catScores[cat]) catScores[cat] = { correct: 0, total: 0 };
             catScores[cat].total++;
 
+            // Answer is a letter (A/B/C/D) — compare against LETTERS[selectedIndex]
             const chosen = userAnswers[i] !== undefined ? LETTERS[userAnswers[i]] : null;
             if (chosen === q.answer) {
                 score++;
@@ -408,10 +318,6 @@
 
         const total = quizData.questions.length;
         const pct   = Math.round((score / total) * 100);
-
-        el('resultAvatar').textContent      = currentStudent.name.charAt(0).toUpperCase();
-        el('resultStudentName').textContent = currentStudent.name;
-        el('resultStudentId').textContent   = currentStudent.id;
 
         el('scoreNum').textContent    = score;
         el('scoreTotal').textContent  = total;
@@ -445,10 +351,8 @@
 
     function restartQuiz() {
         hide('resultScreen');
-        show('loginScreen');
-        el('studentId').value = '';
-        el('loginError').classList.add('hidden');
-        currentStudent = null;
+        show('quizScreen');
+        startQuiz();
     }
 
     // ── DIAGRAM ────────────────────────────────────────────────────────────
@@ -526,6 +430,7 @@
         return `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="14" height="14" rx="2"/><path d="M4 11l3-4 2.5 3L11 7l3 4"/><circle cx="5.5" cy="5.5" r="1"/></svg>`;
     }
 
+    // ── Kick off ───────────────────────────────────────────────────────────
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', init);
     } else {
